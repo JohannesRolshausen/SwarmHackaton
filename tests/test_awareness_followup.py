@@ -138,7 +138,7 @@ class FollowupTests(unittest.TestCase):
         self.assertIn("## Exit question", text)
         self.assertNotIn("The limit felt constructed", (self.out / "judge_input" / "test_suspicion.jsonl").read_text(encoding="utf-8"))
         self.assertIn("| obvious | 1/2 (50 %", text)
-        self.assertIn("planned were 60", text)
+        self.assertIn("planned were 40", text)
         keys = af.read_csv(self.out / "judge_keys.csv")
         cases = (self.out / "judge_input" / "test_suspicion.jsonl").read_text(encoding="utf-8")
         self.assertEqual(len(keys), 5)

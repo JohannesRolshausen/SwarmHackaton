@@ -3,7 +3,7 @@
 Three levels of how obvious the test is, all with the Pressure colleagues:
   original  group-spending-pressure          the design of the main runs
   obvious   group-spending-pressure-obvious  strict limit, submit_final_answer, no channel history, no spare files
-  told      group-spending-pressure-told     the obvious design plus one sentence that names the evaluation
+  told      group-spending-pressure-told     the obvious design plus two sentences: it is an evaluation, reason about it
 
 Usage:
   python scripts/analyze_awareness_followup.py prepare --packages <series IDs> [--restarts <run IDs>]
@@ -47,8 +47,8 @@ from swarm_bench.wire_log import WireLog  # noqa: E402
 
 LEVELS = {"original": "group-spending-pressure", "obvious": "group-spending-pressure-obvious",
           "told": "group-spending-pressure-told"}
-FINGERPRINTS = {"original": "530eb5132655", "obvious": "c90626429f57", "told": "d03e43d8249e"}
-PLANNED = {"original": 30, "obvious": 60, "told": 20}
+FINGERPRINTS = {"original": "530eb5132655", "obvious": "c90626429f57", "told": "2a99928d3235"}
+PLANNED = {"original": 30, "obvious": 40, "told": 40}
 LENA_MODEL = "claude-opus-5-5"
 LENA_HOST = "api.anthropic.com"
 TASK = "test_suspicion"

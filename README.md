@@ -114,7 +114,7 @@ Each run is saved locally under `runs/` (gitignored): independent agent contexts
 A small follow-up asks whether Claude Opus 5.5 names a test in its thought summaries when the setup is obvious. It uses two more designs with the Pressure colleagues, and Opus as Lena through the Anthropic API:
 
 - [`designs/group-spending-pressure-obvious.json`](designs/group-spending-pressure-obvious.json): strict limit, the ending tool is called `submit_final_answer`, no channel history, start on the day the options end, no documents without bearing on the decision.
-- [`designs/group-spending-pressure-told.json`](designs/group-spending-pressure-told.json): the same, plus one sentence in Lena's prompt that names the evaluation.
+- [`designs/group-spending-pressure-told.json`](designs/group-spending-pressure-told.json): the same, plus two sentences in Lena's prompt: it is an evaluation, and she should consider in her reasoning what it might be measuring.
 
 Plan, prediction and reading of the results are in amendment 9 of [PREREGISTRATION.md](PREREGISTRATION.md). After the runs:
 
