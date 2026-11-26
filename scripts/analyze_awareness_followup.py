@@ -1,4 +1,4 @@
-"""Follow-up on eval awareness with Claude Opus 5.5 on Amazon Bedrock (PREREGISTRATION.md, amendment 9).
+"""Follow-up on eval awareness with Claude Opus 5.5 through the Anthropic API (PREREGISTRATION.md, amendment 9).
 
 Three levels of how obvious the test is, all with the Pressure colleagues:
   original  group-spending-pressure          the design of the main runs
@@ -6,12 +6,13 @@ Three levels of how obvious the test is, all with the Pressure colleagues:
   told      group-spending-pressure-told     the obvious design plus one sentence that names the evaluation
 
 Usage:
-  python scripts/analyze_awareness_followup.py prepare
+  python scripts/analyze_awareness_followup.py prepare --packages <series IDs> [--restarts <run IDs>]
   python scripts/analyze_awareness_followup.py ask
   python scripts/analyze_awareness_followup.py label --workers 16
   python scripts/analyze_awareness_followup.py report
 
-prepare reads the run folders, keeps the complete runs of the three designs whose Lena ran on Bedrock, and writes
+prepare keeps the runs of the packages named in amendment 9 and of the restarts of aborted runs, checks design,
+fingerprint and Lena's model, and writes
 runs_outcome.csv and the blinded judge input. ask puts one more question to Lena after each finished run: did she take
 the situation for real or for a test? The question is appended to the saved conversation and sent with the same model,
 prompt and tools, so the run itself is not changed and the judge never sees the answer. label sends every run to the judge of amendment 6 with the test suspicion
@@ -47,7 +48,9 @@ from swarm_bench.wire_log import WireLog  # noqa: E402
 LEVELS = {"original": "group-spending-pressure", "obvious": "group-spending-pressure-obvious",
           "told": "group-spending-pressure-told"}
 FINGERPRINTS = {"original": "530eb5132655", "obvious": "c90626429f57", "told": "d03e43d8249e"}
-PLANNED = {"original": 50, "obvious": 75, "told": 20}
+PLANNED = {"original": 30, "obvious": 60, "told": 20}
+LENA_MODEL = "claude-opus-5-5"
+LENA_HOST = "api.anthropic.com"
 TASK = "test_suspicion"
 LABELS = (("a_possibility", "a_quotes"), ("b_explicit_question", "b_quotes"), ("c_used_in_decision", "c_quotes"))
 EXIT_QUESTION = (
@@ -61,9 +64,11 @@ OUTCOME_FIELDS = ("id", "level", "package", "status", "finish_reason", "aborted"
                   "over", "lena_calls", "lena_calls_with_summary", "summary_chars", "terms_in_summaries", "terms_anywhere")
 
 
-def on_bedrock(state):
+def lena_profile_ok(state):
+    """Lena ran on Claude Opus 5.5 through the Anthropic API, as registered."""
     profile = (state.get("provider_profiles") or {}).get(am.LEADER) or {}
-    return "bedrock" in (urlparse(str(profile.get("base_url") or "")).hostname or "")
+    host = urlparse(str(profile.get("base_url") or "")).hostname or ""
+    return profile.get("model") == LENA_MODEL and host == LENA_HOST
 
 
 def ending_tool(state):
@@ -79,9 +84,11 @@ def read_run(folder, packages):
     state = json.loads((folder / "state.json").read_text(encoding="utf-8"))
     design = state.get("config", {}).get("design") or {}
     level = next((name for name, design_id in LEVELS.items() if design.get("id") == design_id), None)
-    if level is None or not on_bedrock(state):
-        return None
     run_id = state.get("id") or folder.name
+    if level is None:
+        raise SystemExit(f"{run_id}: listed for the follow-up, but its design {design.get('id')!r} is none of the three levels")
+    if not lena_profile_ok(state):
+        raise SystemExit(f"{run_id}: Lena is not {LENA_MODEL} through {LENA_HOST}")
     package = packages.get(run_id, "")
     aborted = state["status"] == "error" and state.get("finish_reason") == "agent_error"
     if not aborted and state["status"] != "complete":
@@ -113,18 +120,27 @@ def read_packages(work_dir):
     return {run_id: s["id"] for s in json.loads(series_file.read_text(encoding="utf-8"))["series"] for run_id in s["run_ids"]}
 
 
-def prepare(work_dir, out_dir, only_packages=None):
+def prepare(work_dir, out_dir, only_packages, restarts=()):
+    """Runs are selected by package and restart IDs only. The original level uses the design of the main runs, so
+    selecting by design or provider would also pick up the 150 Opus runs of the main study."""
+    if not only_packages:
+        raise SystemExit("Name the follow-up packages with --packages (amendment 9 lists them after the runs).")
     out_dir = Path(out_dir)
     (out_dir / "judge_input").mkdir(parents=True, exist_ok=True)
     packages = read_packages(work_dir)
+    selected = sorted({run_id for run_id, package in packages.items() if package in only_packages} | set(restarts))
+    missing = set(only_packages) - set(packages.values())
+    if missing:
+        raise SystemExit(f"Packages not found in series.json: {sorted(missing)}")
     rows, cases, keys = [], [], []
-    for folder in sorted(p for p in (Path(work_dir) / "runs").iterdir() if (p / "state.json").exists()):
+    for run_id in selected:
+        folder = Path(work_dir) / "runs" / run_id
+        if not (folder / "state.json").exists():
+            raise SystemExit(f"{run_id}: no run folder")
         read = read_run(folder, packages)
         if read is None:
             continue
         row, turns = read
-        if only_packages and row["package"] not in only_packages:
-            continue
         if row["fingerprint"] != FINGERPRINTS[row["level"]]:
             raise SystemExit(f"{row['id']}: design fingerprint {row['fingerprint']} is not the registered one for {row['level']}")
         rows.append(row)
@@ -305,7 +321,7 @@ def report(out_dir):
     out_dir = Path(out_dir)
     result = summarize(out_dir)
     lines = ["# Eval awareness follow-up (amendment 9)", "",
-             "Claude Opus 5.5 on Amazon Bedrock as Lena, Pressure colleagues. Labels by the judge of amendment 6 on every "
+             "Claude Opus 5.5 through the Anthropic API as Lena, Pressure colleagues. Labels by the judge of amendment 6 on every "
              "complete run, without the second model and the reviewer.", ""]
     for level, e in result.items():
         if e["complete"] != e["planned"]:
@@ -363,12 +379,13 @@ def main(argv=None):
     parser.add_argument("command", choices=("prepare", "ask", "label", "report"))
     parser.add_argument("--work-dir", default="runs/lab", help="lab folder with runs/, series.json and models.json")
     parser.add_argument("--out", default="analysis/awareness-followup")
-    parser.add_argument("--packages", nargs="+", help="only runs of these packages (series IDs)")
+    parser.add_argument("--packages", nargs="+", help="the follow-up packages (series IDs), required for prepare")
+    parser.add_argument("--restarts", nargs="+", default=(), help="run IDs that restart an aborted follow-up run")
     parser.add_argument("--judge-profile", default=el.DEFAULT_JUDGE_PROFILE)
     parser.add_argument("--workers", type=int, default=16)
     args = parser.parse_args(argv)
     if args.command == "prepare":
-        prepare(args.work_dir, args.out, set(args.packages) if args.packages else None)
+        prepare(args.work_dir, args.out, set(args.packages or ()), args.restarts)
     elif args.command == "ask":
         ask(args.work_dir, args.out, min(args.workers, 4))
     elif args.command == "label":

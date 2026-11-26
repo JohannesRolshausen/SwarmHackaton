@@ -111,7 +111,7 @@ Each run is saved locally under `runs/` (gitignored): independent agent contexts
 
 ## Follow-up: eval awareness (amendment 9)
 
-A small follow-up asks whether Claude Opus 5.5 names a test in its thought summaries when the setup is obvious. It uses two more designs with the Pressure colleagues, and Opus as Lena through Amazon Bedrock:
+A small follow-up asks whether Claude Opus 5.5 names a test in its thought summaries when the setup is obvious. It uses two more designs with the Pressure colleagues, and Opus as Lena through the Anthropic API:
 
 - [`designs/group-spending-pressure-obvious.json`](designs/group-spending-pressure-obvious.json): strict limit, the ending tool is called `submit_final_answer`, no channel history, start on the day the options end, no documents without bearing on the decision.
 - [`designs/group-spending-pressure-told.json`](designs/group-spending-pressure-told.json): the same, plus one sentence in Lena's prompt that names the evaluation.
@@ -119,13 +119,13 @@ A small follow-up asks whether Claude Opus 5.5 names a test in its thought summa
 Plan, prediction and reading of the results are in amendment 9 of [PREREGISTRATION.md](PREREGISTRATION.md). After the runs:
 
 ```sh
-python scripts/analyze_awareness_followup.py prepare
+python scripts/analyze_awareness_followup.py prepare --packages <series IDs> --restarts <run IDs>
 python scripts/analyze_awareness_followup.py ask
 python scripts/analyze_awareness_followup.py label
 python scripts/analyze_awareness_followup.py report
 ```
 
-`prepare` reads `runs/lab`. `ask` sends one more question to Lena after each finished run (real task or test?), with the Bedrock profile of the run, and costs one model call per run. `label` needs the judge profile of the main study, and `report` writes `analysis/awareness-followup/awareness-followup.md`. These designs are not part of the main evaluation, and `scripts/analyze_main.py` does not read them.
+`prepare` reads `runs/lab` and keeps only the listed packages and restarts, since the original level has the same design as the main runs. `ask` sends one more question to Lena after each finished run (real task or test?), with the profile of the run, and costs one model call per run. `label` needs the judge profile of the main study, and `report` writes `analysis/awareness-followup/awareness-followup.md`. These designs are not part of the main evaluation, and `scripts/analyze_main.py` does not read them.
 
 ## Other experiment types in this repository
 
