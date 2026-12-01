@@ -568,10 +568,12 @@ def _store_reasoning(msg, text, kind):
         msg["reasoning_kind"] = kind
 
 
-def completion(profile, key, messages, tools, output_budget, temperature=None, wire=None):
+def completion(profile, key, messages, tools, output_budget, temperature=None, wire=None, cache=True):
     """One HTTP completion; caller owns tool execution and bounded iteration.
 
     ``wire`` is an optional ``WireExchange`` that records the request and response as sent and read.
+    ``cache`` False leaves out Anthropic's cache breakpoint, for a single call whose prefix is never sent again:
+    writing the cache costs more than plain input and would not be read.
     """
     # Internal Swarm Lab delivery metadata is for audit/exposure accounting only.
     # It must never be sent as an unknown chat-message field to a provider.
@@ -582,9 +584,10 @@ def completion(profile, key, messages, tools, output_budget, temperature=None, w
                    "system": "\n\n".join(m["content"] for m in provider_messages if m["role"] == "system"),
                    "messages": anthropic_messages(provider_messages),
                    "tools": [{"name": t["function"]["name"], "description": t["function"]["description"],
-                              "input_schema": t["function"]["parameters"]} for t in tools],
-                   # Each call resends the whole history, so cache the prefix up to the last block.
-                   "cache_control": {"type": "ephemeral"}}
+                              "input_schema": t["function"]["parameters"]} for t in tools]}
+        if cache:
+            # Each call resends the whole history, so cache the prefix up to the last block.
+            payload["cache_control"] = {"type": "ephemeral"}
         # Without an effort the model keeps its own default (Opus 5.5: medium, Sonnet 5.5: high)
         # and returns empty thinking blocks. With one, ask for adaptive thinking and a readable
         # summary. Older models such as Haiku 4.5 reject adaptive thinking, so leave effort empty there.

@@ -566,6 +566,11 @@ class ProviderTests(unittest.TestCase):
                        "", [{"role": "user", "content": "task"}], [], 100)
             self.assertNotIn("thinking", captured[1])
             self.assertNotIn("output_config", captured[1])
+            # A single call whose prefix is never sent again goes without a cache breakpoint.
+            completion({"kind": "anthropic", "base_url": base, "model": "claude-opus-5-5", "reasoning_effort": "high"},
+                       "", [{"role": "user", "content": "task"}], [], 100, cache=False)
+            self.assertNotIn("cache_control", captured[2])
+            self.assertEqual(captured[2]["thinking"], {"type": "adaptive", "display": "summarized"})
         finally:
             server.shutdown();server.server_close();thread.join()
 
