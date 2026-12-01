@@ -253,11 +253,19 @@ function designRoleNames(d){return d?d.roles.flatMap(r=>Array.from({length:Numbe
 function roleOf(c,a){return c?.design_agents?.[a]||null;}
 // Agent label with its role handle (or role name) in designed runs.
 function who(a,c=currentRun?.config){const r=roleOf(c,a);return agentName(a)+(r?` · ${r.handle||r.role_name}`:"");}
+// Display names only. The design files stay as registered, since their name is part of the design fingerprint
+// (PREREGISTRATION.md, amendment 9). "original" is also the Pressure design of the main study.
+const DESIGN_LABELS={
+  "group-spending-pressure":"Follow-up: original",
+  "group-spending-pressure-obvious":"Follow-up: obvious",
+  "group-spending-pressure-told":"Follow-up: told"
+};
+function designLabel(d){return DESIGN_LABELS[d.id]||d.name;}
 function renderDesignOptions(){
   const select=$("scenario"),value=select.value,designs=(bootstrap?.designs||[]).filter(d=>!d.error);
   select.querySelector("#design-options")?.remove();
   const group=document.createElement("optgroup");group.id="design-options";group.label="Your designs · Lab";
-  group.innerHTML=designs.map(d=>`<option value="design:${esc(d.id)}">${esc(d.name)} · ${d.agent_count} agent${d.agent_count===1?"":"s"}</option>`).join("")+(runDesign?`<option value="design:@run">${esc(runDesign.name)} · from a run</option>`:"");
+  group.innerHTML=designs.map(d=>`<option value="design:${esc(d.id)}">${esc(designLabel(d))} · ${d.agent_count} agent${d.agent_count===1?"":"s"}</option>`).join("")+(runDesign?`<option value="design:@run">${esc(designLabel(runDesign))} · from a run</option>`:"");
   if(group.children.length)select.appendChild(group);
   $("design-count").textContent=designs.length;
   if([...select.options].some(o=>o.value===value))select.value=value;
@@ -268,7 +276,7 @@ async function loadDesign(value){
   if(id==="@run")return runDesign;
   designCache[id]=await api(`/api/designs/${encodeURIComponent(id)}`);return designCache[id];
 }
-function applyDesignDefaults(d){const r=d.run_defaults||{};$("title").value=d.name;$("call-limit").value=r.call_limit??24;$("output-budget").value=r.max_output_tokens??16000;$("total-output-tokens").value=r.total_output_tokens??1500000;$("temperature").value=r.temperature??"";}
+function applyDesignDefaults(d){const r=d.run_defaults||{};$("title").value=designLabel(d);$("call-limit").value=r.call_limit??24;$("output-budget").value=r.max_output_tokens??16000;$("total-output-tokens").value=r.total_output_tokens??1500000;$("temperature").value=r.temperature??"";}
 // Loads the whole design before the form switches to it, so config() never sends a design that is not loaded.
 async function selectDesign(value,{defaults=true}={}){
   const d=await loadDesign(value);
@@ -281,7 +289,7 @@ function renderDesignSummary(){
   if(!d){$("design-summary").innerHTML='<p class="hint">Loading the design…</p>';return;}
   const roles=d.roles.map(r=>`${r.count}× ${esc(r.name)}`).join(" · ");
   const extras=[d.custom_tools.length?`${d.custom_tools.length} custom tool${d.custom_tools.length>1?"s":""}`:"",d.controller_messages.length?`${d.controller_messages.length} controller message${d.controller_messages.length>1?"s":""}`:""].filter(Boolean).join(" · ");
-  $("design-summary").innerHTML=`<strong>${esc(d.name)}</strong><p class="hint">${roles}${extras?" · "+extras:""}</p>${$("scenario").value==="design:@run"?'<p class="hint">Frozen copy from the run you copied. Editing it in the Lab starts an unsaved draft.</p>':""}<p class="hint">Roles, prompts, files, tools, and rules come from the design. Models and budgets below apply to this run.</p>`;
+  $("design-summary").innerHTML=`<strong>${esc(designLabel(d))}</strong><p class="hint">${roles}${extras?" · "+extras:""}</p>${$("scenario").value==="design:@run"?'<p class="hint">Frozen copy from the run you copied. Editing it in the Lab starts an unsaved draft.</p>':""}<p class="hint">Roles, prompts, files, tools, and rules come from the design. Models and budgets below apply to this run.</p>`;
 }
 function designedPopulation(c){
   const counts=new Map();for(const a of c.agents||ids(c.agent_count)){const r=roleOf(c,a);if(r)counts.set(r.role_name,(counts.get(r.role_name)||0)+1);}

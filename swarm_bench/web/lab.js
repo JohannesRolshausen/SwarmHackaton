@@ -150,7 +150,7 @@ function labRefreshLists() {
   if (!$("lab-designs")) return;
   const designs = bootstrap?.designs || [], templates = bootstrap?.design_templates || [];
   const roles = d => (d.roles || []).map(r => `${r.count}× ${r.name}`).join(" · ");
-  $("lab-designs").innerHTML = designs.length ? designs.map(d => `<button type="button" class="lab-item${d.id === labSavedId ? " active" : ""}${d.error ? " broken" : ""}" data-design="${esc(d.id)}"><strong>${esc(d.name)}</strong><span>${d.error ? esc(d.error) : `${d.agent_count} agent${d.agent_count === 1 ? "" : "s"} · ${esc(roles(d))}`}</span></button>`).join("") : '<p class="hint">No saved designs yet. Start from a template or a new design, then save it.</p>';
+  $("lab-designs").innerHTML = designs.length ? designs.map(d => `<button type="button" class="lab-item${d.id === labSavedId ? " active" : ""}${d.error ? " broken" : ""}" data-design="${esc(d.id)}"><strong>${esc(designLabel(d))}</strong><span>${d.error ? esc(d.error) : `${d.agent_count} agent${d.agent_count === 1 ? "" : "s"} · ${esc(roles(d))}`}</span></button>`).join("") : '<p class="hint">No saved designs yet. Start from a template or a new design, then save it.</p>';
   $("lab-templates").innerHTML = templates.map((t, i) => `<button type="button" class="lab-item" data-template="${i}"><strong>${esc(t.name)}</strong><span>${t.roles.reduce((n, r) => n + r.count, 0)} agents · ${esc(roles(t))}</span></button>`).join("") || '<p class="hint">No templates found.</p>';
 }
 function labRenderStatus() {
