@@ -13,4 +13,9 @@ restart-swarm-lab.bat
 
 # Private notes and analysis
 MODELL_TESTPLAN.md
-analysis/
+analysis/*
+# The follow-up results are public, without the raw API logs (the content is in the other files)
+!analysis/awareness-followup/
+analysis/awareness-followup/**/wire_log.md
+analysis/awareness-followup/exit_wire_log.md
+analysis/awareness-followup/*.log
