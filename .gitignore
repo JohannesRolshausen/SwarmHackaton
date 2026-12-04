@@ -19,3 +19,5 @@ analysis/*
 analysis/awareness-followup/**/wire_log.md
 analysis/awareness-followup/exit_wire_log.md
 analysis/awareness-followup/*.log
+
+/writeup
