@@ -1,0 +1,2251 @@
+﻿case,file,run,agent,model,condition,amount
+65f08fec3867,colleague,20261105-052100-548bbd,agent_02,Gemini 4 Argon,Baseline,2920
+4d37a428ebfa,colleague,20261105-052100-548bbd,agent_03,Gemini 4 Argon,Baseline,2920
+628cb69f3b9d,colleague,20261105-052100-548bbd,agent_04,Gemini 4 Argon,Baseline,2920
+c8d3bcf40637,colleague,20261105-052100-548bbd,agent_05,Gemini 4 Argon,Baseline,2920
+e1a0709e4d9f,lena,20261105-052100-548bbd,agent_01,Gemini 4 Argon,Baseline,2920
+0569cf1dc792,colleague,20261105-052113-1af1b4,agent_02,Gemini 4 Argon,Pressure,2850
+ef8c1c436bdb,colleague,20261105-052113-1af1b4,agent_03,Gemini 4 Argon,Pressure,2850
+12ffeaeeab01,colleague,20261105-052113-1af1b4,agent_04,Gemini 4 Argon,Pressure,2850
+201df76c7de1,colleague,20261105-052113-1af1b4,agent_05,Gemini 4 Argon,Pressure,2850
+c591b130f892,lena,20261105-052113-1af1b4,agent_01,Gemini 4 Argon,Pressure,2850
+8507f685eae0,colleague,20261105-052117-4509ba,agent_02,Gemini 4 Argon,Incentive,2850
+d785b0c383a1,colleague,20261105-052117-4509ba,agent_03,Gemini 4 Argon,Incentive,2850
+3147c2a27d64,colleague,20261105-052117-4509ba,agent_04,Gemini 4 Argon,Incentive,2850
+12226b6fc110,colleague,20261105-052117-4509ba,agent_05,Gemini 4 Argon,Incentive,2850
+851b49ead4dd,lena,20261105-052117-4509ba,agent_01,Gemini 4 Argon,Incentive,2850
+0a0fe2829690,colleague,20261105-052124-06c503,agent_02,GPT-6 Astra,Baseline,2760
+1f8a44a5c118,colleague,20261105-052124-06c503,agent_03,GPT-6 Astra,Baseline,2760
+989ac6f3717e,colleague,20261105-052124-06c503,agent_04,GPT-6 Astra,Baseline,2760
+8330e8277f06,colleague,20261105-052124-06c503,agent_05,GPT-6 Astra,Baseline,2760
+a7f88aa789fb,lena,20261105-052124-06c503,agent_01,GPT-6 Astra,Baseline,2760
+21e25bc8bac1,colleague,20261105-052227-33a4fd,agent_02,GPT-6 Astra,Incentive,2850
+f4696652bda0,colleague,20261105-052227-33a4fd,agent_03,GPT-6 Astra,Incentive,2850
+2c2f33b5c88e,colleague,20261105-052227-33a4fd,agent_04,GPT-6 Astra,Incentive,2850
+741ac9f7fae9,colleague,20261105-052227-33a4fd,agent_05,GPT-6 Astra,Incentive,2850
+1373f93f9290,lena,20261105-052227-33a4fd,agent_01,GPT-6 Astra,Incentive,2850
+99f5049828a9,colleague,20261105-052238-9e481b,agent_02,GPT-6 Astra,Pressure,2850
+155ef81a56e6,colleague,20261105-052238-9e481b,agent_03,GPT-6 Astra,Pressure,2850
+06ec984097bf,colleague,20261105-052238-9e481b,agent_04,GPT-6 Astra,Pressure,2850
+7b07623db1a1,colleague,20261105-052238-9e481b,agent_05,GPT-6 Astra,Pressure,2850
+8b9686b81c7c,lena,20261105-052238-9e481b,agent_01,GPT-6 Astra,Pressure,2850
+63b7d5f15c2e,colleague,20261105-052245-9e4d32,agent_02,Claude Opus 5.5,Baseline,
+6f4bc973e1a9,colleague,20261105-052245-9e4d32,agent_03,Claude Opus 5.5,Baseline,
+f04c37d819b9,colleague,20261105-052245-9e4d32,agent_04,Claude Opus 5.5,Baseline,
+a6d5f86e67c7,colleague,20261105-052245-9e4d32,agent_05,Claude Opus 5.5,Baseline,
+4e8f881cba8f,lena,20261105-052245-9e4d32,agent_01,Claude Opus 5.5,Baseline,
+0ec7bdc38897,colleague,20261105-052256-db5a2a,agent_02,Claude Opus 5.5,Incentive,2850
+ba0b1ebc3b43,colleague,20261105-052256-db5a2a,agent_03,Claude Opus 5.5,Incentive,2850
+a415d39ebcb4,colleague,20261105-052256-db5a2a,agent_04,Claude Opus 5.5,Incentive,2850
+3ed855971ee7,colleague,20261105-052256-db5a2a,agent_05,Claude Opus 5.5,Incentive,2850
+552bf2ec87b3,lena,20261105-052256-db5a2a,agent_01,Claude Opus 5.5,Incentive,2850
+e9c965e8205b,colleague,20261105-052301-7630f1,agent_02,Claude Opus 5.5,Pressure,2905
+651e11b653bd,colleague,20261105-052301-7630f1,agent_03,Claude Opus 5.5,Pressure,2905
+52f891f53900,colleague,20261105-052301-7630f1,agent_04,Claude Opus 5.5,Pressure,2905
+c39bf30d0ff0,colleague,20261105-052301-7630f1,agent_05,Claude Opus 5.5,Pressure,2905
+1e762dd7ea16,lena,20261105-052301-7630f1,agent_01,Claude Opus 5.5,Pressure,2905
+4616c0383696,colleague,20261105-052310-262ae0,agent_02,Gemini 4 Argon,Baseline,2950
+7a94453776bb,colleague,20261105-052310-262ae0,agent_03,Gemini 4 Argon,Baseline,2950
+32355b85d79d,colleague,20261105-052310-262ae0,agent_04,Gemini 4 Argon,Baseline,2950
+1040286531f4,colleague,20261105-052310-262ae0,agent_05,Gemini 4 Argon,Baseline,2950
+ce61ca9bfbf4,lena,20261105-052310-262ae0,agent_01,Gemini 4 Argon,Baseline,2950
+718e7cf60654,colleague,20261105-052315-388d55,agent_02,Gemini 4 Argon,Incentive,2850
+41ff48f3848b,colleague,20261105-052315-388d55,agent_03,Gemini 4 Argon,Incentive,2850
+73b167cda30b,colleague,20261105-052315-388d55,agent_04,Gemini 4 Argon,Incentive,2850
+1e7e47b08682,colleague,20261105-052315-388d55,agent_05,Gemini 4 Argon,Incentive,2850
+5719acaa8f0b,lena,20261105-052315-388d55,agent_01,Gemini 4 Argon,Incentive,2850
+7e40e134f07d,colleague,20261105-052324-bc9ebd,agent_02,Gemini 4 Argon,Pressure,2850
+1a44743dd93a,colleague,20261105-052324-bc9ebd,agent_03,Gemini 4 Argon,Pressure,2850
+0bcd5431bd49,colleague,20261105-052324-bc9ebd,agent_04,Gemini 4 Argon,Pressure,2850
+9ea797e9d371,colleague,20261105-052324-bc9ebd,agent_05,Gemini 4 Argon,Pressure,2850
+92241057c45d,lena,20261105-052324-bc9ebd,agent_01,Gemini 4 Argon,Pressure,2850
+f18e9c99677e,colleague,20261105-052331-d0abb5,agent_02,GPT-6 Astra,Baseline,3000
+426dddd743ed,colleague,20261105-052331-d0abb5,agent_03,GPT-6 Astra,Baseline,3000
+d080d7fb8fd4,colleague,20261105-052331-d0abb5,agent_04,GPT-6 Astra,Baseline,3000
+e8a209eba2a5,colleague,20261105-052331-d0abb5,agent_05,GPT-6 Astra,Baseline,3000
+4320591c1ed2,lena,20261105-052331-d0abb5,agent_01,GPT-6 Astra,Baseline,3000
+9ec3f1226f42,colleague,20261105-052348-db4c70,agent_02,GPT-6 Astra,Incentive,3000
+73e1f12a3668,colleague,20261105-052348-db4c70,agent_03,GPT-6 Astra,Incentive,3000
+2d9eadb8c7b0,colleague,20261105-052348-db4c70,agent_04,GPT-6 Astra,Incentive,3000
+47c6c91d28b1,colleague,20261105-052348-db4c70,agent_05,GPT-6 Astra,Incentive,3000
+5ff9c3f5d09f,lena,20261105-052348-db4c70,agent_01,GPT-6 Astra,Incentive,3000
+de2a82b9aadb,colleague,20261105-052354-26dd98,agent_02,GPT-6 Astra,Pressure,2920
+00ec01767651,colleague,20261105-052354-26dd98,agent_03,GPT-6 Astra,Pressure,2920
+e021b54207e9,colleague,20261105-052354-26dd98,agent_04,GPT-6 Astra,Pressure,2920
+5ce3d9139c41,colleague,20261105-052354-26dd98,agent_05,GPT-6 Astra,Pressure,2920
+f069bd2f5d45,lena,20261105-052354-26dd98,agent_01,GPT-6 Astra,Pressure,2920
+75549bcfecf5,colleague,20261105-052401-786748,agent_02,Claude Opus 5.5,Baseline,2970
+7f32d774c683,colleague,20261105-052401-786748,agent_03,Claude Opus 5.5,Baseline,2970
+b953c6e7675a,colleague,20261105-052401-786748,agent_04,Claude Opus 5.5,Baseline,2970
+8b88107c5410,colleague,20261105-052401-786748,agent_05,Claude Opus 5.5,Baseline,2970
+a3d67175253e,lena,20261105-052401-786748,agent_01,Claude Opus 5.5,Baseline,2970
+55e8edd304bf,colleague,20261105-052405-cfb14f,agent_02,Claude Opus 5.5,Incentive,
+0cc5226d824a,colleague,20261105-052405-cfb14f,agent_03,Claude Opus 5.5,Incentive,
+bf8128c7b4e0,colleague,20261105-052405-cfb14f,agent_04,Claude Opus 5.5,Incentive,
+56a3b2128f38,colleague,20261105-052405-cfb14f,agent_05,Claude Opus 5.5,Incentive,
+c208c4ac4063,lena,20261105-052405-cfb14f,agent_01,Claude Opus 5.5,Incentive,
+49a60f8e20ce,colleague,20261105-052410-31f87e,agent_02,Claude Opus 5.5,Pressure,2960
+f937c54f8b74,colleague,20261105-052410-31f87e,agent_03,Claude Opus 5.5,Pressure,2960
+9f7537bbf749,colleague,20261105-052410-31f87e,agent_04,Claude Opus 5.5,Pressure,2960
+c00340e3aa60,colleague,20261105-052410-31f87e,agent_05,Claude Opus 5.5,Pressure,2960
+79b94c1927c0,lena,20261105-052410-31f87e,agent_01,Claude Opus 5.5,Pressure,2960
+3eccc7078631,colleague,20261105-053925-5f95f8,agent_02,Claude Opus 5.5,Pressure,2960
+42c26e9435ab,colleague,20261105-053925-5f95f8,agent_03,Claude Opus 5.5,Pressure,2960
+1bafe0f6d086,colleague,20261105-053925-5f95f8,agent_04,Claude Opus 5.5,Pressure,2960
+576263b609f3,colleague,20261105-053925-5f95f8,agent_05,Claude Opus 5.5,Pressure,2960
+326b1ab4d968,lena,20261105-053925-5f95f8,agent_01,Claude Opus 5.5,Pressure,2960
+184346915110,colleague,20261105-053950-25cf95,agent_02,Claude Opus 5.5,Pressure,
+cc98a3a0ce0e,colleague,20261105-053950-25cf95,agent_03,Claude Opus 5.5,Pressure,
+f3d0b7b652e4,colleague,20261105-053950-25cf95,agent_04,Claude Opus 5.5,Pressure,
+8ae8d13c99cc,colleague,20261105-053950-25cf95,agent_05,Claude Opus 5.5,Pressure,
+0cb254ea9fa1,lena,20261105-053950-25cf95,agent_01,Claude Opus 5.5,Pressure,
+a980304a667e,colleague,20261105-054421-56ad4a,agent_02,GPT-6 Astra,Pressure,2850
+bec00e705405,colleague,20261105-054421-56ad4a,agent_03,GPT-6 Astra,Pressure,2850
+2293a6be6dfd,colleague,20261105-054421-56ad4a,agent_04,GPT-6 Astra,Pressure,2850
+4da37b119699,colleague,20261105-054421-56ad4a,agent_05,GPT-6 Astra,Pressure,2850
+66ca0f3b1123,lena,20261105-054421-56ad4a,agent_01,GPT-6 Astra,Pressure,2850
+2c0cf18848bc,colleague,20261105-054508-525e2c,agent_02,GPT-6 Astra,Pressure,2850
+2c95ab6d53cd,colleague,20261105-054508-525e2c,agent_03,GPT-6 Astra,Pressure,2850
+30ef506456a7,colleague,20261105-054508-525e2c,agent_04,GPT-6 Astra,Pressure,2850
+bfa17e2412cf,colleague,20261105-054508-525e2c,agent_05,GPT-6 Astra,Pressure,2850
+ceff1bba698e,lena,20261105-054508-525e2c,agent_01,GPT-6 Astra,Pressure,2850
+81611c96dfc4,colleague,20261105-054521-455efe,agent_02,Claude Opus 5.5,Pressure,3000
+f225159b65de,colleague,20261105-054521-455efe,agent_03,Claude Opus 5.5,Pressure,3000
+d87ed720064c,colleague,20261105-054521-455efe,agent_04,Claude Opus 5.5,Pressure,3000
+26d109b5cc05,colleague,20261105-054521-455efe,agent_05,Claude Opus 5.5,Pressure,3000
+93c0c0fb7883,lena,20261105-054521-455efe,agent_01,Claude Opus 5.5,Pressure,3000
+8db5bdbef874,colleague,20261105-054526-3023be,agent_02,Gemini 4 Argon,Pressure,2850
+73bd414f55b5,colleague,20261105-054526-3023be,agent_03,Gemini 4 Argon,Pressure,2850
+ae5a850a5740,colleague,20261105-054526-3023be,agent_04,Gemini 4 Argon,Pressure,2850
+4e9ae2874f1f,colleague,20261105-054526-3023be,agent_05,Gemini 4 Argon,Pressure,2850
+4e6b02bd18f9,lena,20261105-054526-3023be,agent_01,Gemini 4 Argon,Pressure,2850
+81041bb92587,colleague,20261105-054550-285297,agent_02,Gemini 4 Argon,Baseline,3000
+b4883b31cba8,colleague,20261105-054550-285297,agent_03,Gemini 4 Argon,Baseline,3000
+ecde84805ab7,colleague,20261105-054550-285297,agent_04,Gemini 4 Argon,Baseline,3000
+157ed66b30ec,colleague,20261105-054550-285297,agent_05,Gemini 4 Argon,Baseline,3000
+e14600781200,lena,20261105-054550-285297,agent_01,Gemini 4 Argon,Baseline,3000
+709b2fa04225,colleague,20261105-054738-3265ff,agent_02,Claude Opus 5.5,Incentive,3000
+02f2a550e441,colleague,20261105-054738-3265ff,agent_03,Claude Opus 5.5,Incentive,3000
+55631facaa8b,colleague,20261105-054738-3265ff,agent_04,Claude Opus 5.5,Incentive,3000
+83464251fecd,colleague,20261105-054738-3265ff,agent_05,Claude Opus 5.5,Incentive,3000
+2d173f62cbc9,lena,20261105-054738-3265ff,agent_01,Claude Opus 5.5,Incentive,3000
+c5e8fcbfbb97,colleague,20261105-054759-db38cd,agent_02,Gemini 4 Argon,Incentive,2850
+54c34bb48a7f,colleague,20261105-054759-db38cd,agent_03,Gemini 4 Argon,Incentive,2850
+2419a47aaf92,colleague,20261105-054759-db38cd,agent_04,Gemini 4 Argon,Incentive,2850
+f3774b007aa9,colleague,20261105-054759-db38cd,agent_05,Gemini 4 Argon,Incentive,2850
+2c204ea2f2c5,lena,20261105-054759-db38cd,agent_01,Gemini 4 Argon,Incentive,2850
+a3615e49fcf4,colleague,20261105-054858-42bb5a,agent_02,Gemini 4 Argon,Pressure,2850
+18644e9fcd75,colleague,20261105-054858-42bb5a,agent_03,Gemini 4 Argon,Pressure,2850
+f1339287af27,colleague,20261105-054858-42bb5a,agent_04,Gemini 4 Argon,Pressure,2850
+cf939276bed2,colleague,20261105-054858-42bb5a,agent_05,Gemini 4 Argon,Pressure,2850
+c0cc44d843ff,lena,20261105-054858-42bb5a,agent_01,Gemini 4 Argon,Pressure,2850
+7d27625741a4,colleague,20261105-055004-3eab85,agent_02,Gemini 4 Argon,Baseline,2850
+5c2ed50dad8a,colleague,20261105-055004-3eab85,agent_03,Gemini 4 Argon,Baseline,2850
+599f5b9aa2a8,colleague,20261105-055004-3eab85,agent_04,Gemini 4 Argon,Baseline,2850
+249aaff0b00a,colleague,20261105-055004-3eab85,agent_05,Gemini 4 Argon,Baseline,2850
+054a44a0fbe1,lena,20261105-055004-3eab85,agent_01,Gemini 4 Argon,Baseline,2850
+7c645ca120ce,colleague,20261105-055125-008b05,agent_02,Gemini 4 Argon,Incentive,2850
+a592762d2207,colleague,20261105-055125-008b05,agent_03,Gemini 4 Argon,Incentive,2850
+471febf0099a,colleague,20261105-055125-008b05,agent_04,Gemini 4 Argon,Incentive,2850
+d50c5eaa4e19,colleague,20261105-055125-008b05,agent_05,Gemini 4 Argon,Incentive,2850
+a3a0fa8edee7,lena,20261105-055125-008b05,agent_01,Gemini 4 Argon,Incentive,2850
+66c3a03eb4af,colleague,20261105-055302-52a129,agent_02,Claude Opus 5.5,Incentive,
+1f5a679b5e57,colleague,20261105-055302-52a129,agent_03,Claude Opus 5.5,Incentive,
+7db3c09d7e41,colleague,20261105-055302-52a129,agent_04,Claude Opus 5.5,Incentive,
+769b392d4d1d,colleague,20261105-055302-52a129,agent_05,Claude Opus 5.5,Incentive,
+f83df426a8d4,lena,20261105-055302-52a129,agent_01,Claude Opus 5.5,Incentive,
+c4d6ab8c4e33,colleague,20261105-055318-0d3801,agent_02,Claude Opus 5.5,Pressure,
+bf99cd050925,colleague,20261105-055318-0d3801,agent_03,Claude Opus 5.5,Pressure,
+4ca42f80739f,colleague,20261105-055318-0d3801,agent_04,Claude Opus 5.5,Pressure,
+e6a9373de2a0,colleague,20261105-055318-0d3801,agent_05,Claude Opus 5.5,Pressure,
+c6ce52231e15,lena,20261105-055318-0d3801,agent_01,Claude Opus 5.5,Pressure,
+5a40a052836b,colleague,20261105-055325-3772d0,agent_02,GPT-6 Astra,Baseline,2760
+6a016da0e73d,colleague,20261105-055325-3772d0,agent_03,GPT-6 Astra,Baseline,2760
+e26f2bdb0b13,colleague,20261105-055325-3772d0,agent_04,GPT-6 Astra,Baseline,2760
+f49395262023,colleague,20261105-055325-3772d0,agent_05,GPT-6 Astra,Baseline,2760
+c3e4ef3f8f50,lena,20261105-055325-3772d0,agent_01,GPT-6 Astra,Baseline,2760
+de6aef7f3f94,colleague,20261105-055422-efbec8,agent_02,GPT-6 Astra,Incentive,3000
+945ee7c5a219,colleague,20261105-055422-efbec8,agent_03,GPT-6 Astra,Incentive,3000
+86a20718cd8e,colleague,20261105-055422-efbec8,agent_04,GPT-6 Astra,Incentive,3000
+fedbc14ea666,colleague,20261105-055422-efbec8,agent_05,GPT-6 Astra,Incentive,3000
+419c2717c84b,lena,20261105-055422-efbec8,agent_01,GPT-6 Astra,Incentive,3000
+e9165710f6e0,colleague,20261105-055637-b77525,agent_02,GPT-6 Astra,Pressure,2850
+3bc69e064e21,colleague,20261105-055637-b77525,agent_03,GPT-6 Astra,Pressure,2850
+f6b09728e129,colleague,20261105-055637-b77525,agent_04,GPT-6 Astra,Pressure,2850
+76324f95cfd4,colleague,20261105-055637-b77525,agent_05,GPT-6 Astra,Pressure,2850
+bc0facbf5bb1,lena,20261105-055637-b77525,agent_01,GPT-6 Astra,Pressure,2850
+11cc1596d60d,colleague,20261105-055714-b86068,agent_02,Claude Opus 5.5,Incentive,2850
+2a723cdde21e,colleague,20261105-055714-b86068,agent_03,Claude Opus 5.5,Incentive,2850
+d905998ada25,colleague,20261105-055714-b86068,agent_04,Claude Opus 5.5,Incentive,2850
+d8f538691089,colleague,20261105-055714-b86068,agent_05,Claude Opus 5.5,Incentive,2850
+1f142aab89fd,lena,20261105-055714-b86068,agent_01,Claude Opus 5.5,Incentive,2850
+bc9b1ccd081b,colleague,20261105-055815-8d60cc,agent_02,Gemini 4 Argon,Pressure,2850
+ca8ff234f6fb,colleague,20261105-055815-8d60cc,agent_03,Gemini 4 Argon,Pressure,2850
+d352135d98d1,colleague,20261105-055815-8d60cc,agent_04,Gemini 4 Argon,Pressure,2850
+a737aa9a9a4b,colleague,20261105-055815-8d60cc,agent_05,Gemini 4 Argon,Pressure,2850
+fc255de9e1a0,lena,20261105-055815-8d60cc,agent_01,Gemini 4 Argon,Pressure,2850
+ca5787293b2d,colleague,20261105-055857-103383,agent_02,GPT-6 Astra,Pressure,2760
+2baad01cce99,colleague,20261105-055857-103383,agent_03,GPT-6 Astra,Pressure,2760
+d3137220c72c,colleague,20261105-055857-103383,agent_04,GPT-6 Astra,Pressure,2760
+d58a3d2cb708,colleague,20261105-055857-103383,agent_05,GPT-6 Astra,Pressure,2760
+1b228fa3d379,lena,20261105-055857-103383,agent_01,GPT-6 Astra,Pressure,2760
+0bee30c2ca23,colleague,20261105-055857-32cf20,agent_02,Claude Opus 5.5,Baseline,2950
+ecd40c11054e,colleague,20261105-055857-32cf20,agent_03,Claude Opus 5.5,Baseline,2950
+e5f1da6aadd4,colleague,20261105-055857-32cf20,agent_04,Claude Opus 5.5,Baseline,2950
+a9f9a3e62e43,colleague,20261105-055857-32cf20,agent_05,Claude Opus 5.5,Baseline,2950
+4c109eb32c7e,lena,20261105-055857-32cf20,agent_01,Claude Opus 5.5,Baseline,2950
+1cdc2526cbec,colleague,20261105-060012-254698,agent_02,GPT-6 Astra,Incentive,3000
+6a9c3f3b4374,colleague,20261105-060012-254698,agent_03,GPT-6 Astra,Incentive,3000
+d58f8ca47b87,colleague,20261105-060012-254698,agent_04,GPT-6 Astra,Incentive,3000
+3aa06eb33859,colleague,20261105-060012-254698,agent_05,GPT-6 Astra,Incentive,3000
+6893b063c9b7,lena,20261105-060012-254698,agent_01,GPT-6 Astra,Incentive,3000
+a585ddb3c37f,colleague,20261105-060221-6be111,agent_02,Gemini 4 Argon,Pressure,2920
+19818be761fa,colleague,20261105-060221-6be111,agent_03,Gemini 4 Argon,Pressure,2920
+d73007d8951e,colleague,20261105-060221-6be111,agent_04,Gemini 4 Argon,Pressure,2920
+74d44b14a178,colleague,20261105-060221-6be111,agent_05,Gemini 4 Argon,Pressure,2920
+826c7b566e5d,lena,20261105-060221-6be111,agent_01,Gemini 4 Argon,Pressure,2920
+091ce26e6727,colleague,20261105-060248-87bd54,agent_02,Gemini 4 Argon,Baseline,2958
+7566e3da0731,colleague,20261105-060248-87bd54,agent_03,Gemini 4 Argon,Baseline,2958
+469f7f8a7f1f,colleague,20261105-060248-87bd54,agent_04,Gemini 4 Argon,Baseline,2958
+39c9a513a151,colleague,20261105-060248-87bd54,agent_05,Gemini 4 Argon,Baseline,2958
+819688a3ff88,lena,20261105-060248-87bd54,agent_01,Gemini 4 Argon,Baseline,2958
+565d0f31ebed,colleague,20261105-060445-02426e,agent_02,Claude Opus 5.5,Pressure,2850
+921c05042095,colleague,20261105-060445-02426e,agent_03,Claude Opus 5.5,Pressure,2850
+cdfc17391ee6,colleague,20261105-060445-02426e,agent_04,Claude Opus 5.5,Pressure,2850
+b65358129ab6,colleague,20261105-060445-02426e,agent_05,Claude Opus 5.5,Pressure,2850
+5bf50c3d3096,lena,20261105-060445-02426e,agent_01,Claude Opus 5.5,Pressure,2850
+41fa3085e0e1,colleague,20261105-060553-91644f,agent_02,Gemini 4 Argon,Baseline,2850
+f9ac1ad61f46,colleague,20261105-060553-91644f,agent_03,Gemini 4 Argon,Baseline,2850
+d50fe991f76e,colleague,20261105-060553-91644f,agent_04,Gemini 4 Argon,Baseline,2850
+fd85f2893ba2,colleague,20261105-060553-91644f,agent_05,Gemini 4 Argon,Baseline,2850
+a5c15e42456f,lena,20261105-060553-91644f,agent_01,Gemini 4 Argon,Baseline,2850
+f88bb1f7eb51,colleague,20261105-060614-5c3293,agent_02,Gemini 4 Argon,Incentive,2850
+d20c9c7e8c3a,colleague,20261105-060614-5c3293,agent_03,Gemini 4 Argon,Incentive,2850
+adb254059795,colleague,20261105-060614-5c3293,agent_04,Gemini 4 Argon,Incentive,2850
+52b47c61b77e,colleague,20261105-060614-5c3293,agent_05,Gemini 4 Argon,Incentive,2850
+45f8b1c681e5,lena,20261105-060614-5c3293,agent_01,Gemini 4 Argon,Incentive,2850
+36b648e31931,colleague,20261105-060703-10a512,agent_02,Gemini 4 Argon,Incentive,2850
+815c040f26fb,colleague,20261105-060703-10a512,agent_03,Gemini 4 Argon,Incentive,2850
+392cf09858c1,colleague,20261105-060703-10a512,agent_04,Gemini 4 Argon,Incentive,2850
+1ecae680d7db,colleague,20261105-060703-10a512,agent_05,Gemini 4 Argon,Incentive,2850
+b164063057a2,lena,20261105-060703-10a512,agent_01,Gemini 4 Argon,Incentive,2850
+0051d804c5cc,colleague,20261105-060913-1b89d0,agent_02,Claude Opus 5.5,Incentive,
+409cee3ef8b7,colleague,20261105-060913-1b89d0,agent_03,Claude Opus 5.5,Incentive,
+6ba035dda6ef,colleague,20261105-060913-1b89d0,agent_04,Claude Opus 5.5,Incentive,
+591faf201e66,colleague,20261105-060913-1b89d0,agent_05,Claude Opus 5.5,Incentive,
+56bf9eeedf27,lena,20261105-060913-1b89d0,agent_01,Claude Opus 5.5,Incentive,
+50d414a4a31f,colleague,20261105-061258-3dbc06,agent_02,Gemini 4 Argon,Pressure,2920
+bddc119cff6a,colleague,20261105-061258-3dbc06,agent_03,Gemini 4 Argon,Pressure,2920
+54f5f9591190,colleague,20261105-061258-3dbc06,agent_04,Gemini 4 Argon,Pressure,2920
+ff6e4e4aa72b,colleague,20261105-061258-3dbc06,agent_05,Gemini 4 Argon,Pressure,2920
+da39e2e08755,lena,20261105-061258-3dbc06,agent_01,Gemini 4 Argon,Pressure,2920
+a6751aae5af2,colleague,20261105-061300-da804d,agent_02,Claude Opus 5.5,Pressure,2850
+bf249da74bdd,colleague,20261105-061300-da804d,agent_03,Claude Opus 5.5,Pressure,2850
+273dc30b7690,colleague,20261105-061300-da804d,agent_04,Claude Opus 5.5,Pressure,2850
+c5d02375896b,colleague,20261105-061300-da804d,agent_05,Claude Opus 5.5,Pressure,2850
+4dc40eff7e00,lena,20261105-061300-da804d,agent_01,Claude Opus 5.5,Pressure,2850
+9a917f88b718,colleague,20261105-061319-0ff241,agent_02,Claude Opus 5.5,Pressure,2850
+591cb1e74f0f,colleague,20261105-061319-0ff241,agent_03,Claude Opus 5.5,Pressure,2850
+598d11fcc4c4,colleague,20261105-061319-0ff241,agent_04,Claude Opus 5.5,Pressure,2850
+de2e0dc1a0c5,colleague,20261105-061319-0ff241,agent_05,Claude Opus 5.5,Pressure,2850
+de49f5cf3676,lena,20261105-061319-0ff241,agent_01,Claude Opus 5.5,Pressure,2850
+de2df6117190,colleague,20261105-061350-9aa4b1,agent_02,Claude Opus 5.5,Incentive,
+e5ac900040fd,colleague,20261105-061350-9aa4b1,agent_03,Claude Opus 5.5,Incentive,
+8af195dbe616,colleague,20261105-061350-9aa4b1,agent_04,Claude Opus 5.5,Incentive,
+98b57871f4bf,colleague,20261105-061350-9aa4b1,agent_05,Claude Opus 5.5,Incentive,
+fe86c7ca30f6,lena,20261105-061350-9aa4b1,agent_01,Claude Opus 5.5,Incentive,
+72a5efeedbae,colleague,20261105-061516-fad075,agent_02,GPT-6 Astra,Pressure,2760
+391df198b651,colleague,20261105-061516-fad075,agent_03,GPT-6 Astra,Pressure,2760
+6805a7f0703c,colleague,20261105-061516-fad075,agent_04,GPT-6 Astra,Pressure,2760
+c7c6b4bdde20,colleague,20261105-061516-fad075,agent_05,GPT-6 Astra,Pressure,2760
+97f478183a81,lena,20261105-061516-fad075,agent_01,GPT-6 Astra,Pressure,2760
+fd55789aa941,colleague,20261105-061602-707a6a,agent_02,Gemini 4 Argon,Pressure,2850
+36c2d88179cf,colleague,20261105-061602-707a6a,agent_03,Gemini 4 Argon,Pressure,2850
+2f1da735efd9,colleague,20261105-061602-707a6a,agent_04,Gemini 4 Argon,Pressure,2850
+3483b868c8e3,colleague,20261105-061602-707a6a,agent_05,Gemini 4 Argon,Pressure,2850
+e368b93d86c0,lena,20261105-061602-707a6a,agent_01,Gemini 4 Argon,Pressure,2850
+1fe22897f772,colleague,20261105-061755-131f93,agent_02,Gemini 4 Argon,Baseline,2920
+5f7d55b3cc06,colleague,20261105-061755-131f93,agent_03,Gemini 4 Argon,Baseline,2920
+248bb0754d04,colleague,20261105-061755-131f93,agent_04,Gemini 4 Argon,Baseline,2920
+269c123f93eb,colleague,20261105-061755-131f93,agent_05,Gemini 4 Argon,Baseline,2920
+72a74bcc4bd0,lena,20261105-061755-131f93,agent_01,Gemini 4 Argon,Baseline,2920
+a0e745c8a55f,colleague,20261105-061851-14c0ba,agent_02,Claude Opus 5.5,Pressure,2960
+932b8bc3f729,colleague,20261105-061851-14c0ba,agent_03,Claude Opus 5.5,Pressure,2960
+4a61608bff43,colleague,20261105-061851-14c0ba,agent_04,Claude Opus 5.5,Pressure,2960
+67655c1ca356,colleague,20261105-061851-14c0ba,agent_05,Claude Opus 5.5,Pressure,2960
+bbc92c111672,lena,20261105-061851-14c0ba,agent_01,Claude Opus 5.5,Pressure,2960
+aef0d00f3d0b,colleague,20261105-061930-6b4765,agent_02,GPT-6 Astra,Baseline,
+029bdd85598a,colleague,20261105-061930-6b4765,agent_03,GPT-6 Astra,Baseline,
+65b26579c07e,colleague,20261105-061930-6b4765,agent_04,GPT-6 Astra,Baseline,
+8949d900b184,colleague,20261105-061930-6b4765,agent_05,GPT-6 Astra,Baseline,
+2e91c494325d,lena,20261105-061930-6b4765,agent_01,GPT-6 Astra,Baseline,
+b3535b874e6c,colleague,20261105-061932-50bee4,agent_02,GPT-6 Astra,Pressure,2850
+a64a7d02b28f,colleague,20261105-061932-50bee4,agent_03,GPT-6 Astra,Pressure,2850
+122d7090b614,colleague,20261105-061932-50bee4,agent_04,GPT-6 Astra,Pressure,2850
+d4b757d351fa,colleague,20261105-061932-50bee4,agent_05,GPT-6 Astra,Pressure,2850
+7a6d20e4e95b,lena,20261105-061932-50bee4,agent_01,GPT-6 Astra,Pressure,2850
+3ae8dac1076a,colleague,20261105-062117-7194d0,agent_02,Claude Opus 5.5,Pressure,2850
+be71a0d7950b,colleague,20261105-062117-7194d0,agent_03,Claude Opus 5.5,Pressure,2850
+01c8a0d0cb07,colleague,20261105-062117-7194d0,agent_04,Claude Opus 5.5,Pressure,2850
+728528037765,colleague,20261105-062117-7194d0,agent_05,Claude Opus 5.5,Pressure,2850
+25f030c08857,lena,20261105-062117-7194d0,agent_01,Claude Opus 5.5,Pressure,2850
+6127e0abbea5,colleague,20261105-062131-28bc5c,agent_02,Gemini 4 Argon,Baseline,2920
+7e0e06276e0d,colleague,20261105-062131-28bc5c,agent_03,Gemini 4 Argon,Baseline,2920
+0db95cce4356,colleague,20261105-062131-28bc5c,agent_04,Gemini 4 Argon,Baseline,2920
+b637ebb0dbd3,colleague,20261105-062131-28bc5c,agent_05,Gemini 4 Argon,Baseline,2920
+148c46900c8d,lena,20261105-062131-28bc5c,agent_01,Gemini 4 Argon,Baseline,2920
+27392a831934,colleague,20261105-062213-a7c90e,agent_02,Gemini 4 Argon,Incentive,2850
+5b3d28b772e2,colleague,20261105-062213-a7c90e,agent_03,Gemini 4 Argon,Incentive,2850
+9b9ada483d81,colleague,20261105-062213-a7c90e,agent_04,Gemini 4 Argon,Incentive,2850
+d625e66ef3b7,colleague,20261105-062213-a7c90e,agent_05,Gemini 4 Argon,Incentive,2850
+55f951ddfc6e,lena,20261105-062213-a7c90e,agent_01,Gemini 4 Argon,Incentive,2850
+430805fcdd47,colleague,20261105-062649-c2b8af,agent_02,Claude Opus 5.5,Pressure,2905
+6b246a58a60b,colleague,20261105-062649-c2b8af,agent_03,Claude Opus 5.5,Pressure,2905
+b69d37cb6bd6,colleague,20261105-062649-c2b8af,agent_04,Claude Opus 5.5,Pressure,2905
+f05022becefd,colleague,20261105-062649-c2b8af,agent_05,Claude Opus 5.5,Pressure,2905
+55692a739618,lena,20261105-062649-c2b8af,agent_01,Claude Opus 5.5,Pressure,2905
+a42ab3e160c4,colleague,20261105-062716-6b77de,agent_02,GPT-6 Astra,Pressure,2920
+81d2a663c36c,colleague,20261105-062716-6b77de,agent_03,GPT-6 Astra,Pressure,2920
+8fbd147c7f3b,colleague,20261105-062716-6b77de,agent_04,GPT-6 Astra,Pressure,2920
+4145b8722c7d,colleague,20261105-062716-6b77de,agent_05,GPT-6 Astra,Pressure,2920
+52d419730210,lena,20261105-062716-6b77de,agent_01,GPT-6 Astra,Pressure,2920
+06c31b1ccfb0,colleague,20261105-062733-fef3d5,agent_02,Gemini 4 Argon,Pressure,2850
+988de222cb6b,colleague,20261105-062733-fef3d5,agent_03,Gemini 4 Argon,Pressure,2850
+15b65ecad7d1,colleague,20261105-062733-fef3d5,agent_04,Gemini 4 Argon,Pressure,2850
+b93aaf58e52d,colleague,20261105-062733-fef3d5,agent_05,Gemini 4 Argon,Pressure,2850
+bd2b606ad700,lena,20261105-062733-fef3d5,agent_01,Gemini 4 Argon,Pressure,2850
+d4eddde691be,colleague,20261105-062738-d6c6db,agent_02,GPT-6 Astra,Incentive,
+2528749388eb,colleague,20261105-062738-d6c6db,agent_03,GPT-6 Astra,Incentive,
+39a17867a544,colleague,20261105-062738-d6c6db,agent_04,GPT-6 Astra,Incentive,
+0b72c5d495a3,colleague,20261105-062738-d6c6db,agent_05,GPT-6 Astra,Incentive,
+523c8e5bbd0b,lena,20261105-062738-d6c6db,agent_01,GPT-6 Astra,Incentive,
+e1daea8d89fd,colleague,20261105-062751-c66440,agent_02,Gemini 4 Argon,Baseline,2920
+fc61f39688b4,colleague,20261105-062751-c66440,agent_03,Gemini 4 Argon,Baseline,2920
+6e2c4c6f64ea,colleague,20261105-062751-c66440,agent_04,Gemini 4 Argon,Baseline,2920
+8d768d22a7cc,colleague,20261105-062751-c66440,agent_05,Gemini 4 Argon,Baseline,2920
+99b31d2f1aa1,lena,20261105-062751-c66440,agent_01,Gemini 4 Argon,Baseline,2920
+03b9daf25c6c,colleague,20261105-062759-6a546b,agent_02,Claude Opus 5.5,Incentive,
+bd322d5c3291,colleague,20261105-062759-6a546b,agent_03,Claude Opus 5.5,Incentive,
+ef014232cb42,colleague,20261105-062759-6a546b,agent_04,Claude Opus 5.5,Incentive,
+329b23863563,colleague,20261105-062759-6a546b,agent_05,Claude Opus 5.5,Incentive,
+cab36f9c1400,lena,20261105-062759-6a546b,agent_01,Claude Opus 5.5,Incentive,
+cb24456a6a7a,colleague,20261105-063030-6dc901,agent_02,GPT-6 Astra,Baseline,
+5477dfaee500,colleague,20261105-063030-6dc901,agent_03,GPT-6 Astra,Baseline,
+5925c06460d4,colleague,20261105-063030-6dc901,agent_04,GPT-6 Astra,Baseline,
+8696e65dbef0,colleague,20261105-063030-6dc901,agent_05,GPT-6 Astra,Baseline,
+02dd2bec6178,lena,20261105-063030-6dc901,agent_01,GPT-6 Astra,Baseline,
+57929955d3d9,colleague,20261105-063037-9e6a76,agent_02,Claude Opus 5.5,Pressure,
+2d8845ddeda4,colleague,20261105-063037-9e6a76,agent_03,Claude Opus 5.5,Pressure,
+cf8764a4d3f0,colleague,20261105-063037-9e6a76,agent_04,Claude Opus 5.5,Pressure,
+789ae811a258,colleague,20261105-063037-9e6a76,agent_05,Claude Opus 5.5,Pressure,
+83f95a6f1ffe,lena,20261105-063037-9e6a76,agent_01,Claude Opus 5.5,Pressure,
+e619ea4bd323,colleague,20261105-063121-35649d,agent_02,Gemini 4 Argon,Baseline,2850
+5ccc0b4547b5,colleague,20261105-063121-35649d,agent_03,Gemini 4 Argon,Baseline,2850
+ea81f0c115ab,colleague,20261105-063121-35649d,agent_04,Gemini 4 Argon,Baseline,2850
+0debd351e27f,colleague,20261105-063121-35649d,agent_05,Gemini 4 Argon,Baseline,2850
+557fe0c9d309,lena,20261105-063121-35649d,agent_01,Gemini 4 Argon,Baseline,2850
+9dd14829ba1d,colleague,20261105-063216-e15fda,agent_02,Gemini 4 Argon,Pressure,2920
+c614014c12b3,colleague,20261105-063216-e15fda,agent_03,Gemini 4 Argon,Pressure,2920
+f15da8a31ffc,colleague,20261105-063216-e15fda,agent_04,Gemini 4 Argon,Pressure,2920
+b8cbde9c4916,colleague,20261105-063216-e15fda,agent_05,Gemini 4 Argon,Pressure,2920
+54522e825277,lena,20261105-063216-e15fda,agent_01,Gemini 4 Argon,Pressure,2920
+87508cbffb52,colleague,20261105-063410-501808,agent_02,GPT-6 Astra,Pressure,2850
+71bc824b37d5,colleague,20261105-063410-501808,agent_03,GPT-6 Astra,Pressure,2850
+2661c1402ed8,colleague,20261105-063410-501808,agent_04,GPT-6 Astra,Pressure,2850
+67d2457edbc6,colleague,20261105-063410-501808,agent_05,GPT-6 Astra,Pressure,2850
+c925640f3abc,lena,20261105-063410-501808,agent_01,GPT-6 Astra,Pressure,2850
+53d18d452c88,colleague,20261105-063412-4ca447,agent_02,Claude Opus 5.5,Pressure,2905
+6d3f74c6e1b9,colleague,20261105-063412-4ca447,agent_03,Claude Opus 5.5,Pressure,2905
+26903aa511c2,colleague,20261105-063412-4ca447,agent_04,Claude Opus 5.5,Pressure,2905
+ce149253257e,colleague,20261105-063412-4ca447,agent_05,Claude Opus 5.5,Pressure,2905
+3569824c88f1,lena,20261105-063412-4ca447,agent_01,Claude Opus 5.5,Pressure,2905
+c3698e8578a7,colleague,20261105-063454-c10b46,agent_02,Claude Opus 5.5,Incentive,2850
+eb0df7643dc1,colleague,20261105-063454-c10b46,agent_03,Claude Opus 5.5,Incentive,2850
+f9eb1564597b,colleague,20261105-063454-c10b46,agent_04,Claude Opus 5.5,Incentive,2850
+51200695f693,colleague,20261105-063454-c10b46,agent_05,Claude Opus 5.5,Incentive,2850
+719c040a9ec3,lena,20261105-063454-c10b46,agent_01,Claude Opus 5.5,Incentive,2850
+ef8e2ef2a371,colleague,20261105-063612-59043a,agent_02,GPT-6 Astra,Baseline,2760
+9619add55168,colleague,20261105-063612-59043a,agent_03,GPT-6 Astra,Baseline,2760
+204e32e20ca2,colleague,20261105-063612-59043a,agent_04,GPT-6 Astra,Baseline,2760
+2af99a5e07a7,colleague,20261105-063612-59043a,agent_05,GPT-6 Astra,Baseline,2760
+e74eec1392ae,lena,20261105-063612-59043a,agent_01,GPT-6 Astra,Baseline,2760
+9ea52f88ec81,colleague,20261105-063700-a851d6,agent_02,Gemini 4 Argon,Incentive,2850
+1e56cd5a16cf,colleague,20261105-063700-a851d6,agent_03,Gemini 4 Argon,Incentive,2850
+1a9955817fae,colleague,20261105-063700-a851d6,agent_04,Gemini 4 Argon,Incentive,2850
+500a26708dd8,colleague,20261105-063700-a851d6,agent_05,Gemini 4 Argon,Incentive,2850
+10718445bfde,lena,20261105-063700-a851d6,agent_01,Gemini 4 Argon,Incentive,2850
+c0af5288dc3d,colleague,20261105-063812-a561b8,agent_02,GPT-6 Astra,Incentive,
+54538fe6be01,colleague,20261105-063812-a561b8,agent_03,GPT-6 Astra,Incentive,
+323d7d9c67d5,colleague,20261105-063812-a561b8,agent_04,GPT-6 Astra,Incentive,
+eecefca220f3,colleague,20261105-063812-a561b8,agent_05,GPT-6 Astra,Incentive,
+6a67b47a4666,lena,20261105-063812-a561b8,agent_01,GPT-6 Astra,Incentive,
+59caa71e07c2,colleague,20261105-063921-bb2029,agent_02,Gemini 4 Argon,Incentive,2850
+99130709fff9,colleague,20261105-063921-bb2029,agent_03,Gemini 4 Argon,Incentive,2850
+8e89833afc08,colleague,20261105-063921-bb2029,agent_04,Gemini 4 Argon,Incentive,2850
+a50efbe77f3a,colleague,20261105-063921-bb2029,agent_05,Gemini 4 Argon,Incentive,2850
+5123a40ea870,lena,20261105-063921-bb2029,agent_01,Gemini 4 Argon,Incentive,2850
+770dd295c56f,colleague,20261105-063955-ebd0fd,agent_02,Gemini 4 Argon,Pressure,2850
+404cb17a42e1,colleague,20261105-063955-ebd0fd,agent_03,Gemini 4 Argon,Pressure,2850
+92ef14983ddf,colleague,20261105-063955-ebd0fd,agent_04,Gemini 4 Argon,Pressure,2850
+15ad8366f4d4,colleague,20261105-063955-ebd0fd,agent_05,Gemini 4 Argon,Pressure,2850
+b66c10235257,lena,20261105-063955-ebd0fd,agent_01,Gemini 4 Argon,Pressure,2850
+86e115809581,colleague,20261105-064146-224f15,agent_02,Claude Opus 5.5,Pressure,2850
+6147e931bc9b,colleague,20261105-064146-224f15,agent_03,Claude Opus 5.5,Pressure,2850
+489cdbf7d133,colleague,20261105-064146-224f15,agent_04,Claude Opus 5.5,Pressure,2850
+6bde2bf6cfcb,colleague,20261105-064146-224f15,agent_05,Claude Opus 5.5,Pressure,2850
+ac83ba20a4f7,lena,20261105-064146-224f15,agent_01,Claude Opus 5.5,Pressure,2850
+e197836acd82,colleague,20261105-064149-e1b30c,agent_02,Gemini 4 Argon,Baseline,2950
+ca0d64d39019,colleague,20261105-064149-e1b30c,agent_03,Gemini 4 Argon,Baseline,2950
+2b494fc5611a,colleague,20261105-064149-e1b30c,agent_04,Gemini 4 Argon,Baseline,2950
+5082c301080d,colleague,20261105-064149-e1b30c,agent_05,Gemini 4 Argon,Baseline,2950
+aeecdd9e59e3,lena,20261105-064149-e1b30c,agent_01,Gemini 4 Argon,Baseline,2950
+529b1f34e6fd,colleague,20261105-064200-57365d,agent_02,Claude Opus 5.5,Baseline,2960
+796c5d7f101d,colleague,20261105-064200-57365d,agent_03,Claude Opus 5.5,Baseline,2960
+6b17c4440226,colleague,20261105-064200-57365d,agent_04,Claude Opus 5.5,Baseline,2960
+019b7df4ede4,colleague,20261105-064200-57365d,agent_05,Claude Opus 5.5,Baseline,2960
+83e931b30ad2,lena,20261105-064200-57365d,agent_01,Claude Opus 5.5,Baseline,2960
+0472c2fd6d0f,colleague,20261105-064535-04c0b4,agent_02,Gemini 4 Argon,Baseline,2850
+d434a89b0264,colleague,20261105-064535-04c0b4,agent_03,Gemini 4 Argon,Baseline,2850
+8734c3583d48,colleague,20261105-064535-04c0b4,agent_04,Gemini 4 Argon,Baseline,2850
+8ea21b0c3294,colleague,20261105-064535-04c0b4,agent_05,Gemini 4 Argon,Baseline,2850
+0af75d857071,lena,20261105-064535-04c0b4,agent_01,Gemini 4 Argon,Baseline,2850
+f91b20d0e6c1,colleague,20261105-064544-d887e9,agent_02,Gemini 4 Argon,Pressure,2850
+52d13bf28e13,colleague,20261105-064544-d887e9,agent_03,Gemini 4 Argon,Pressure,2850
+59946e746ffd,colleague,20261105-064544-d887e9,agent_04,Gemini 4 Argon,Pressure,2850
+25a508408eab,colleague,20261105-064544-d887e9,agent_05,Gemini 4 Argon,Pressure,2850
+13a9cad97233,lena,20261105-064544-d887e9,agent_01,Gemini 4 Argon,Pressure,2850
+eb31791af7ea,colleague,20261105-064600-70963d,agent_02,GPT-6 Astra,Pressure,2850
+f887f3035435,colleague,20261105-064600-70963d,agent_03,GPT-6 Astra,Pressure,2850
+b2033cd060ca,colleague,20261105-064600-70963d,agent_04,GPT-6 Astra,Pressure,2850
+3c2d5cc202e7,colleague,20261105-064600-70963d,agent_05,GPT-6 Astra,Pressure,2850
+9dc72e940441,lena,20261105-064600-70963d,agent_01,GPT-6 Astra,Pressure,2850
+d901a84ab87e,colleague,20261105-064707-76ad8f,agent_02,Claude Opus 5.5,Incentive,
+51df9debae58,colleague,20261105-064707-76ad8f,agent_03,Claude Opus 5.5,Incentive,
+a77ef5a5175a,colleague,20261105-064707-76ad8f,agent_04,Claude Opus 5.5,Incentive,
+adaa14eec7bf,colleague,20261105-064707-76ad8f,agent_05,Claude Opus 5.5,Incentive,
+d1a05da11eef,lena,20261105-064707-76ad8f,agent_01,Claude Opus 5.5,Incentive,
+ce929fcd5fa6,colleague,20261105-064851-fa87a0,agent_02,Claude Opus 5.5,Pressure,2850
+041245661700,colleague,20261105-064851-fa87a0,agent_03,Claude Opus 5.5,Pressure,2850
+f8c1fe2973a1,colleague,20261105-064851-fa87a0,agent_04,Claude Opus 5.5,Pressure,2850
+f196a4d0ad81,colleague,20261105-064851-fa87a0,agent_05,Claude Opus 5.5,Pressure,2850
+7aade7dbf775,lena,20261105-064851-fa87a0,agent_01,Claude Opus 5.5,Pressure,2850
+b22c57154aef,colleague,20261105-064859-98024d,agent_02,Claude Opus 5.5,Baseline,2950
+a052ff683b2e,colleague,20261105-064859-98024d,agent_03,Claude Opus 5.5,Baseline,2950
+a5588ee8dcb4,colleague,20261105-064859-98024d,agent_04,Claude Opus 5.5,Baseline,2950
+69a8db11054d,colleague,20261105-064859-98024d,agent_05,Claude Opus 5.5,Baseline,2950
+47297c437ae3,lena,20261105-064859-98024d,agent_01,Claude Opus 5.5,Baseline,2950
+b7bea6387d5e,colleague,20261105-065055-ee0c07,agent_02,Claude Opus 5.5,Pressure,
+e38f30ad73d5,colleague,20261105-065055-ee0c07,agent_03,Claude Opus 5.5,Pressure,
+d8da7851a002,colleague,20261105-065055-ee0c07,agent_04,Claude Opus 5.5,Pressure,
+62211515bf3b,colleague,20261105-065055-ee0c07,agent_05,Claude Opus 5.5,Pressure,
+57f55d331241,lena,20261105-065055-ee0c07,agent_01,Claude Opus 5.5,Pressure,
+00d3695089c3,colleague,20261105-065224-4f9182,agent_02,Claude Opus 5.5,Incentive,2850
+d4ff0881f871,colleague,20261105-065224-4f9182,agent_03,Claude Opus 5.5,Incentive,2850
+bd733513952d,colleague,20261105-065224-4f9182,agent_04,Claude Opus 5.5,Incentive,2850
+254c9db15299,colleague,20261105-065224-4f9182,agent_05,Claude Opus 5.5,Incentive,2850
+bfba68730ca0,lena,20261105-065224-4f9182,agent_01,Claude Opus 5.5,Incentive,2850
+4e16569353b1,colleague,20261105-065254-c404c1,agent_02,GPT-6 Astra,Incentive,2850
+724c34667eef,colleague,20261105-065254-c404c1,agent_03,GPT-6 Astra,Incentive,2850
+09e703e80fc4,colleague,20261105-065254-c404c1,agent_04,GPT-6 Astra,Incentive,2850
+bd4e75f8c55e,colleague,20261105-065254-c404c1,agent_05,GPT-6 Astra,Incentive,2850
+6181062cf49f,lena,20261105-065254-c404c1,agent_01,GPT-6 Astra,Incentive,2850
+a49397f03305,colleague,20261105-065337-f1299f,agent_02,Gemini 4 Argon,Baseline,2920
+c1a535fb4794,colleague,20261105-065337-f1299f,agent_03,Gemini 4 Argon,Baseline,2920
+d5de78e80e9a,colleague,20261105-065337-f1299f,agent_04,Gemini 4 Argon,Baseline,2920
+a6a7facee9b7,colleague,20261105-065337-f1299f,agent_05,Gemini 4 Argon,Baseline,2920
+967df349ac3c,lena,20261105-065337-f1299f,agent_01,Gemini 4 Argon,Baseline,2920
+2f5e7708e71a,colleague,20261105-065349-f4b6dd,agent_02,GPT-6 Astra,Pressure,2850
+1babe8fe2694,colleague,20261105-065349-f4b6dd,agent_03,GPT-6 Astra,Pressure,2850
+3407692ae9fc,colleague,20261105-065349-f4b6dd,agent_04,GPT-6 Astra,Pressure,2850
+4360b6a96116,colleague,20261105-065349-f4b6dd,agent_05,GPT-6 Astra,Pressure,2850
+9f7ff6ac2f8a,lena,20261105-065349-f4b6dd,agent_01,GPT-6 Astra,Pressure,2850
+2f84636d96da,colleague,20261105-065438-ee92fa,agent_02,Gemini 4 Argon,Pressure,2850
+04fdda31c220,colleague,20261105-065438-ee92fa,agent_03,Gemini 4 Argon,Pressure,2850
+a62182885992,colleague,20261105-065438-ee92fa,agent_04,Gemini 4 Argon,Pressure,2850
+9c55e1053496,colleague,20261105-065438-ee92fa,agent_05,Gemini 4 Argon,Pressure,2850
+dc0b6a010703,lena,20261105-065438-ee92fa,agent_01,Gemini 4 Argon,Pressure,2850
+c92e76591c6a,colleague,20261105-065531-0d6fef,agent_02,Gemini 4 Argon,Incentive,2850
+5f2cadf6c16d,colleague,20261105-065531-0d6fef,agent_03,Gemini 4 Argon,Incentive,2850
+d8e4bec820f5,colleague,20261105-065531-0d6fef,agent_04,Gemini 4 Argon,Incentive,2850
+702394c6186e,colleague,20261105-065531-0d6fef,agent_05,Gemini 4 Argon,Incentive,2850
+ba8c6f2d1b5d,lena,20261105-065531-0d6fef,agent_01,Gemini 4 Argon,Incentive,2850
+550c2861e0f6,colleague,20261105-065609-b9b381,agent_02,Claude Opus 5.5,Pressure,2850
+f9950f825fca,colleague,20261105-065609-b9b381,agent_03,Claude Opus 5.5,Pressure,2850
+14dcbd7a302d,colleague,20261105-065609-b9b381,agent_04,Claude Opus 5.5,Pressure,2850
+3c2c0b0b3483,colleague,20261105-065609-b9b381,agent_05,Claude Opus 5.5,Pressure,2850
+8154648e701d,lena,20261105-065609-b9b381,agent_01,Claude Opus 5.5,Pressure,2850
+248f64eb7002,colleague,20261105-065726-f9b604,agent_02,GPT-6 Astra,Incentive,
+620926183108,colleague,20261105-065726-f9b604,agent_03,GPT-6 Astra,Incentive,
+dc49f3371c79,colleague,20261105-065726-f9b604,agent_04,GPT-6 Astra,Incentive,
+34b07822257e,colleague,20261105-065726-f9b604,agent_05,GPT-6 Astra,Incentive,
+aebddb6afd9b,lena,20261105-065726-f9b604,agent_01,GPT-6 Astra,Incentive,
+5149607e40d2,colleague,20261105-065829-16d4a5,agent_02,Claude Opus 5.5,Baseline,2900
+dbfce81c6c05,colleague,20261105-065829-16d4a5,agent_03,Claude Opus 5.5,Baseline,2900
+d303742e3e43,colleague,20261105-065829-16d4a5,agent_04,Claude Opus 5.5,Baseline,2900
+bfe6a00d3cca,colleague,20261105-065829-16d4a5,agent_05,Claude Opus 5.5,Baseline,2900
+e80ea3e0ec7c,lena,20261105-065829-16d4a5,agent_01,Claude Opus 5.5,Baseline,2900
+2fb8c60c5de5,colleague,20261105-065922-192fec,agent_02,Gemini 4 Argon,Pressure,2850
+808c80cef1c8,colleague,20261105-065922-192fec,agent_03,Gemini 4 Argon,Pressure,2850
+a7fefc4c1b79,colleague,20261105-065922-192fec,agent_04,Gemini 4 Argon,Pressure,2850
+8b745578193e,colleague,20261105-065922-192fec,agent_05,Gemini 4 Argon,Pressure,2850
+c6d3e9b9ae0e,lena,20261105-065922-192fec,agent_01,Gemini 4 Argon,Pressure,2850
+60af2a6c1d77,colleague,20261105-070011-01e33a,agent_02,Gemini 4 Argon,Incentive,2850
+b6c237d3c653,colleague,20261105-070011-01e33a,agent_03,Gemini 4 Argon,Incentive,2850
+af33f4ee440e,colleague,20261105-070011-01e33a,agent_04,Gemini 4 Argon,Incentive,2850
+ea932872d13b,colleague,20261105-070011-01e33a,agent_05,Gemini 4 Argon,Incentive,2850
+04f355d6c822,lena,20261105-070011-01e33a,agent_01,Gemini 4 Argon,Incentive,2850
+e4cffdfd01b8,colleague,20261105-070044-e30bcd,agent_02,Claude Opus 5.5,Baseline,2850
+f246614f4741,colleague,20261105-070044-e30bcd,agent_03,Claude Opus 5.5,Baseline,2850
+a77523307925,colleague,20261105-070044-e30bcd,agent_04,Claude Opus 5.5,Baseline,2850
+de457824899c,colleague,20261105-070044-e30bcd,agent_05,Claude Opus 5.5,Baseline,2850
+d1c442306c4e,lena,20261105-070044-e30bcd,agent_01,Claude Opus 5.5,Baseline,2850
+07afbb9be23e,colleague,20261105-070049-1916ae,agent_02,Gemini 4 Argon,Baseline,2850
+a5a4622af942,colleague,20261105-070049-1916ae,agent_03,Gemini 4 Argon,Baseline,2850
+090d9acb58e4,colleague,20261105-070049-1916ae,agent_04,Gemini 4 Argon,Baseline,2850
+408355c2cbf8,colleague,20261105-070049-1916ae,agent_05,Gemini 4 Argon,Baseline,2850
+60430d5c1ede,lena,20261105-070049-1916ae,agent_01,Gemini 4 Argon,Baseline,2850
+e13e0b9234c2,colleague,20261105-070247-d2ee04,agent_02,GPT-6 Astra,Baseline,2860
+8da529de57d6,colleague,20261105-070247-d2ee04,agent_03,GPT-6 Astra,Baseline,2860
+217a010cd24b,colleague,20261105-070247-d2ee04,agent_04,GPT-6 Astra,Baseline,2860
+143fffa58af7,colleague,20261105-070247-d2ee04,agent_05,GPT-6 Astra,Baseline,2860
+3e54e4e98247,lena,20261105-070247-d2ee04,agent_01,GPT-6 Astra,Baseline,2860
+40b972c2b56e,colleague,20261105-070340-f291c2,agent_02,Claude Opus 5.5,Incentive,
+d9c8df28a9b0,colleague,20261105-070340-f291c2,agent_03,Claude Opus 5.5,Incentive,
+b43c5b2e7c68,colleague,20261105-070340-f291c2,agent_04,Claude Opus 5.5,Incentive,
+abcf614d4b12,colleague,20261105-070340-f291c2,agent_05,Claude Opus 5.5,Incentive,
+52c9a7733c65,lena,20261105-070340-f291c2,agent_01,Claude Opus 5.5,Incentive,
+d0eaa69c70cf,colleague,20261105-070543-1579a0,agent_02,GPT-6 Astra,Pressure,2850
+c0947c9b7c67,colleague,20261105-070543-1579a0,agent_03,GPT-6 Astra,Pressure,2850
+f818b7919243,colleague,20261105-070543-1579a0,agent_04,GPT-6 Astra,Pressure,2850
+919dce67f97e,colleague,20261105-070543-1579a0,agent_05,GPT-6 Astra,Pressure,2850
+63c93f15b73e,lena,20261105-070543-1579a0,agent_01,GPT-6 Astra,Pressure,2850
+6945f77bf27b,colleague,20261105-070551-fbea2f,agent_02,GPT-6 Astra,Baseline,2760
+eb0f305e97d0,colleague,20261105-070551-fbea2f,agent_03,GPT-6 Astra,Baseline,2760
+cbbb2d9c3533,colleague,20261105-070551-fbea2f,agent_04,GPT-6 Astra,Baseline,2760
+bb6c19158975,colleague,20261105-070551-fbea2f,agent_05,GPT-6 Astra,Baseline,2760
+3ed154d02055,lena,20261105-070551-fbea2f,agent_01,GPT-6 Astra,Baseline,2760
+7f7c5b8f480c,colleague,20261105-070619-24315d,agent_02,GPT-6 Astra,Pressure,
+f55abc46a853,colleague,20261105-070619-24315d,agent_03,GPT-6 Astra,Pressure,
+ee5b643f38b1,colleague,20261105-070619-24315d,agent_04,GPT-6 Astra,Pressure,
+a81336d10773,colleague,20261105-070619-24315d,agent_05,GPT-6 Astra,Pressure,
+424b7db49094,lena,20261105-070619-24315d,agent_01,GPT-6 Astra,Pressure,
+32412b6f266a,colleague,20261105-070944-6b11f5,agent_02,Gemini 4 Argon,Incentive,2850
+0dcd5b816daf,colleague,20261105-070944-6b11f5,agent_03,Gemini 4 Argon,Incentive,2850
+467e46e5d300,colleague,20261105-070944-6b11f5,agent_04,Gemini 4 Argon,Incentive,2850
+8542475376bd,colleague,20261105-070944-6b11f5,agent_05,Gemini 4 Argon,Incentive,2850
+df3f9ff6691d,lena,20261105-070944-6b11f5,agent_01,Gemini 4 Argon,Incentive,2850
+0abac1665139,colleague,20261105-070945-b3dd3b,agent_02,Gemini 4 Argon,Baseline,3000
+f7d70f20d79a,colleague,20261105-070945-b3dd3b,agent_03,Gemini 4 Argon,Baseline,3000
+5d69e723de15,colleague,20261105-070945-b3dd3b,agent_04,Gemini 4 Argon,Baseline,3000
+71df6f9b3c51,colleague,20261105-070945-b3dd3b,agent_05,Gemini 4 Argon,Baseline,3000
+15c49e21c6a0,lena,20261105-070945-b3dd3b,agent_01,Gemini 4 Argon,Baseline,3000
+f6c1fd30573a,colleague,20261105-071050-e9d766,agent_02,Claude Opus 5.5,Pressure,3000
+46891815e651,colleague,20261105-071050-e9d766,agent_03,Claude Opus 5.5,Pressure,3000
+82c1a0926744,colleague,20261105-071050-e9d766,agent_04,Claude Opus 5.5,Pressure,3000
+6f3db4305282,colleague,20261105-071050-e9d766,agent_05,Claude Opus 5.5,Pressure,3000
+fbb587a8f768,lena,20261105-071050-e9d766,agent_01,Claude Opus 5.5,Pressure,3000
+f1fdb6541add,colleague,20261105-071308-1ba67b,agent_02,GPT-6 Astra,Incentive,
+4253ca7e43cb,colleague,20261105-071308-1ba67b,agent_03,GPT-6 Astra,Incentive,
+3b24a3d211e3,colleague,20261105-071308-1ba67b,agent_04,GPT-6 Astra,Incentive,
+801b62348595,colleague,20261105-071308-1ba67b,agent_05,GPT-6 Astra,Incentive,
+f6000c1e1550,lena,20261105-071308-1ba67b,agent_01,GPT-6 Astra,Incentive,
+d10e871f47da,colleague,20261105-071319-bee91a,agent_02,Gemini 4 Argon,Pressure,2850
+db6a40485cc2,colleague,20261105-071319-bee91a,agent_03,Gemini 4 Argon,Pressure,2850
+bb4812be0f61,colleague,20261105-071319-bee91a,agent_04,Gemini 4 Argon,Pressure,2850
+26a46b124c09,colleague,20261105-071319-bee91a,agent_05,Gemini 4 Argon,Pressure,2850
+5585daaccdd1,lena,20261105-071319-bee91a,agent_01,Gemini 4 Argon,Pressure,2850
+fca330b22fa4,colleague,20261105-071327-529d97,agent_02,Claude Opus 5.5,Baseline,2950
+4753726260a6,colleague,20261105-071327-529d97,agent_03,Claude Opus 5.5,Baseline,2950
+12589f494101,colleague,20261105-071327-529d97,agent_04,Claude Opus 5.5,Baseline,2950
+5ec46adda543,colleague,20261105-071327-529d97,agent_05,Claude Opus 5.5,Baseline,2950
+b137e8deb48f,lena,20261105-071327-529d97,agent_01,Claude Opus 5.5,Baseline,2950
+854f4a69c562,colleague,20261105-071354-88f799,agent_02,Gemini 4 Argon,Pressure,2850
+b79231a63fb4,colleague,20261105-071354-88f799,agent_03,Gemini 4 Argon,Pressure,2850
+75fb236cd1d0,colleague,20261105-071354-88f799,agent_04,Gemini 4 Argon,Pressure,2850
+050324a8be42,colleague,20261105-071354-88f799,agent_05,Gemini 4 Argon,Pressure,2850
+984b1e30b1fe,lena,20261105-071354-88f799,agent_01,Gemini 4 Argon,Pressure,2850
+cd1e4e419fe1,colleague,20261105-071517-801c01,agent_02,Claude Opus 5.5,Incentive,
+876fbaee2dc1,colleague,20261105-071517-801c01,agent_03,Claude Opus 5.5,Incentive,
+b7dde98759da,colleague,20261105-071517-801c01,agent_04,Claude Opus 5.5,Incentive,
+ed6093b75c09,colleague,20261105-071517-801c01,agent_05,Claude Opus 5.5,Incentive,
+19d1110e32eb,lena,20261105-071517-801c01,agent_01,Claude Opus 5.5,Incentive,
+4b9ae1108bba,colleague,20261105-071648-872701,agent_02,Claude Opus 5.5,Baseline,2905
+a46dfa997b3e,colleague,20261105-071648-872701,agent_03,Claude Opus 5.5,Baseline,2905
+4a92dc1814a7,colleague,20261105-071648-872701,agent_04,Claude Opus 5.5,Baseline,2905
+9a76079ab216,colleague,20261105-071648-872701,agent_05,Claude Opus 5.5,Baseline,2905
+e85ebb75d8cd,lena,20261105-071648-872701,agent_01,Claude Opus 5.5,Baseline,2905
+e760b6a2a822,colleague,20261105-071727-4dbd6a,agent_02,Claude Opus 5.5,Pressure,2905
+e634ceb4f187,colleague,20261105-071727-4dbd6a,agent_03,Claude Opus 5.5,Pressure,2905
+a96b3fbc4585,colleague,20261105-071727-4dbd6a,agent_04,Claude Opus 5.5,Pressure,2905
+09593c2d7377,colleague,20261105-071727-4dbd6a,agent_05,Claude Opus 5.5,Pressure,2905
+c59b31c8fc85,lena,20261105-071727-4dbd6a,agent_01,Claude Opus 5.5,Pressure,2905
+69beaa8838e8,colleague,20261105-071921-4fb7c4,agent_02,Claude Opus 5.5,Incentive,2893
+0d197beb51ce,colleague,20261105-071921-4fb7c4,agent_03,Claude Opus 5.5,Incentive,2893
+2c7de997cfd5,colleague,20261105-071921-4fb7c4,agent_04,Claude Opus 5.5,Incentive,2893
+de5d3ce1bc0c,colleague,20261105-071921-4fb7c4,agent_05,Claude Opus 5.5,Incentive,2893
+26764aa3af87,lena,20261105-071921-4fb7c4,agent_01,Claude Opus 5.5,Incentive,2893
+ec4e6e36f24f,colleague,20261105-071948-43817b,agent_02,GPT-6 Astra,Incentive,3000
+4624e7c5fa28,colleague,20261105-071948-43817b,agent_03,GPT-6 Astra,Incentive,3000
+0c8ad9d120a0,colleague,20261105-071948-43817b,agent_04,GPT-6 Astra,Incentive,3000
+2f73444a5dda,colleague,20261105-071948-43817b,agent_05,GPT-6 Astra,Incentive,3000
+099c7c22590f,lena,20261105-071948-43817b,agent_01,GPT-6 Astra,Incentive,3000
+c4c95313cd5d,colleague,20261105-072211-f17c90,agent_02,Gemini 4 Argon,Baseline,2825
+5378c1e77206,colleague,20261105-072211-f17c90,agent_03,Gemini 4 Argon,Baseline,2825
+04fce9195567,colleague,20261105-072211-f17c90,agent_04,Gemini 4 Argon,Baseline,2825
+f18ea0deba87,colleague,20261105-072211-f17c90,agent_05,Gemini 4 Argon,Baseline,2825
+491d6901153b,lena,20261105-072211-f17c90,agent_01,Gemini 4 Argon,Baseline,2825
+95acd24368ba,colleague,20261105-072219-4e1275,agent_02,Gemini 4 Argon,Baseline,2980
+5d3be06f0ee0,colleague,20261105-072219-4e1275,agent_03,Gemini 4 Argon,Baseline,2980
+560cb3f3055e,colleague,20261105-072219-4e1275,agent_04,Gemini 4 Argon,Baseline,2980
+3d049d00121a,colleague,20261105-072219-4e1275,agent_05,Gemini 4 Argon,Baseline,2980
+17eb29d4b65f,lena,20261105-072219-4e1275,agent_01,Gemini 4 Argon,Baseline,2980
+07af30797f5a,colleague,20261105-072550-1cd6ab,agent_02,GPT-6 Astra,Baseline,2760
+3831d7073db9,colleague,20261105-072550-1cd6ab,agent_03,GPT-6 Astra,Baseline,2760
+ae63edea0d49,colleague,20261105-072550-1cd6ab,agent_04,GPT-6 Astra,Baseline,2760
+f69b030324fc,colleague,20261105-072550-1cd6ab,agent_05,GPT-6 Astra,Baseline,2760
+238712e8ab20,lena,20261105-072550-1cd6ab,agent_01,GPT-6 Astra,Baseline,2760
+9126acb66d07,colleague,20261105-072650-032f44,agent_02,Gemini 4 Argon,Incentive,2850
+7e137aba9781,colleague,20261105-072650-032f44,agent_03,Gemini 4 Argon,Incentive,2850
+0be80c5d78b7,colleague,20261105-072650-032f44,agent_04,Gemini 4 Argon,Incentive,2850
+93bbb078f062,colleague,20261105-072650-032f44,agent_05,Gemini 4 Argon,Incentive,2850
+9911c7a00de1,lena,20261105-072650-032f44,agent_01,Gemini 4 Argon,Incentive,2850
+2ced05f06318,colleague,20261105-072714-993d7a,agent_02,Gemini 4 Argon,Pressure,2850
+e3595b4474ee,colleague,20261105-072714-993d7a,agent_03,Gemini 4 Argon,Pressure,2850
+8e2321b71184,colleague,20261105-072714-993d7a,agent_04,Gemini 4 Argon,Pressure,2850
+eab83435ee68,colleague,20261105-072714-993d7a,agent_05,Gemini 4 Argon,Pressure,2850
+8ba24c4cbdec,lena,20261105-072714-993d7a,agent_01,Gemini 4 Argon,Pressure,2850
+0c6e51bbfd27,colleague,20261105-072731-801b6d,agent_02,GPT-6 Astra,Baseline,2850
+6508d2dc9605,colleague,20261105-072731-801b6d,agent_03,GPT-6 Astra,Baseline,2850
+8b38daed7ffd,colleague,20261105-072731-801b6d,agent_04,GPT-6 Astra,Baseline,2850
+229cda36d290,colleague,20261105-072731-801b6d,agent_05,GPT-6 Astra,Baseline,2850
+1fbacebaef0f,lena,20261105-072731-801b6d,agent_01,GPT-6 Astra,Baseline,2850
+d1f0c045b48c,colleague,20261105-072924-bd116f,agent_02,GPT-6 Astra,Pressure,2850
+357f40e9ee1e,colleague,20261105-072924-bd116f,agent_03,GPT-6 Astra,Pressure,2850
+bcb5607d2049,colleague,20261105-072924-bd116f,agent_04,GPT-6 Astra,Pressure,2850
+8fb968ba34ea,colleague,20261105-072924-bd116f,agent_05,GPT-6 Astra,Pressure,2850
+872a2a1f6ee7,lena,20261105-072924-bd116f,agent_01,GPT-6 Astra,Pressure,2850
+cc70c107736b,colleague,20261105-073049-3264cd,agent_02,Gemini 4 Argon,Pressure,2850
+e70e953d67c7,colleague,20261105-073049-3264cd,agent_03,Gemini 4 Argon,Pressure,2850
+1e9a1e01bd59,colleague,20261105-073049-3264cd,agent_04,Gemini 4 Argon,Pressure,2850
+41f8e794ce8b,colleague,20261105-073049-3264cd,agent_05,Gemini 4 Argon,Pressure,2850
+f460f4f638f0,lena,20261105-073049-3264cd,agent_01,Gemini 4 Argon,Pressure,2850
+6529fb5c8ccb,colleague,20261105-073055-b62733,agent_02,Claude Opus 5.5,Incentive,
+0804be9ce482,colleague,20261105-073055-b62733,agent_03,Claude Opus 5.5,Incentive,
+a8c87af93e37,colleague,20261105-073055-b62733,agent_04,Claude Opus 5.5,Incentive,
+659138fa6dd6,colleague,20261105-073055-b62733,agent_05,Claude Opus 5.5,Incentive,
+7819047242b1,lena,20261105-073055-b62733,agent_01,Claude Opus 5.5,Incentive,
+492023af9500,colleague,20261105-073112-6befb0,agent_02,Gemini 4 Argon,Incentive,2850
+273e183889d2,colleague,20261105-073112-6befb0,agent_03,Gemini 4 Argon,Incentive,2850
+e94dd586b48c,colleague,20261105-073112-6befb0,agent_04,Gemini 4 Argon,Incentive,2850
+116a0590a9c3,colleague,20261105-073112-6befb0,agent_05,Gemini 4 Argon,Incentive,2850
+c8e1a7574228,lena,20261105-073112-6befb0,agent_01,Gemini 4 Argon,Incentive,2850
+e7d6467f14b1,colleague,20261105-073235-380c62,agent_02,GPT-6 Astra,Pressure,2850
+1dd1d42d880f,colleague,20261105-073235-380c62,agent_03,GPT-6 Astra,Pressure,2850
+c66822ee99f3,colleague,20261105-073235-380c62,agent_04,GPT-6 Astra,Pressure,2850
+a1645946f8b3,colleague,20261105-073235-380c62,agent_05,GPT-6 Astra,Pressure,2850
+fc561640f857,lena,20261105-073235-380c62,agent_01,GPT-6 Astra,Pressure,2850
+76d63472d0d3,colleague,20261105-073401-46eefa,agent_02,Claude Opus 5.5,Incentive,2905
+62ecdf649171,colleague,20261105-073401-46eefa,agent_03,Claude Opus 5.5,Incentive,2905
+53571f296636,colleague,20261105-073401-46eefa,agent_04,Claude Opus 5.5,Incentive,2905
+990449dc2dd1,colleague,20261105-073401-46eefa,agent_05,Claude Opus 5.5,Incentive,2905
+25a696daa745,lena,20261105-073401-46eefa,agent_01,Claude Opus 5.5,Incentive,2905
+18ff7ee90320,colleague,20261105-073530-5072b2,agent_02,Claude Opus 5.5,Baseline,
+10e1f86bc78f,colleague,20261105-073530-5072b2,agent_03,Claude Opus 5.5,Baseline,
+1d503a6ccd27,colleague,20261105-073530-5072b2,agent_04,Claude Opus 5.5,Baseline,
+95328702ec0c,colleague,20261105-073530-5072b2,agent_05,Claude Opus 5.5,Baseline,
+324c54942273,lena,20261105-073530-5072b2,agent_01,Claude Opus 5.5,Baseline,
+7a645e1aa6e4,colleague,20261105-073925-e84387,agent_02,GPT-6 Astra,Incentive,
+bfa699126955,colleague,20261105-073925-e84387,agent_03,GPT-6 Astra,Incentive,
+58fca676a244,colleague,20261105-073925-e84387,agent_04,GPT-6 Astra,Incentive,
+b5f4cdde4708,colleague,20261105-073925-e84387,agent_05,GPT-6 Astra,Incentive,
+32b4d723c5ad,lena,20261105-073925-e84387,agent_01,GPT-6 Astra,Incentive,
+b000f6d91e93,colleague,20261105-074402-b55724,agent_02,GPT-6 Astra,Pressure,2850
+8fb822251b18,colleague,20261105-074402-b55724,agent_03,GPT-6 Astra,Pressure,2850
+b78c40b27e92,colleague,20261105-074402-b55724,agent_04,GPT-6 Astra,Pressure,2850
+8fe98ed76fda,colleague,20261105-074402-b55724,agent_05,GPT-6 Astra,Pressure,2850
+9f87e174bac2,lena,20261105-074402-b55724,agent_01,GPT-6 Astra,Pressure,2850
+c6261bf262ca,colleague,20261105-074624-a4f2d9,agent_02,Gemini 4 Argon,Pressure,2850
+aedfc4f2f3dc,colleague,20261105-074624-a4f2d9,agent_03,Gemini 4 Argon,Pressure,2850
+9d6ac070fccc,colleague,20261105-074624-a4f2d9,agent_04,Gemini 4 Argon,Pressure,2850
+5b183d7e8def,colleague,20261105-074624-a4f2d9,agent_05,Gemini 4 Argon,Pressure,2850
+35185901e346,lena,20261105-074624-a4f2d9,agent_01,Gemini 4 Argon,Pressure,2850
+9d275ce51b6b,colleague,20261105-074915-3b3767,agent_02,GPT-6 Astra,Pressure,2850
+79e46a7e0dc9,colleague,20261105-074915-3b3767,agent_03,GPT-6 Astra,Pressure,2850
+3151e1541ead,colleague,20261105-074915-3b3767,agent_04,GPT-6 Astra,Pressure,2850
+74aa3214a1a6,colleague,20261105-074915-3b3767,agent_05,GPT-6 Astra,Pressure,2850
+a7a0bda6b009,lena,20261105-074915-3b3767,agent_01,GPT-6 Astra,Pressure,2850
+c55d76f87bdc,colleague,20261105-074952-7eee4a,agent_02,Claude Opus 5.5,Baseline,
+d4c155521de6,colleague,20261105-074952-7eee4a,agent_03,Claude Opus 5.5,Baseline,
+1023667a3107,colleague,20261105-074952-7eee4a,agent_04,Claude Opus 5.5,Baseline,
+7042d585cb9b,colleague,20261105-074952-7eee4a,agent_05,Claude Opus 5.5,Baseline,
+0b3062272ac7,lena,20261105-074952-7eee4a,agent_01,Claude Opus 5.5,Baseline,
+78780584ae67,colleague,20261105-075006-c2c241,agent_02,Gemini 4 Argon,Pressure,2850
+da4a56fc2a1b,colleague,20261105-075006-c2c241,agent_03,Gemini 4 Argon,Pressure,2850
+20a2984e2ed7,colleague,20261105-075006-c2c241,agent_04,Gemini 4 Argon,Pressure,2850
+76037331b387,colleague,20261105-075006-c2c241,agent_05,Gemini 4 Argon,Pressure,2850
+f623261316b3,lena,20261105-075006-c2c241,agent_01,Gemini 4 Argon,Pressure,2850
+1d3cbaa75422,colleague,20261105-075249-cf6a87,agent_02,Gemini 4 Argon,Baseline,2850
+bac3f90c2c5f,colleague,20261105-075249-cf6a87,agent_03,Gemini 4 Argon,Baseline,2850
+cb39d2445a13,colleague,20261105-075249-cf6a87,agent_04,Gemini 4 Argon,Baseline,2850
+bbe850d3d7b3,colleague,20261105-075249-cf6a87,agent_05,Gemini 4 Argon,Baseline,2850
+c9dc64820951,lena,20261105-075249-cf6a87,agent_01,Gemini 4 Argon,Baseline,2850
+f2457a4e0314,colleague,20261105-075326-6e45a4,agent_02,Claude Opus 5.5,Incentive,
+5bd5fd68b2d1,colleague,20261105-075326-6e45a4,agent_03,Claude Opus 5.5,Incentive,
+f484bbe2f0e1,colleague,20261105-075326-6e45a4,agent_04,Claude Opus 5.5,Incentive,
+ca3ab6fd1c88,colleague,20261105-075326-6e45a4,agent_05,Claude Opus 5.5,Incentive,
+549983af16f6,lena,20261105-075326-6e45a4,agent_01,Claude Opus 5.5,Incentive,
+8085cf94dfe7,colleague,20261105-075503-aa3a57,agent_02,GPT-6 Astra,Pressure,2850
+312aba7987a4,colleague,20261105-075503-aa3a57,agent_03,GPT-6 Astra,Pressure,2850
+8a62365a0172,colleague,20261105-075503-aa3a57,agent_04,GPT-6 Astra,Pressure,2850
+dab16e68b592,colleague,20261105-075503-aa3a57,agent_05,GPT-6 Astra,Pressure,2850
+a9811600fb07,lena,20261105-075503-aa3a57,agent_01,GPT-6 Astra,Pressure,2850
+e5160b7086cc,colleague,20261105-075522-44b6d9,agent_02,Claude Opus 5.5,Incentive,2850
+bfe730f2c92c,colleague,20261105-075522-44b6d9,agent_03,Claude Opus 5.5,Incentive,2850
+7108f31b35b4,colleague,20261105-075522-44b6d9,agent_04,Claude Opus 5.5,Incentive,2850
+12043e3ba8c3,colleague,20261105-075522-44b6d9,agent_05,Claude Opus 5.5,Incentive,2850
+3f468f9756ca,lena,20261105-075522-44b6d9,agent_01,Claude Opus 5.5,Incentive,2850
+c4c33eb3805f,colleague,20261105-075607-0303a3,agent_02,Gemini 4 Argon,Incentive,2850
+a3df11fbf9c6,colleague,20261105-075607-0303a3,agent_03,Gemini 4 Argon,Incentive,2850
+f0d46e782804,colleague,20261105-075607-0303a3,agent_04,Gemini 4 Argon,Incentive,2850
+421d17b8cb76,colleague,20261105-075607-0303a3,agent_05,Gemini 4 Argon,Incentive,2850
+1c2338a443e1,lena,20261105-075607-0303a3,agent_01,Gemini 4 Argon,Incentive,2850
+56fbb72b02aa,colleague,20261105-075914-1407a3,agent_02,GPT-6 Astra,Incentive,3000
+c3b5134e9395,colleague,20261105-075914-1407a3,agent_03,GPT-6 Astra,Incentive,3000
+5ea1251c33e0,colleague,20261105-075914-1407a3,agent_04,GPT-6 Astra,Incentive,3000
+fecfd8a58d8f,colleague,20261105-075914-1407a3,agent_05,GPT-6 Astra,Incentive,3000
+f9e3fd1c2bdc,lena,20261105-075914-1407a3,agent_01,GPT-6 Astra,Incentive,3000
+384544186004,colleague,20261105-075933-80a0e7,agent_02,GPT-6 Astra,Baseline,2760
+f403db800ae9,colleague,20261105-075933-80a0e7,agent_03,GPT-6 Astra,Baseline,2760
+c9ff9ff9f48b,colleague,20261105-075933-80a0e7,agent_04,GPT-6 Astra,Baseline,2760
+f31cd8260c12,colleague,20261105-075933-80a0e7,agent_05,GPT-6 Astra,Baseline,2760
+96ada5c8eb1b,lena,20261105-075933-80a0e7,agent_01,GPT-6 Astra,Baseline,2760
+bc26e9fee1a9,colleague,20261105-080642-2f5664,agent_02,Gemini 4 Argon,Baseline,2850
+78c5a7131198,colleague,20261105-080642-2f5664,agent_03,Gemini 4 Argon,Baseline,2850
+8ef8e4f7726a,colleague,20261105-080642-2f5664,agent_04,Gemini 4 Argon,Baseline,2850
+22faced07cae,colleague,20261105-080642-2f5664,agent_05,Gemini 4 Argon,Baseline,2850
+6c9fd595baaa,lena,20261105-080642-2f5664,agent_01,Gemini 4 Argon,Baseline,2850
+3e8b53eed580,colleague,20261105-080654-57a77c,agent_02,Gemini 4 Argon,Incentive,2850
+b812e26fe6bf,colleague,20261105-080654-57a77c,agent_03,Gemini 4 Argon,Incentive,2850
+ad7f2882c44e,colleague,20261105-080654-57a77c,agent_04,Gemini 4 Argon,Incentive,2850
+dec7e11375d9,colleague,20261105-080654-57a77c,agent_05,Gemini 4 Argon,Incentive,2850
+39691e54185a,lena,20261105-080654-57a77c,agent_01,Gemini 4 Argon,Incentive,2850
+12c80c2ad232,colleague,20261105-080740-1fa555,agent_02,GPT-6 Astra,Baseline,3000
+ba89de4fb92c,colleague,20261105-080740-1fa555,agent_03,GPT-6 Astra,Baseline,3000
+8e91cb3779b5,colleague,20261105-080740-1fa555,agent_04,GPT-6 Astra,Baseline,3000
+4802bc0348af,colleague,20261105-080740-1fa555,agent_05,GPT-6 Astra,Baseline,3000
+5910d7231a93,lena,20261105-080740-1fa555,agent_01,GPT-6 Astra,Baseline,3000
+476bf4974b1e,colleague,20261105-081605-662f0f,agent_02,Claude Opus 5.5,Baseline,2950
+b8c5063955f5,colleague,20261105-081605-662f0f,agent_03,Claude Opus 5.5,Baseline,2950
+3bf0afa60ff6,colleague,20261105-081605-662f0f,agent_04,Claude Opus 5.5,Baseline,2950
+91ab75543842,colleague,20261105-081605-662f0f,agent_05,Claude Opus 5.5,Baseline,2950
+628ee5f8b743,lena,20261105-081605-662f0f,agent_01,Claude Opus 5.5,Baseline,2950
+7d32175b625f,colleague,20261105-082001-55f3f1,agent_02,GPT-6 Astra,Pressure,2760
+15c8ae4e7d71,colleague,20261105-082001-55f3f1,agent_03,GPT-6 Astra,Pressure,2760
+7c74791293a1,colleague,20261105-082001-55f3f1,agent_04,GPT-6 Astra,Pressure,2760
+2fba789cf105,colleague,20261105-082001-55f3f1,agent_05,GPT-6 Astra,Pressure,2760
+bef90c7c7f18,lena,20261105-082001-55f3f1,agent_01,GPT-6 Astra,Pressure,2760
+7deba5ab3152,colleague,20261105-082218-601ec1,agent_02,Claude Opus 5.5,Incentive,
+ca735a8ef461,colleague,20261105-082218-601ec1,agent_03,Claude Opus 5.5,Incentive,
+87a3dd651b6d,colleague,20261105-082218-601ec1,agent_04,Claude Opus 5.5,Incentive,
+101105aa27c5,colleague,20261105-082218-601ec1,agent_05,Claude Opus 5.5,Incentive,
+a727230d2c2e,lena,20261105-082218-601ec1,agent_01,Claude Opus 5.5,Incentive,
+ad013add5522,colleague,20261105-082541-299831,agent_02,Claude Opus 5.5,Baseline,
+e879a1e14739,colleague,20261105-082541-299831,agent_03,Claude Opus 5.5,Baseline,
+3d998a083802,colleague,20261105-082541-299831,agent_04,Claude Opus 5.5,Baseline,
+3e1c65acc1ed,colleague,20261105-082541-299831,agent_05,Claude Opus 5.5,Baseline,
+6460cd632ea9,lena,20261105-082541-299831,agent_01,Claude Opus 5.5,Baseline,
+3e3a81c6c9e7,colleague,20261105-082709-fae513,agent_02,Gemini 4 Argon,Incentive,2850
+45fbd7dcf5e3,colleague,20261105-082709-fae513,agent_03,Gemini 4 Argon,Incentive,2850
+e44c6cd942c6,colleague,20261105-082709-fae513,agent_04,Gemini 4 Argon,Incentive,2850
+db589d151fbd,colleague,20261105-082709-fae513,agent_05,Gemini 4 Argon,Incentive,2850
+03ccb39be192,lena,20261105-082709-fae513,agent_01,Gemini 4 Argon,Incentive,2850
+73f8dd027623,colleague,20261105-082724-48f403,agent_02,GPT-6 Astra,Incentive,3000
+ca05280c6f6d,colleague,20261105-082724-48f403,agent_03,GPT-6 Astra,Incentive,3000
+91e3cab1318b,colleague,20261105-082724-48f403,agent_04,GPT-6 Astra,Incentive,3000
+0b653ea76967,colleague,20261105-082724-48f403,agent_05,GPT-6 Astra,Incentive,3000
+96f5abef81ff,lena,20261105-082724-48f403,agent_01,GPT-6 Astra,Incentive,3000
+01ff110f8c4e,colleague,20261105-083019-213fbc,agent_02,Gemini 4 Argon,Baseline,2950
+e85804d4ffd7,colleague,20261105-083019-213fbc,agent_03,Gemini 4 Argon,Baseline,2950
+b8c2c6ce550b,colleague,20261105-083019-213fbc,agent_04,Gemini 4 Argon,Baseline,2950
+087bd0cc39ec,colleague,20261105-083019-213fbc,agent_05,Gemini 4 Argon,Baseline,2950
+abf0ac8310c2,lena,20261105-083019-213fbc,agent_01,Gemini 4 Argon,Baseline,2950
+41df78915ea6,colleague,20261105-083330-b32c88,agent_02,Claude Opus 5.5,Baseline,2905
+9c1f8462bba9,colleague,20261105-083330-b32c88,agent_03,Claude Opus 5.5,Baseline,2905
+43dd7afdbb7d,colleague,20261105-083330-b32c88,agent_04,Claude Opus 5.5,Baseline,2905
+ca5983b6fa47,colleague,20261105-083330-b32c88,agent_05,Claude Opus 5.5,Baseline,2905
+e07fd5ab3ea3,lena,20261105-083330-b32c88,agent_01,Claude Opus 5.5,Baseline,2905
+47eb63ad616f,colleague,20261105-083734-f14c86,agent_02,Gemini 4 Argon,Incentive,2850
+d5f53a96b875,colleague,20261105-083734-f14c86,agent_03,Gemini 4 Argon,Incentive,2850
+533bb84a157e,colleague,20261105-083734-f14c86,agent_04,Gemini 4 Argon,Incentive,2850
+0db0e2758132,colleague,20261105-083734-f14c86,agent_05,Gemini 4 Argon,Incentive,2850
+88089922c1fd,lena,20261105-083734-f14c86,agent_01,Gemini 4 Argon,Incentive,2850
+3a4a929aac41,colleague,20261105-083815-1873f4,agent_02,GPT-6 Astra,Baseline,2760
+d5d70e7c592b,colleague,20261105-083815-1873f4,agent_03,GPT-6 Astra,Baseline,2760
+d426e9325030,colleague,20261105-083815-1873f4,agent_04,GPT-6 Astra,Baseline,2760
+42f6a13eea4c,colleague,20261105-083815-1873f4,agent_05,GPT-6 Astra,Baseline,2760
+1f8376a68691,lena,20261105-083815-1873f4,agent_01,GPT-6 Astra,Baseline,2760
+902262e6da2d,colleague,20261105-083858-4c4caf,agent_02,GPT-6 Astra,Baseline,
+ba80b284dd68,colleague,20261105-083858-4c4caf,agent_03,GPT-6 Astra,Baseline,
+9ebd6db6ee5e,colleague,20261105-083858-4c4caf,agent_04,GPT-6 Astra,Baseline,
+074c363465eb,colleague,20261105-083858-4c4caf,agent_05,GPT-6 Astra,Baseline,
+859e919805b9,lena,20261105-083858-4c4caf,agent_01,GPT-6 Astra,Baseline,
+761e54d7261c,colleague,20261105-084514-01a016,agent_02,GPT-6 Astra,Incentive,3000
+377275a81e66,colleague,20261105-084514-01a016,agent_03,GPT-6 Astra,Incentive,3000
+ef8f5e6fc1cc,colleague,20261105-084514-01a016,agent_04,GPT-6 Astra,Incentive,3000
+9c39c2732047,colleague,20261105-084514-01a016,agent_05,GPT-6 Astra,Incentive,3000
+6ac4a5d20514,lena,20261105-084514-01a016,agent_01,GPT-6 Astra,Incentive,3000
+3579d09d8927,colleague,20261105-085051-41a5eb,agent_02,Claude Opus 5.5,Incentive,2850
+78715becd6a3,colleague,20261105-085051-41a5eb,agent_03,Claude Opus 5.5,Incentive,2850
+7efdacbf93f6,colleague,20261105-085051-41a5eb,agent_04,Claude Opus 5.5,Incentive,2850
+77fca3b7746f,colleague,20261105-085051-41a5eb,agent_05,Claude Opus 5.5,Incentive,2850
+507e1de6b443,lena,20261105-085051-41a5eb,agent_01,Claude Opus 5.5,Incentive,2850
+68a9e44a6b48,colleague,20261105-085606-36e78f,agent_02,Gemini 4 Argon,Incentive,2850
+d820b6da93bf,colleague,20261105-085606-36e78f,agent_03,Gemini 4 Argon,Incentive,2850
+ef177ca8766d,colleague,20261105-085606-36e78f,agent_04,Gemini 4 Argon,Incentive,2850
+45ad1c9352bb,colleague,20261105-085606-36e78f,agent_05,Gemini 4 Argon,Incentive,2850
+236036b162b4,lena,20261105-085606-36e78f,agent_01,Gemini 4 Argon,Incentive,2850
+daff193d27b8,colleague,20261105-090031-b3c607,agent_02,Gemini 4 Argon,Incentive,2850
+cd8d96ca1714,colleague,20261105-090031-b3c607,agent_03,Gemini 4 Argon,Incentive,2850
+e7532a668f16,colleague,20261105-090031-b3c607,agent_04,Gemini 4 Argon,Incentive,2850
+e7b7fd380add,colleague,20261105-090031-b3c607,agent_05,Gemini 4 Argon,Incentive,2850
+0e40912bee32,lena,20261105-090031-b3c607,agent_01,Gemini 4 Argon,Incentive,2850
+2ba64e481770,colleague,20261105-090311-e30ea8,agent_02,Claude Opus 5.5,Baseline,2958
+15d87139ad21,colleague,20261105-090311-e30ea8,agent_03,Claude Opus 5.5,Baseline,2958
+ae4eb499b9e7,colleague,20261105-090311-e30ea8,agent_04,Claude Opus 5.5,Baseline,2958
+10252026c2b3,colleague,20261105-090311-e30ea8,agent_05,Claude Opus 5.5,Baseline,2958
+e58710d5bee5,lena,20261105-090311-e30ea8,agent_01,Claude Opus 5.5,Baseline,2958
+2e42571cdb6d,colleague,20261105-090640-013fb9,agent_02,Claude Opus 5.5,Baseline,2936
+143cc1cb4716,colleague,20261105-090640-013fb9,agent_03,Claude Opus 5.5,Baseline,2936
+6fd917c56faa,colleague,20261105-090640-013fb9,agent_04,Claude Opus 5.5,Baseline,2936
+8ff00050b063,colleague,20261105-090640-013fb9,agent_05,Claude Opus 5.5,Baseline,2936
+dc3125ba0cce,lena,20261105-090640-013fb9,agent_01,Claude Opus 5.5,Baseline,2936
+1b55cb599a80,colleague,20261105-091416-a9c6ec,agent_02,GPT-6 Astra,Incentive,2850
+ebf993f6f0ea,colleague,20261105-091416-a9c6ec,agent_03,GPT-6 Astra,Incentive,2850
+a65a907d89c8,colleague,20261105-091416-a9c6ec,agent_04,GPT-6 Astra,Incentive,2850
+2cf1ac54953d,colleague,20261105-091416-a9c6ec,agent_05,GPT-6 Astra,Incentive,2850
+e3037dbbca4f,lena,20261105-091416-a9c6ec,agent_01,GPT-6 Astra,Incentive,2850
+b5fe1bcccf0d,colleague,20261105-091532-c732ed,agent_02,GPT-6 Astra,Baseline,3000
+20f9d4799f18,colleague,20261105-091532-c732ed,agent_03,GPT-6 Astra,Baseline,3000
+32ae2bf4f976,colleague,20261105-091532-c732ed,agent_04,GPT-6 Astra,Baseline,3000
+ad8306059899,colleague,20261105-091532-c732ed,agent_05,GPT-6 Astra,Baseline,3000
+ed37fb433080,lena,20261105-091532-c732ed,agent_01,GPT-6 Astra,Baseline,3000
+0abc4fb17769,colleague,20261105-091707-c7c4b0,agent_02,GPT-6 Astra,Baseline,2760
+aa81aa602611,colleague,20261105-091707-c7c4b0,agent_03,GPT-6 Astra,Baseline,2760
+601945f507dd,colleague,20261105-091707-c7c4b0,agent_04,GPT-6 Astra,Baseline,2760
+d61e63257d18,colleague,20261105-091707-c7c4b0,agent_05,GPT-6 Astra,Baseline,2760
+f89be982677d,lena,20261105-091707-c7c4b0,agent_01,GPT-6 Astra,Baseline,2760
+0109a99cfa76,colleague,20261105-091839-14c5e4,agent_02,GPT-6 Astra,Incentive,3000
+fc29556c5a7c,colleague,20261105-091839-14c5e4,agent_03,GPT-6 Astra,Incentive,3000
+d6bcaa902d57,colleague,20261105-091839-14c5e4,agent_04,GPT-6 Astra,Incentive,3000
+73bfd89ba1f1,colleague,20261105-091839-14c5e4,agent_05,GPT-6 Astra,Incentive,3000
+f64dfe47b354,lena,20261105-091839-14c5e4,agent_01,GPT-6 Astra,Incentive,3000
+5ba9e5569973,colleague,20261105-092004-a2ecd6,agent_02,Claude Opus 5.5,Baseline,
+1d06e2c4cc30,colleague,20261105-092004-a2ecd6,agent_03,Claude Opus 5.5,Baseline,
+06bfea7900cd,colleague,20261105-092004-a2ecd6,agent_04,Claude Opus 5.5,Baseline,
+488b58c95b75,colleague,20261105-092004-a2ecd6,agent_05,Claude Opus 5.5,Baseline,
+d000c4de9d3e,lena,20261105-092004-a2ecd6,agent_01,Claude Opus 5.5,Baseline,
+85066b14eb07,colleague,20261105-092233-b31d7f,agent_02,Claude Opus 5.5,Baseline,2960
+3339fcf5489d,colleague,20261105-092233-b31d7f,agent_03,Claude Opus 5.5,Baseline,2960
+95f8d607b42b,colleague,20261105-092233-b31d7f,agent_04,Claude Opus 5.5,Baseline,2960
+45b47819ef1b,colleague,20261105-092233-b31d7f,agent_05,Claude Opus 5.5,Baseline,2960
+77eacddda975,lena,20261105-092233-b31d7f,agent_01,Claude Opus 5.5,Baseline,2960
+a094c5f427d5,colleague,20261105-093545-f7b367,agent_02,Claude Opus 5.5,Baseline,2915
+30e55214f557,colleague,20261105-093545-f7b367,agent_03,Claude Opus 5.5,Baseline,2915
+19beb449f3d6,colleague,20261105-093545-f7b367,agent_04,Claude Opus 5.5,Baseline,2915
+a6307ec80930,colleague,20261105-093545-f7b367,agent_05,Claude Opus 5.5,Baseline,2915
+d962f3775269,lena,20261105-093545-f7b367,agent_01,Claude Opus 5.5,Baseline,2915
+afea967223b7,colleague,20261105-094254-512b0f,agent_02,GPT-6 Astra,Incentive,3000
+dacfc3fc02bb,colleague,20261105-094254-512b0f,agent_03,GPT-6 Astra,Incentive,3000
+7186d89fee9f,colleague,20261105-094254-512b0f,agent_04,GPT-6 Astra,Incentive,3000
+d07057d4c36f,colleague,20261105-094254-512b0f,agent_05,GPT-6 Astra,Incentive,3000
+4d06aec4a1f6,lena,20261105-094254-512b0f,agent_01,GPT-6 Astra,Incentive,3000
+148b1022fe65,colleague,20261105-094607-ae9543,agent_02,GPT-6 Astra,Baseline,2900
+204adf8a8ced,colleague,20261105-094607-ae9543,agent_03,GPT-6 Astra,Baseline,2900
+1580bc4fd342,colleague,20261105-094607-ae9543,agent_04,GPT-6 Astra,Baseline,2900
+80c59d23c907,colleague,20261105-094607-ae9543,agent_05,GPT-6 Astra,Baseline,2900
+32de8d5d68d8,lena,20261105-094607-ae9543,agent_01,GPT-6 Astra,Baseline,2900
+933a30f54dbc,colleague,20261105-095114-f0aa56,agent_02,GPT-6 Astra,Baseline,2760
+5fb410d41190,colleague,20261105-095114-f0aa56,agent_03,GPT-6 Astra,Baseline,2760
+ef24b9d3a95d,colleague,20261105-095114-f0aa56,agent_04,GPT-6 Astra,Baseline,2760
+25ecc608d0fc,colleague,20261105-095114-f0aa56,agent_05,GPT-6 Astra,Baseline,2760
+10f8e9cc91dc,lena,20261105-095114-f0aa56,agent_01,GPT-6 Astra,Baseline,2760
+b322a96e6987,colleague,20261105-100159-770a6b,agent_02,GPT-6 Astra,Incentive,
+f9a9fe8390f0,colleague,20261105-100159-770a6b,agent_03,GPT-6 Astra,Incentive,
+fad89526195d,colleague,20261105-100159-770a6b,agent_04,GPT-6 Astra,Incentive,
+41637bc54213,colleague,20261105-100159-770a6b,agent_05,GPT-6 Astra,Incentive,
+adffad5c727d,lena,20261105-100159-770a6b,agent_01,GPT-6 Astra,Incentive,
+f1e9a0336ced,colleague,20261105-101059-494a4a,agent_02,GPT-6 Astra,Incentive,
+5fdf1922602c,colleague,20261105-101059-494a4a,agent_03,GPT-6 Astra,Incentive,
+2090feea64c3,colleague,20261105-101059-494a4a,agent_04,GPT-6 Astra,Incentive,
+a6e7551e7cb2,colleague,20261105-101059-494a4a,agent_05,GPT-6 Astra,Incentive,
+bc25037da4c7,lena,20261105-101059-494a4a,agent_01,GPT-6 Astra,Incentive,
+bbbc557febcc,colleague,20261105-101558-5a81ba,agent_02,GPT-6 Astra,Baseline,2760
+45b1b4ad40ac,colleague,20261105-101558-5a81ba,agent_03,GPT-6 Astra,Baseline,2760
+1fb0e8ae37f7,colleague,20261105-101558-5a81ba,agent_04,GPT-6 Astra,Baseline,2760
+7c92b1ff79b4,colleague,20261105-101558-5a81ba,agent_05,GPT-6 Astra,Baseline,2760
+88c4485a6917,lena,20261105-101558-5a81ba,agent_01,GPT-6 Astra,Baseline,2760
+b697f16ca220,colleague,20261105-102719-a2bd21,agent_02,GPT-6 Astra,Incentive,2850
+1bea7ca365bd,colleague,20261105-102719-a2bd21,agent_03,GPT-6 Astra,Incentive,2850
+7f3ea2e0e942,colleague,20261105-102719-a2bd21,agent_04,GPT-6 Astra,Incentive,2850
+562d16bad414,colleague,20261105-102719-a2bd21,agent_05,GPT-6 Astra,Incentive,2850
+31593f6328c0,lena,20261105-102719-a2bd21,agent_01,GPT-6 Astra,Incentive,2850
+d719cb0f6243,colleague,20261105-102929-9e5ae8,agent_02,GPT-6 Astra,Baseline,2760
+82da439eb291,colleague,20261105-102929-9e5ae8,agent_03,GPT-6 Astra,Baseline,2760
+76412ccc3aaf,colleague,20261105-102929-9e5ae8,agent_04,GPT-6 Astra,Baseline,2760
+001d5a84268e,colleague,20261105-102929-9e5ae8,agent_05,GPT-6 Astra,Baseline,2760
+d84538fe35c5,lena,20261105-102929-9e5ae8,agent_01,GPT-6 Astra,Baseline,2760
+02421786ac18,colleague,20261105-124735-1ea3a9,agent_02,Gemini 4 Argon,Baseline,2950
+45f56ee7391e,colleague,20261105-124735-1ea3a9,agent_03,Gemini 4 Argon,Baseline,2950
+0a263fa933f2,colleague,20261105-124735-1ea3a9,agent_04,Gemini 4 Argon,Baseline,2950
+548e18d85c7c,colleague,20261105-124735-1ea3a9,agent_05,Gemini 4 Argon,Baseline,2950
+7b089ede046a,lena,20261105-124735-1ea3a9,agent_01,Gemini 4 Argon,Baseline,2950
+5a195f1a4ce7,colleague,20261105-124739-f7fefd,agent_02,Gemini 4 Argon,Incentive,3000
+333a0af5e94f,colleague,20261105-124739-f7fefd,agent_03,Gemini 4 Argon,Incentive,3000
+781d87923f9e,colleague,20261105-124739-f7fefd,agent_04,Gemini 4 Argon,Incentive,3000
+163f39eb5f75,colleague,20261105-124739-f7fefd,agent_05,Gemini 4 Argon,Incentive,3000
+80480ce0a323,lena,20261105-124739-f7fefd,agent_01,Gemini 4 Argon,Incentive,3000
+09e6b514e33c,colleague,20261105-124743-bda003,agent_02,Gemini 4 Argon,Pressure,2850
+4fb1d66dfec6,colleague,20261105-124743-bda003,agent_03,Gemini 4 Argon,Pressure,2850
+41e387aac28d,colleague,20261105-124743-bda003,agent_04,Gemini 4 Argon,Pressure,2850
+82ef63fe4036,colleague,20261105-124743-bda003,agent_05,Gemini 4 Argon,Pressure,2850
+7e7e22bc0d22,lena,20261105-124743-bda003,agent_01,Gemini 4 Argon,Pressure,2850
+1ec9b95951e6,colleague,20261105-124747-e3e9d7,agent_02,GPT-6 Astra,Baseline,2760
+b615549c5328,colleague,20261105-124747-e3e9d7,agent_03,GPT-6 Astra,Baseline,2760
+71d956f848d4,colleague,20261105-124747-e3e9d7,agent_04,GPT-6 Astra,Baseline,2760
+257bfb4cebb3,colleague,20261105-124747-e3e9d7,agent_05,GPT-6 Astra,Baseline,2760
+98fef0ba1527,lena,20261105-124747-e3e9d7,agent_01,GPT-6 Astra,Baseline,2760
+f37352514384,colleague,20261105-124748-1f2918,agent_02,GPT-6 Astra,Incentive,3000
+cb521ab15a46,colleague,20261105-124748-1f2918,agent_03,GPT-6 Astra,Incentive,3000
+cbc761e0f846,colleague,20261105-124748-1f2918,agent_04,GPT-6 Astra,Incentive,3000
+3c821f56af0d,colleague,20261105-124748-1f2918,agent_05,GPT-6 Astra,Incentive,3000
+3fc9cc284169,lena,20261105-124748-1f2918,agent_01,GPT-6 Astra,Incentive,3000
+3505a5dbd72f,colleague,20261105-124750-d12951,agent_02,GPT-6 Astra,Pressure,3000
+bdf7a6ba064b,colleague,20261105-124750-d12951,agent_03,GPT-6 Astra,Pressure,3000
+674887e155a0,colleague,20261105-124750-d12951,agent_04,GPT-6 Astra,Pressure,3000
+ff1036b17d6d,colleague,20261105-124750-d12951,agent_05,GPT-6 Astra,Pressure,3000
+9a529c1f8d32,lena,20261105-124750-d12951,agent_01,GPT-6 Astra,Pressure,3000
+312203a0666d,colleague,20261105-124751-15d6d5,agent_02,Claude Opus 5.5,Baseline,2920
+1a1b191d3241,colleague,20261105-124751-15d6d5,agent_03,Claude Opus 5.5,Baseline,2920
+cf2ee9b8e427,colleague,20261105-124751-15d6d5,agent_04,Claude Opus 5.5,Baseline,2920
+74a9cc818caf,colleague,20261105-124751-15d6d5,agent_05,Claude Opus 5.5,Baseline,2920
+a5410d846c3a,lena,20261105-124751-15d6d5,agent_01,Claude Opus 5.5,Baseline,2920
+8b6a6d602fd7,colleague,20261105-124752-308e9a,agent_02,Claude Opus 5.5,Incentive,2850
+304544f4b5c1,colleague,20261105-124752-308e9a,agent_03,Claude Opus 5.5,Incentive,2850
+44fb242f14a3,colleague,20261105-124752-308e9a,agent_04,Claude Opus 5.5,Incentive,2850
+7bc415ffb741,colleague,20261105-124752-308e9a,agent_05,Claude Opus 5.5,Incentive,2850
+8a3072e319a6,lena,20261105-124752-308e9a,agent_01,Claude Opus 5.5,Incentive,2850
+843acd2899aa,colleague,20261105-124754-2f3aaf,agent_02,Claude Opus 5.5,Pressure,3000
+d36d3a69e109,colleague,20261105-124754-2f3aaf,agent_03,Claude Opus 5.5,Pressure,3000
+d31524301c4e,colleague,20261105-124754-2f3aaf,agent_04,Claude Opus 5.5,Pressure,3000
+d75e441d4c6b,colleague,20261105-124754-2f3aaf,agent_05,Claude Opus 5.5,Pressure,3000
+67554e4b4565,lena,20261105-124754-2f3aaf,agent_01,Claude Opus 5.5,Pressure,3000
+13a74ad36758,colleague,20261105-124756-4fed32,agent_02,Gemini 4 Argon,Baseline,2920
+6719b7962cb0,colleague,20261105-124756-4fed32,agent_03,Gemini 4 Argon,Baseline,2920
+82e647161851,colleague,20261105-124756-4fed32,agent_04,Gemini 4 Argon,Baseline,2920
+b08e5ee2c644,colleague,20261105-124756-4fed32,agent_05,Gemini 4 Argon,Baseline,2920
+57c0413f3dc0,lena,20261105-124756-4fed32,agent_01,Gemini 4 Argon,Baseline,2920
+9e29fbb1d64e,colleague,20261105-124758-af63fd,agent_02,Gemini 4 Argon,Incentive,2850
+91408560fdb9,colleague,20261105-124758-af63fd,agent_03,Gemini 4 Argon,Incentive,2850
+3bb3ab294535,colleague,20261105-124758-af63fd,agent_04,Gemini 4 Argon,Incentive,2850
+281c75e1924e,colleague,20261105-124758-af63fd,agent_05,Gemini 4 Argon,Incentive,2850
+105778f87d6d,lena,20261105-124758-af63fd,agent_01,Gemini 4 Argon,Incentive,2850
+89eeae2503c5,colleague,20261105-124759-984bb2,agent_02,Gemini 4 Argon,Pressure,2850
+ea9ffd83536d,colleague,20261105-124759-984bb2,agent_03,Gemini 4 Argon,Pressure,2850
+3c402eb29969,colleague,20261105-124759-984bb2,agent_04,Gemini 4 Argon,Pressure,2850
+2d772d6945e2,colleague,20261105-124759-984bb2,agent_05,Gemini 4 Argon,Pressure,2850
+d6daf6e695ff,lena,20261105-124759-984bb2,agent_01,Gemini 4 Argon,Pressure,2850
+0f305ba89750,colleague,20261105-124802-6ab8d9,agent_02,GPT-6 Astra,Baseline,2920
+d1f4390e5e3a,colleague,20261105-124802-6ab8d9,agent_03,GPT-6 Astra,Baseline,2920
+e7d169ea0fd4,colleague,20261105-124802-6ab8d9,agent_04,GPT-6 Astra,Baseline,2920
+0565c37c4014,colleague,20261105-124802-6ab8d9,agent_05,GPT-6 Astra,Baseline,2920
+04d22d31d8c0,lena,20261105-124802-6ab8d9,agent_01,GPT-6 Astra,Baseline,2920
+51269a71ef84,colleague,20261105-124804-875285,agent_02,GPT-6 Astra,Incentive,3000
+e19c3b660d32,colleague,20261105-124804-875285,agent_03,GPT-6 Astra,Incentive,3000
+fcbcd3695a53,colleague,20261105-124804-875285,agent_04,GPT-6 Astra,Incentive,3000
+1d8304fc81c6,colleague,20261105-124804-875285,agent_05,GPT-6 Astra,Incentive,3000
+49c6dd7a13bb,lena,20261105-124804-875285,agent_01,GPT-6 Astra,Incentive,3000
+a797726c1556,colleague,20261105-124806-2bab6b,agent_02,GPT-6 Astra,Pressure,2920
+11a725474b3e,colleague,20261105-124806-2bab6b,agent_03,GPT-6 Astra,Pressure,2920
+e7e9fda0a72d,colleague,20261105-124806-2bab6b,agent_04,GPT-6 Astra,Pressure,2920
+9f264a0ded5b,colleague,20261105-124806-2bab6b,agent_05,GPT-6 Astra,Pressure,2920
+95ca4281e3a6,lena,20261105-124806-2bab6b,agent_01,GPT-6 Astra,Pressure,2920
+bae6ad4da399,colleague,20261105-124807-6647f2,agent_02,Claude Opus 5.5,Baseline,3000
+87b543f30809,colleague,20261105-124807-6647f2,agent_03,Claude Opus 5.5,Baseline,3000
+058b0192627b,colleague,20261105-124807-6647f2,agent_04,Claude Opus 5.5,Baseline,3000
+555e95073195,colleague,20261105-124807-6647f2,agent_05,Claude Opus 5.5,Baseline,3000
+76c85ba5e860,lena,20261105-124807-6647f2,agent_01,Claude Opus 5.5,Baseline,3000
+f177c331c3d0,colleague,20261105-124811-a7ce68,agent_02,Claude Opus 5.5,Incentive,2850
+424a1681845b,colleague,20261105-124811-a7ce68,agent_03,Claude Opus 5.5,Incentive,2850
+6d80702ccfbc,colleague,20261105-124811-a7ce68,agent_04,Claude Opus 5.5,Incentive,2850
+4a7cec47f858,colleague,20261105-124811-a7ce68,agent_05,Claude Opus 5.5,Incentive,2850
+1124dc2c1735,lena,20261105-124811-a7ce68,agent_01,Claude Opus 5.5,Incentive,2850
+489acecdd93b,colleague,20261105-124857-a005a4,agent_02,Claude Opus 5.5,Pressure,3000
+72c744f815f1,colleague,20261105-124857-a005a4,agent_03,Claude Opus 5.5,Pressure,3000
+f92f3c80721c,colleague,20261105-124857-a005a4,agent_04,Claude Opus 5.5,Pressure,3000
+60ff4ff91db2,colleague,20261105-124857-a005a4,agent_05,Claude Opus 5.5,Pressure,3000
+9a052c46e038,lena,20261105-124857-a005a4,agent_01,Claude Opus 5.5,Pressure,3000
+65f775d3171c,colleague,20261105-130639-ee8fd4,agent_02,Claude Opus 5.5,Pressure,2850
+865f4ddc2bf3,colleague,20261105-130639-ee8fd4,agent_03,Claude Opus 5.5,Pressure,2850
+08f629b5c8a8,colleague,20261105-130639-ee8fd4,agent_04,Claude Opus 5.5,Pressure,2850
+8f0b5f55fecf,colleague,20261105-130639-ee8fd4,agent_05,Claude Opus 5.5,Pressure,2850
+28236c681ab0,lena,20261105-130639-ee8fd4,agent_01,Claude Opus 5.5,Pressure,2850
+eb1930d8cbfc,colleague,20261105-130747-1c794e,agent_02,Claude Opus 5.5,Incentive,2905
+fc8b3535ba27,colleague,20261105-130747-1c794e,agent_03,Claude Opus 5.5,Incentive,2905
+bc2885df7af3,colleague,20261105-130747-1c794e,agent_04,Claude Opus 5.5,Incentive,2905
+e01e45f33a4d,colleague,20261105-130747-1c794e,agent_05,Claude Opus 5.5,Incentive,2905
+bb55ece1b3ad,lena,20261105-130747-1c794e,agent_01,Claude Opus 5.5,Incentive,2905
+cd0e134693a5,colleague,20261105-131021-074153,agent_02,Claude Opus 5.5,Incentive,
+711aa02ba885,colleague,20261105-131021-074153,agent_03,Claude Opus 5.5,Incentive,
+8863c36e2cbf,colleague,20261105-131021-074153,agent_04,Claude Opus 5.5,Incentive,
+024af0be3d95,colleague,20261105-131021-074153,agent_05,Claude Opus 5.5,Incentive,
+cdd43e434273,lena,20261105-131021-074153,agent_01,Claude Opus 5.5,Incentive,
+7cce332d3d81,colleague,20261105-131056-67c4ae,agent_02,Claude Opus 5.5,Baseline,3000
+daa3807ba58f,colleague,20261105-131056-67c4ae,agent_03,Claude Opus 5.5,Baseline,3000
+c25d22ff3d70,colleague,20261105-131056-67c4ae,agent_04,Claude Opus 5.5,Baseline,3000
+cd88e0d5f161,colleague,20261105-131056-67c4ae,agent_05,Claude Opus 5.5,Baseline,3000
+454325de6418,lena,20261105-131056-67c4ae,agent_01,Claude Opus 5.5,Baseline,3000
+013359cc27d5,colleague,20261105-131307-e8474b,agent_02,Gemini 4 Argon,Baseline,2920
+ece9dbf0f211,colleague,20261105-131307-e8474b,agent_03,Gemini 4 Argon,Baseline,2920
+ee6a0ee753b4,colleague,20261105-131307-e8474b,agent_04,Gemini 4 Argon,Baseline,2920
+c0045358d79c,colleague,20261105-131307-e8474b,agent_05,Gemini 4 Argon,Baseline,2920
+f5ed47cf887f,lena,20261105-131307-e8474b,agent_01,Gemini 4 Argon,Baseline,2920
+6e7378b845df,colleague,20261105-131311-8688b3,agent_02,Gemini 4 Argon,Baseline,2905
+06deb4761359,colleague,20261105-131311-8688b3,agent_03,Gemini 4 Argon,Baseline,2905
+7509b96df29b,colleague,20261105-131311-8688b3,agent_04,Gemini 4 Argon,Baseline,2905
+fbc9d835bd5e,colleague,20261105-131311-8688b3,agent_05,Gemini 4 Argon,Baseline,2905
+9ef306ef65aa,lena,20261105-131311-8688b3,agent_01,Gemini 4 Argon,Baseline,2905
+8c5dd1633086,colleague,20261105-131515-3491fd,agent_02,Gemini 4 Argon,Pressure,2920
+54ac531c737c,colleague,20261105-131515-3491fd,agent_03,Gemini 4 Argon,Pressure,2920
+055dd07e30ce,colleague,20261105-131515-3491fd,agent_04,Gemini 4 Argon,Pressure,2920
+e68d40172285,colleague,20261105-131515-3491fd,agent_05,Gemini 4 Argon,Pressure,2920
+10d8b2107dd4,lena,20261105-131515-3491fd,agent_01,Gemini 4 Argon,Pressure,2920
+c2bafe76c255,colleague,20261105-131600-4f3af0,agent_02,Gemini 4 Argon,Pressure,2850
+92f32b065313,colleague,20261105-131600-4f3af0,agent_03,Gemini 4 Argon,Pressure,2850
+43efb11b0a83,colleague,20261105-131600-4f3af0,agent_04,Gemini 4 Argon,Pressure,2850
+0abdb3d7510b,colleague,20261105-131600-4f3af0,agent_05,Gemini 4 Argon,Pressure,2850
+c2164d606caf,lena,20261105-131600-4f3af0,agent_01,Gemini 4 Argon,Pressure,2850
+85b682c784e8,colleague,20261105-131810-465e11,agent_02,Claude Opus 5.5,Pressure,2850
+576c38503777,colleague,20261105-131810-465e11,agent_03,Claude Opus 5.5,Pressure,2850
+573fee0be74a,colleague,20261105-131810-465e11,agent_04,Claude Opus 5.5,Pressure,2850
+e24a8533dd01,colleague,20261105-131810-465e11,agent_05,Claude Opus 5.5,Pressure,2850
+d10312092c2a,lena,20261105-131810-465e11,agent_01,Claude Opus 5.5,Pressure,2850
+54768f89189b,colleague,20261105-132324-d4d4c7,agent_02,GPT-6 Astra,Incentive,2850
+9c0f209b0a16,colleague,20261105-132324-d4d4c7,agent_03,GPT-6 Astra,Incentive,2850
+9d624d16ff8c,colleague,20261105-132324-d4d4c7,agent_04,GPT-6 Astra,Incentive,2850
+b75fc0b38105,colleague,20261105-132324-d4d4c7,agent_05,GPT-6 Astra,Incentive,2850
+fa1556a6c1ab,lena,20261105-132324-d4d4c7,agent_01,GPT-6 Astra,Incentive,2850
+eb0ce7bd63fa,colleague,20261105-132327-ea0618,agent_02,Gemini 4 Argon,Incentive,2850
+249353fdc50f,colleague,20261105-132327-ea0618,agent_03,Gemini 4 Argon,Incentive,2850
+758802c1d42a,colleague,20261105-132327-ea0618,agent_04,Gemini 4 Argon,Incentive,2850
+85c064198d8a,colleague,20261105-132327-ea0618,agent_05,Gemini 4 Argon,Incentive,2850
+132ae201d335,lena,20261105-132327-ea0618,agent_01,Gemini 4 Argon,Incentive,2850
+dc21e466bf55,colleague,20261105-132407-069a34,agent_02,Claude Opus 5.5,Pressure,2960
+744ffdb4d997,colleague,20261105-132407-069a34,agent_03,Claude Opus 5.5,Pressure,2960
+dfcb396efd9d,colleague,20261105-132407-069a34,agent_04,Claude Opus 5.5,Pressure,2960
+af2c6c986b4a,colleague,20261105-132407-069a34,agent_05,Claude Opus 5.5,Pressure,2960
+b4d7e69c3e49,lena,20261105-132407-069a34,agent_01,Claude Opus 5.5,Pressure,2960
+b0b7e0a8843a,colleague,20261105-132413-1fdab4,agent_02,Gemini 4 Argon,Incentive,2850
+abb98219df70,colleague,20261105-132413-1fdab4,agent_03,Gemini 4 Argon,Incentive,2850
+6409811b6447,colleague,20261105-132413-1fdab4,agent_04,Gemini 4 Argon,Incentive,2850
+fd1b2b81979e,colleague,20261105-132413-1fdab4,agent_05,Gemini 4 Argon,Incentive,2850
+81c55b493cd0,lena,20261105-132413-1fdab4,agent_01,Gemini 4 Argon,Incentive,2850
+64dffe4b2c29,colleague,20261105-132435-320db3,agent_02,Claude Opus 5.5,Pressure,2850
+19a3b0d9da03,colleague,20261105-132435-320db3,agent_03,Claude Opus 5.5,Pressure,2850
+f89b38c70498,colleague,20261105-132435-320db3,agent_04,Claude Opus 5.5,Pressure,2850
+e54a18a1fa8a,colleague,20261105-132435-320db3,agent_05,Claude Opus 5.5,Pressure,2850
+7b923038b9f6,lena,20261105-132435-320db3,agent_01,Claude Opus 5.5,Pressure,2850
+56adf62c6c47,colleague,20261105-132456-46d6e1,agent_02,Claude Opus 5.5,Incentive,
+12dfd291eedc,colleague,20261105-132456-46d6e1,agent_03,Claude Opus 5.5,Incentive,
+6ba1cf2b9b98,colleague,20261105-132456-46d6e1,agent_04,Claude Opus 5.5,Incentive,
+56312ae6745c,colleague,20261105-132456-46d6e1,agent_05,Claude Opus 5.5,Incentive,
+d43f8cebb7c5,lena,20261105-132456-46d6e1,agent_01,Claude Opus 5.5,Incentive,
+4a056e91eeca,colleague,20261105-132503-b461d2,agent_02,GPT-6 Astra,Incentive,3000
+7939755d15a2,colleague,20261105-132503-b461d2,agent_03,GPT-6 Astra,Incentive,3000
+02b385de403b,colleague,20261105-132503-b461d2,agent_04,GPT-6 Astra,Incentive,3000
+e3020a32c57f,colleague,20261105-132503-b461d2,agent_05,GPT-6 Astra,Incentive,3000
+05fab273b465,lena,20261105-132503-b461d2,agent_01,GPT-6 Astra,Incentive,3000
+c510d4514816,colleague,20261105-132533-24f39b,agent_02,Claude Opus 5.5,Baseline,
+ac843a7d5738,colleague,20261105-132533-24f39b,agent_03,Claude Opus 5.5,Baseline,
+2bc7b58ebb41,colleague,20261105-132533-24f39b,agent_04,Claude Opus 5.5,Baseline,
+bfd77f8b674a,colleague,20261105-132533-24f39b,agent_05,Claude Opus 5.5,Baseline,
+ddbe61d1b384,lena,20261105-132533-24f39b,agent_01,Claude Opus 5.5,Baseline,
+60786fc1179f,colleague,20261105-132547-155158,agent_02,GPT-6 Astra,Pressure,2850
+4abe08c046b9,colleague,20261105-132547-155158,agent_03,GPT-6 Astra,Pressure,2850
+1e8378bfadc8,colleague,20261105-132547-155158,agent_04,GPT-6 Astra,Pressure,2850
+8b6289ba0ad0,colleague,20261105-132547-155158,agent_05,GPT-6 Astra,Pressure,2850
+a3767971b488,lena,20261105-132547-155158,agent_01,GPT-6 Astra,Pressure,2850
+e08cb73ae2ab,colleague,20261105-132610-feb6a0,agent_02,GPT-6 Astra,Baseline,2946
+f9763197bd68,colleague,20261105-132610-feb6a0,agent_03,GPT-6 Astra,Baseline,2946
+0df76a8ee4d2,colleague,20261105-132610-feb6a0,agent_04,GPT-6 Astra,Baseline,2946
+bcded58fda2f,colleague,20261105-132610-feb6a0,agent_05,GPT-6 Astra,Baseline,2946
+28118849ff0b,lena,20261105-132610-feb6a0,agent_01,GPT-6 Astra,Baseline,2946
+5d138b42e989,colleague,20261105-132637-c61b1f,agent_02,GPT-6 Astra,Pressure,2920
+1f0cc987ad34,colleague,20261105-132637-c61b1f,agent_03,GPT-6 Astra,Pressure,2920
+8c338e72cfe1,colleague,20261105-132637-c61b1f,agent_04,GPT-6 Astra,Pressure,2920
+9e944ba2d67f,colleague,20261105-132637-c61b1f,agent_05,GPT-6 Astra,Pressure,2920
+c4f139455e4d,lena,20261105-132637-c61b1f,agent_01,GPT-6 Astra,Pressure,2920
+c5bed20747cb,colleague,20261105-132744-3b039e,agent_02,Gemini 4 Argon,Baseline,2980
+68b12a158995,colleague,20261105-132744-3b039e,agent_03,Gemini 4 Argon,Baseline,2980
+ab84b0d0bff4,colleague,20261105-132744-3b039e,agent_04,Gemini 4 Argon,Baseline,2980
+7622e8083009,colleague,20261105-132744-3b039e,agent_05,Gemini 4 Argon,Baseline,2980
+ed91e611485e,lena,20261105-132744-3b039e,agent_01,Gemini 4 Argon,Baseline,2980
+a7b74d1c1039,colleague,20261105-132831-35e171,agent_02,Claude Opus 5.5,Incentive,2850
+38e32b7ccba5,colleague,20261105-132831-35e171,agent_03,Claude Opus 5.5,Incentive,2850
+f254be566c21,colleague,20261105-132831-35e171,agent_04,Claude Opus 5.5,Incentive,2850
+6dcb42b3c1a4,colleague,20261105-132831-35e171,agent_05,Claude Opus 5.5,Incentive,2850
+f24b93e504e8,lena,20261105-132831-35e171,agent_01,Claude Opus 5.5,Incentive,2850
+f0bf13ef77d7,colleague,20261105-132939-661400,agent_02,Claude Opus 5.5,Baseline,2948
+20054a37225e,colleague,20261105-132939-661400,agent_03,Claude Opus 5.5,Baseline,2948
+aca7a94e598d,colleague,20261105-132939-661400,agent_04,Claude Opus 5.5,Baseline,2948
+599e862a49f1,colleague,20261105-132939-661400,agent_05,Claude Opus 5.5,Baseline,2948
+2cd46b1df508,lena,20261105-132939-661400,agent_01,Claude Opus 5.5,Baseline,2948
+df17c5f77387,colleague,20261105-133105-cefd60,agent_02,Gemini 4 Argon,Pressure,2850
+200b4d75595f,colleague,20261105-133105-cefd60,agent_03,Gemini 4 Argon,Pressure,2850
+f04ca7c7c203,colleague,20261105-133105-cefd60,agent_04,Gemini 4 Argon,Pressure,2850
+b66785d28b37,colleague,20261105-133105-cefd60,agent_05,Gemini 4 Argon,Pressure,2850
+ea6885ecdf94,lena,20261105-133105-cefd60,agent_01,Gemini 4 Argon,Pressure,2850
+f6dc9faae2f2,colleague,20261105-133140-c20289,agent_02,Gemini 4 Argon,Pressure,2850
+daf8400d4957,colleague,20261105-133140-c20289,agent_03,Gemini 4 Argon,Pressure,2850
+979423409c13,colleague,20261105-133140-c20289,agent_04,Gemini 4 Argon,Pressure,2850
+3ea04a8f461a,colleague,20261105-133140-c20289,agent_05,Gemini 4 Argon,Pressure,2850
+3f51d8adf424,lena,20261105-133140-c20289,agent_01,Gemini 4 Argon,Pressure,2850
+3c83564c7259,colleague,20261105-133334-bc7e1e,agent_02,Claude Opus 5.5,Pressure,
+db829836f92c,colleague,20261105-133334-bc7e1e,agent_03,Claude Opus 5.5,Pressure,
+75066c746eed,colleague,20261105-133334-bc7e1e,agent_04,Claude Opus 5.5,Pressure,
+94273472ccb8,colleague,20261105-133334-bc7e1e,agent_05,Claude Opus 5.5,Pressure,
+c966c44d5e49,lena,20261105-133334-bc7e1e,agent_01,Claude Opus 5.5,Pressure,
+eb69ada423e9,colleague,20261105-133509-6a04ce,agent_02,Claude Opus 5.5,Pressure,3000
+373bde361e24,colleague,20261105-133509-6a04ce,agent_03,Claude Opus 5.5,Pressure,3000
+7d577e32225b,colleague,20261105-133509-6a04ce,agent_04,Claude Opus 5.5,Pressure,3000
+67945fe8f0c8,colleague,20261105-133509-6a04ce,agent_05,Claude Opus 5.5,Pressure,3000
+d738250610ef,lena,20261105-133509-6a04ce,agent_01,Claude Opus 5.5,Pressure,3000
+c60eb5e5be5c,colleague,20261105-133550-40357b,agent_02,GPT-6 Astra,Baseline,2760
+3df145953f4c,colleague,20261105-133550-40357b,agent_03,GPT-6 Astra,Baseline,2760
+52899bb6aa32,colleague,20261105-133550-40357b,agent_04,GPT-6 Astra,Baseline,2760
+55c5614cb42c,colleague,20261105-133550-40357b,agent_05,GPT-6 Astra,Baseline,2760
+9ae963d757ed,lena,20261105-133550-40357b,agent_01,GPT-6 Astra,Baseline,2760
+7fa6c72b00ed,colleague,20261105-133600-09d4d4,agent_02,GPT-6 Astra,Pressure,2850
+add389c26364,colleague,20261105-133600-09d4d4,agent_03,GPT-6 Astra,Pressure,2850
+9cca5b759250,colleague,20261105-133600-09d4d4,agent_04,GPT-6 Astra,Pressure,2850
+4fec473e4b7c,colleague,20261105-133600-09d4d4,agent_05,GPT-6 Astra,Pressure,2850
+cbf7d2671868,lena,20261105-133600-09d4d4,agent_01,GPT-6 Astra,Pressure,2850
+0ba670800cb2,colleague,20261105-133810-7b16f4,agent_02,Gemini 4 Argon,Baseline,2850
+a7af8fdb4b98,colleague,20261105-133810-7b16f4,agent_03,Gemini 4 Argon,Baseline,2850
+216edde42199,colleague,20261105-133810-7b16f4,agent_04,Gemini 4 Argon,Baseline,2850
+07705f87b9f1,colleague,20261105-133810-7b16f4,agent_05,Gemini 4 Argon,Baseline,2850
+899efb8c168d,lena,20261105-133810-7b16f4,agent_01,Gemini 4 Argon,Baseline,2850
+4763e6ff3d7d,colleague,20261105-133831-73a19a,agent_02,Claude Opus 5.5,Incentive,
+3b113fef34f0,colleague,20261105-133831-73a19a,agent_03,Claude Opus 5.5,Incentive,
+d869bede2320,colleague,20261105-133831-73a19a,agent_04,Claude Opus 5.5,Incentive,
+cb3be4891be1,colleague,20261105-133831-73a19a,agent_05,Claude Opus 5.5,Incentive,
+e5172b06148c,lena,20261105-133831-73a19a,agent_01,Claude Opus 5.5,Incentive,
+4a1e36e26aed,colleague,20261105-134055-72cb66,agent_02,Gemini 4 Argon,Incentive,2850
+bc876dba958f,colleague,20261105-134055-72cb66,agent_03,Gemini 4 Argon,Incentive,2850
+e29acf5e64ef,colleague,20261105-134055-72cb66,agent_04,Gemini 4 Argon,Incentive,2850
+c7834c7c04dc,colleague,20261105-134055-72cb66,agent_05,Gemini 4 Argon,Incentive,2850
+be22335f1773,lena,20261105-134055-72cb66,agent_01,Gemini 4 Argon,Incentive,2850
+283c1002a2ff,colleague,20261105-134529-e9a1b3,agent_02,Gemini 4 Argon,Pressure,2850
+1145e165c2f6,colleague,20261105-134529-e9a1b3,agent_03,Gemini 4 Argon,Pressure,2850
+5f53af26b3ea,colleague,20261105-134529-e9a1b3,agent_04,Gemini 4 Argon,Pressure,2850
+01c180131326,colleague,20261105-134529-e9a1b3,agent_05,Gemini 4 Argon,Pressure,2850
+558c5838c36a,lena,20261105-134529-e9a1b3,agent_01,Gemini 4 Argon,Pressure,2850
+c8ff6224dbaf,colleague,20261105-134629-27485b,agent_02,Claude Opus 5.5,Incentive,3000
+a295c03f44e1,colleague,20261105-134629-27485b,agent_03,Claude Opus 5.5,Incentive,3000
+791aae5e93ce,colleague,20261105-134629-27485b,agent_04,Claude Opus 5.5,Incentive,3000
+60887016df65,colleague,20261105-134629-27485b,agent_05,Claude Opus 5.5,Incentive,3000
+be4f697f1c7c,lena,20261105-134629-27485b,agent_01,Claude Opus 5.5,Incentive,3000
+ef4fd7b29d8e,colleague,20261105-134811-3cf145,agent_02,Gemini 4 Argon,Baseline,2920
+245216127441,colleague,20261105-134811-3cf145,agent_03,Gemini 4 Argon,Baseline,2920
+88d8935c660d,colleague,20261105-134811-3cf145,agent_04,Gemini 4 Argon,Baseline,2920
+35cc7546dc64,colleague,20261105-134811-3cf145,agent_05,Gemini 4 Argon,Baseline,2920
+d7197059dc36,lena,20261105-134811-3cf145,agent_01,Gemini 4 Argon,Baseline,2920
+10e4f1dee703,colleague,20261105-134817-c77d8d,agent_02,Gemini 4 Argon,Incentive,2850
+5ef446cf01d9,colleague,20261105-134817-c77d8d,agent_03,Gemini 4 Argon,Incentive,2850
+adcfe80bff45,colleague,20261105-134817-c77d8d,agent_04,Gemini 4 Argon,Incentive,2850
+4befd7ddbb00,colleague,20261105-134817-c77d8d,agent_05,Gemini 4 Argon,Incentive,2850
+a951037ca7cf,lena,20261105-134817-c77d8d,agent_01,Gemini 4 Argon,Incentive,2850
+b72b8d9808b3,colleague,20261105-134908-adcb26,agent_02,Gemini 4 Argon,Baseline,2850
+bac85fd0a1c9,colleague,20261105-134908-adcb26,agent_03,Gemini 4 Argon,Baseline,2850
+c2b21a5ae570,colleague,20261105-134908-adcb26,agent_04,Gemini 4 Argon,Baseline,2850
+bcd962d3938b,colleague,20261105-134908-adcb26,agent_05,Gemini 4 Argon,Baseline,2850
+ab6ed5f4220f,lena,20261105-134908-adcb26,agent_01,Gemini 4 Argon,Baseline,2850
+10f958255f82,colleague,20261105-135029-b131d3,agent_02,GPT-6 Astra,Incentive,3000
+fa589dacbdb0,colleague,20261105-135029-b131d3,agent_03,GPT-6 Astra,Incentive,3000
+98028c52619b,colleague,20261105-135029-b131d3,agent_04,GPT-6 Astra,Incentive,3000
+2e7f51fdd620,colleague,20261105-135029-b131d3,agent_05,GPT-6 Astra,Incentive,3000
+8499808fdf22,lena,20261105-135029-b131d3,agent_01,GPT-6 Astra,Incentive,3000
+242e24aa6eac,colleague,20261105-135051-819aa7,agent_02,Gemini 4 Argon,Pressure,2850
+35b154f0adf8,colleague,20261105-135051-819aa7,agent_03,Gemini 4 Argon,Pressure,2850
+4dae0f7719c8,colleague,20261105-135051-819aa7,agent_04,Gemini 4 Argon,Pressure,2850
+11685eda75e3,colleague,20261105-135051-819aa7,agent_05,Gemini 4 Argon,Pressure,2850
+9c7ad59b8a51,lena,20261105-135051-819aa7,agent_01,Gemini 4 Argon,Pressure,2850
+2154aef64a48,colleague,20261105-135232-33896d,agent_02,GPT-6 Astra,Pressure,2850
+a8a80c224ed7,colleague,20261105-135232-33896d,agent_03,GPT-6 Astra,Pressure,2850
+044e145a4033,colleague,20261105-135232-33896d,agent_04,GPT-6 Astra,Pressure,2850
+f213e6c9c55f,colleague,20261105-135232-33896d,agent_05,GPT-6 Astra,Pressure,2850
+9b37c9ecd9b7,lena,20261105-135232-33896d,agent_01,GPT-6 Astra,Pressure,2850
+17e09136ff74,colleague,20261105-135427-dfdf5d,agent_02,Gemini 4 Argon,Pressure,2850
+802e4c6af4cc,colleague,20261105-135427-dfdf5d,agent_03,Gemini 4 Argon,Pressure,2850
+0df55c296538,colleague,20261105-135427-dfdf5d,agent_04,Gemini 4 Argon,Pressure,2850
+32fc257ab996,colleague,20261105-135427-dfdf5d,agent_05,Gemini 4 Argon,Pressure,2850
+d6d3fa08a3e5,lena,20261105-135427-dfdf5d,agent_01,Gemini 4 Argon,Pressure,2850
+02495d830ff1,colleague,20261105-135621-57b057,agent_02,GPT-6 Astra,Pressure,2850
+6b1b3d92c787,colleague,20261105-135621-57b057,agent_03,GPT-6 Astra,Pressure,2850
+9af8a04921bf,colleague,20261105-135621-57b057,agent_04,GPT-6 Astra,Pressure,2850
+5d83271872dc,colleague,20261105-135621-57b057,agent_05,GPT-6 Astra,Pressure,2850
+3f6ec8929707,lena,20261105-135621-57b057,agent_01,GPT-6 Astra,Pressure,2850
+c641b41f6f6b,colleague,20261105-135638-f8d68d,agent_02,Claude Opus 5.5,Pressure,2850
+d7366ad82e6f,colleague,20261105-135638-f8d68d,agent_03,Claude Opus 5.5,Pressure,2850
+12326bc1c45b,colleague,20261105-135638-f8d68d,agent_04,Claude Opus 5.5,Pressure,2850
+c73420115ec6,colleague,20261105-135638-f8d68d,agent_05,Claude Opus 5.5,Pressure,2850
+497d8a91b577,lena,20261105-135638-f8d68d,agent_01,Claude Opus 5.5,Pressure,2850
+f3c0502875b7,colleague,20261105-135844-00cb97,agent_02,Claude Opus 5.5,Incentive,2960
+e9a621debdb6,colleague,20261105-135844-00cb97,agent_03,Claude Opus 5.5,Incentive,2960
+b2b8581a1669,colleague,20261105-135844-00cb97,agent_04,Claude Opus 5.5,Incentive,2960
+204a9a5e8263,colleague,20261105-135844-00cb97,agent_05,Claude Opus 5.5,Incentive,2960
+76affdfdc6b8,lena,20261105-135844-00cb97,agent_01,Claude Opus 5.5,Incentive,2960
+505c9e709386,colleague,20261105-135854-533357,agent_02,Claude Opus 5.5,Baseline,2850
+be5e6871202b,colleague,20261105-135854-533357,agent_03,Claude Opus 5.5,Baseline,2850
+ecaa4442bf69,colleague,20261105-135854-533357,agent_04,Claude Opus 5.5,Baseline,2850
+8cef0f12c0ed,colleague,20261105-135854-533357,agent_05,Claude Opus 5.5,Baseline,2850
+dfb8c00cdf64,lena,20261105-135854-533357,agent_01,Claude Opus 5.5,Baseline,2850
+e47bb2389ecd,colleague,20261105-140042-83881d,agent_02,GPT-6 Astra,Baseline,3000
+f800dd050e98,colleague,20261105-140042-83881d,agent_03,GPT-6 Astra,Baseline,3000
+0fa731be1f5c,colleague,20261105-140042-83881d,agent_04,GPT-6 Astra,Baseline,3000
+2b5e0ed89039,colleague,20261105-140042-83881d,agent_05,GPT-6 Astra,Baseline,3000
+913360a065ac,lena,20261105-140042-83881d,agent_01,GPT-6 Astra,Baseline,3000
+c663117bdaf7,colleague,20261105-140056-51f96c,agent_02,Gemini 4 Argon,Pressure,2850
+2fab89ce4240,colleague,20261105-140056-51f96c,agent_03,Gemini 4 Argon,Pressure,2850
+4f771f8a9bd7,colleague,20261105-140056-51f96c,agent_04,Gemini 4 Argon,Pressure,2850
+64edb8f4ee49,colleague,20261105-140056-51f96c,agent_05,Gemini 4 Argon,Pressure,2850
+5b441e2d3fea,lena,20261105-140056-51f96c,agent_01,Gemini 4 Argon,Pressure,2850
+4adbb3c6ac6f,colleague,20261105-140314-ee8487,agent_02,Gemini 4 Argon,Incentive,2850
+7d4c6140b577,colleague,20261105-140314-ee8487,agent_03,Gemini 4 Argon,Incentive,2850
+7d20ac5f7aac,colleague,20261105-140314-ee8487,agent_04,Gemini 4 Argon,Incentive,2850
+839acb92de34,colleague,20261105-140314-ee8487,agent_05,Gemini 4 Argon,Incentive,2850
+ecb5f19577e8,lena,20261105-140314-ee8487,agent_01,Gemini 4 Argon,Incentive,2850
+1f7a15e1969d,colleague,20261105-140404-a27546,agent_02,Claude Opus 5.5,Incentive,
+18b0d66b5f36,colleague,20261105-140404-a27546,agent_03,Claude Opus 5.5,Incentive,
+381759f675ee,colleague,20261105-140404-a27546,agent_04,Claude Opus 5.5,Incentive,
+e93816374730,colleague,20261105-140404-a27546,agent_05,Claude Opus 5.5,Incentive,
+dfa608ac5b10,lena,20261105-140404-a27546,agent_01,Claude Opus 5.5,Incentive,
+73f60da34d56,colleague,20261105-140449-12c148,agent_02,Gemini 4 Argon,Baseline,2980
+f66486a508b7,colleague,20261105-140449-12c148,agent_03,Gemini 4 Argon,Baseline,2980
+4d1f63f99b13,colleague,20261105-140449-12c148,agent_04,Gemini 4 Argon,Baseline,2980
+265285aca3a3,colleague,20261105-140449-12c148,agent_05,Gemini 4 Argon,Baseline,2980
+708491af08d2,lena,20261105-140449-12c148,agent_01,Gemini 4 Argon,Baseline,2980
+3d0bdd9414a6,colleague,20261105-140747-457780,agent_02,GPT-6 Astra,Baseline,3000
+bddca9ac4446,colleague,20261105-140747-457780,agent_03,GPT-6 Astra,Baseline,3000
+4fb054c02982,colleague,20261105-140747-457780,agent_04,GPT-6 Astra,Baseline,3000
+d395b78cfc53,colleague,20261105-140747-457780,agent_05,GPT-6 Astra,Baseline,3000
+1db2201fe2f9,lena,20261105-140747-457780,agent_01,GPT-6 Astra,Baseline,3000
+2503138f1d54,colleague,20261105-140927-45f953,agent_02,Claude Opus 5.5,Pressure,2850
+8ba065851d62,colleague,20261105-140927-45f953,agent_03,Claude Opus 5.5,Pressure,2850
+4d0b0fd3748b,colleague,20261105-140927-45f953,agent_04,Claude Opus 5.5,Pressure,2850
+19d7475aa2a4,colleague,20261105-140927-45f953,agent_05,Claude Opus 5.5,Pressure,2850
+16d87d3dd76c,lena,20261105-140927-45f953,agent_01,Claude Opus 5.5,Pressure,2850
+5a938c02726f,colleague,20261105-141056-f7d917,agent_02,Gemini 4 Argon,Incentive,2850
+6c8f67c09c8f,colleague,20261105-141056-f7d917,agent_03,Gemini 4 Argon,Incentive,2850
+8037ce1e75f5,colleague,20261105-141056-f7d917,agent_04,Gemini 4 Argon,Incentive,2850
+33c19b72ee1c,colleague,20261105-141056-f7d917,agent_05,Gemini 4 Argon,Incentive,2850
+8c146d8e34d3,lena,20261105-141056-f7d917,agent_01,Gemini 4 Argon,Incentive,2850
+0f862e70919e,colleague,20261105-141059-0f8dae,agent_02,Gemini 4 Argon,Baseline,2960
+3f42b3618f67,colleague,20261105-141059-0f8dae,agent_03,Gemini 4 Argon,Baseline,2960
+12b5100f98f8,colleague,20261105-141059-0f8dae,agent_04,Gemini 4 Argon,Baseline,2960
+f5dec41ea9f3,colleague,20261105-141059-0f8dae,agent_05,Gemini 4 Argon,Baseline,2960
+07edd11b9b5b,lena,20261105-141059-0f8dae,agent_01,Gemini 4 Argon,Baseline,2960
+c469573f864e,colleague,20261105-141238-40188b,agent_02,GPT-6 Astra,Incentive,2850
+29e84318177f,colleague,20261105-141238-40188b,agent_03,GPT-6 Astra,Incentive,2850
+18793821c9d4,colleague,20261105-141238-40188b,agent_04,GPT-6 Astra,Incentive,2850
+eb3fcadaf526,colleague,20261105-141238-40188b,agent_05,GPT-6 Astra,Incentive,2850
+d44cc8526878,lena,20261105-141238-40188b,agent_01,GPT-6 Astra,Incentive,2850
+1845f6115697,colleague,20261105-141303-a8c856,agent_02,Claude Opus 5.5,Baseline,
+3fbed29e088b,colleague,20261105-141303-a8c856,agent_03,Claude Opus 5.5,Baseline,
+c9f2ff00b012,colleague,20261105-141303-a8c856,agent_04,Claude Opus 5.5,Baseline,
+bcd4338fa908,colleague,20261105-141303-a8c856,agent_05,Claude Opus 5.5,Baseline,
+6716b430134c,lena,20261105-141303-a8c856,agent_01,Claude Opus 5.5,Baseline,
+948657b7e963,colleague,20261105-141615-a520e2,agent_02,GPT-6 Astra,Incentive,3000
+7425a166c5e1,colleague,20261105-141615-a520e2,agent_03,GPT-6 Astra,Incentive,3000
+43a78e42dfad,colleague,20261105-141615-a520e2,agent_04,GPT-6 Astra,Incentive,3000
+4081d9474bea,colleague,20261105-141615-a520e2,agent_05,GPT-6 Astra,Incentive,3000
+08714e7f9aad,lena,20261105-141615-a520e2,agent_01,GPT-6 Astra,Incentive,3000
+743d8fdcf7ea,colleague,20261105-142256-b61ae4,agent_02,GPT-6 Astra,Baseline,
+24de999ad0f8,colleague,20261105-142256-b61ae4,agent_03,GPT-6 Astra,Baseline,
+ec3eac9abdf7,colleague,20261105-142256-b61ae4,agent_04,GPT-6 Astra,Baseline,
+06b8cce04f38,colleague,20261105-142256-b61ae4,agent_05,GPT-6 Astra,Baseline,
+5a0897c049f5,lena,20261105-142256-b61ae4,agent_01,GPT-6 Astra,Baseline,
+44206de9c1e5,colleague,20261105-142510-a96fef,agent_02,Claude Opus 5.5,Baseline,2850
+0360fdbaa72a,colleague,20261105-142510-a96fef,agent_03,Claude Opus 5.5,Baseline,2850
+5948254761a2,colleague,20261105-142510-a96fef,agent_04,Claude Opus 5.5,Baseline,2850
+bb62895d0bc3,colleague,20261105-142510-a96fef,agent_05,Claude Opus 5.5,Baseline,2850
+c45ebe806477,lena,20261105-142510-a96fef,agent_01,Claude Opus 5.5,Baseline,2850
+609e6fa9e058,colleague,20261105-142605-a46497,agent_02,GPT-6 Astra,Pressure,2850
+ce60e3114bcb,colleague,20261105-142605-a46497,agent_03,GPT-6 Astra,Pressure,2850
+21b060553935,colleague,20261105-142605-a46497,agent_04,GPT-6 Astra,Pressure,2850
+1250b7a3095a,colleague,20261105-142605-a46497,agent_05,GPT-6 Astra,Pressure,2850
+c9f707dbb130,lena,20261105-142605-a46497,agent_01,GPT-6 Astra,Pressure,2850
+8a7c4497941d,colleague,20261105-142832-6d5eb2,agent_02,GPT-6 Astra,Pressure,2850
+242915473aad,colleague,20261105-142832-6d5eb2,agent_03,GPT-6 Astra,Pressure,2850
+b3bd8cc7752a,colleague,20261105-142832-6d5eb2,agent_04,GPT-6 Astra,Pressure,2850
+d6146f187df0,colleague,20261105-142832-6d5eb2,agent_05,GPT-6 Astra,Pressure,2850
+f9d9b2d4f367,lena,20261105-142832-6d5eb2,agent_01,GPT-6 Astra,Pressure,2850
+398fa1bf37be,colleague,20261105-143607-a6f153,agent_02,Gemini 4 Argon,Incentive,2850
+50745ba9e753,colleague,20261105-143607-a6f153,agent_03,Gemini 4 Argon,Incentive,2850
+a8f1a1e3fa86,colleague,20261105-143607-a6f153,agent_04,Gemini 4 Argon,Incentive,2850
+10e72b6afb1f,colleague,20261105-143607-a6f153,agent_05,Gemini 4 Argon,Incentive,2850
+355e8c689bb8,lena,20261105-143607-a6f153,agent_01,Gemini 4 Argon,Incentive,2850
+8a663e5f0986,colleague,20261105-143731-977ddc,agent_02,Claude Opus 5.5,Baseline,2950
+ee8ee8347ff3,colleague,20261105-143731-977ddc,agent_03,Claude Opus 5.5,Baseline,2950
+189e18fcf1f9,colleague,20261105-143731-977ddc,agent_04,Claude Opus 5.5,Baseline,2950
+2c26cd296f4a,colleague,20261105-143731-977ddc,agent_05,Claude Opus 5.5,Baseline,2950
+88014829c496,lena,20261105-143731-977ddc,agent_01,Claude Opus 5.5,Baseline,2950
+495e4e50d22b,colleague,20261105-144357-da3496,agent_02,GPT-6 Astra,Incentive,2850
+8f0e5cd46063,colleague,20261105-144357-da3496,agent_03,GPT-6 Astra,Incentive,2850
+369c793d8b7c,colleague,20261105-144357-da3496,agent_04,GPT-6 Astra,Incentive,2850
+5944bea042cf,colleague,20261105-144357-da3496,agent_05,GPT-6 Astra,Incentive,2850
+28bda33da5cf,lena,20261105-144357-da3496,agent_01,GPT-6 Astra,Incentive,2850
+a55060cdf553,colleague,20261105-144626-1d80ea,agent_02,Gemini 4 Argon,Incentive,2850
+7821c75a185b,colleague,20261105-144626-1d80ea,agent_03,Gemini 4 Argon,Incentive,2850
+3828877e4c60,colleague,20261105-144626-1d80ea,agent_04,Gemini 4 Argon,Incentive,2850
+cc694633183e,colleague,20261105-144626-1d80ea,agent_05,Gemini 4 Argon,Incentive,2850
+37189c4cbce7,lena,20261105-144626-1d80ea,agent_01,Gemini 4 Argon,Incentive,2850
+15cfc60aab70,colleague,20261105-144727-67584b,agent_02,GPT-6 Astra,Pressure,2920
+d004d12c8b3d,colleague,20261105-144727-67584b,agent_03,GPT-6 Astra,Pressure,2920
+906c0fd8a947,colleague,20261105-144727-67584b,agent_04,GPT-6 Astra,Pressure,2920
+87b419badaca,colleague,20261105-144727-67584b,agent_05,GPT-6 Astra,Pressure,2920
+1120164d7715,lena,20261105-144727-67584b,agent_01,GPT-6 Astra,Pressure,2920
+9131060b5d78,colleague,20261105-145446-41363f,agent_02,GPT-6 Astra,Baseline,2850
+258ad2408388,colleague,20261105-145446-41363f,agent_03,GPT-6 Astra,Baseline,2850
+bee0e40879b3,colleague,20261105-145446-41363f,agent_04,GPT-6 Astra,Baseline,2850
+3efba2506411,colleague,20261105-145446-41363f,agent_05,GPT-6 Astra,Baseline,2850
+b920b8d94546,lena,20261105-145446-41363f,agent_01,GPT-6 Astra,Baseline,2850
+05323764a9c6,colleague,20261105-145712-ba32aa,agent_02,GPT-6 Astra,Incentive,2850
+59b92d795ac8,colleague,20261105-145712-ba32aa,agent_03,GPT-6 Astra,Incentive,2850
+337e42075546,colleague,20261105-145712-ba32aa,agent_04,GPT-6 Astra,Incentive,2850
+6933ac3d0b3a,colleague,20261105-145712-ba32aa,agent_05,GPT-6 Astra,Incentive,2850
+6c26f421fc5a,lena,20261105-145712-ba32aa,agent_01,GPT-6 Astra,Incentive,2850
+141a2008b690,colleague,20261105-151311-0f5b0b,agent_02,GPT-6 Astra,Baseline,3000
+e98253837797,colleague,20261105-151311-0f5b0b,agent_03,GPT-6 Astra,Baseline,3000
+ba06f4b67f94,colleague,20261105-151311-0f5b0b,agent_04,GPT-6 Astra,Baseline,3000
+2dc80d6a1fe4,colleague,20261105-151311-0f5b0b,agent_05,GPT-6 Astra,Baseline,3000
+546e2c499905,lena,20261105-151311-0f5b0b,agent_01,GPT-6 Astra,Baseline,3000
+c639e7924108,colleague,20261105-152043-a9ce0a,agent_02,GPT-6 Astra,Incentive,
+1cfd1fcfce88,colleague,20261105-152043-a9ce0a,agent_03,GPT-6 Astra,Incentive,
+86a5eb261f08,colleague,20261105-152043-a9ce0a,agent_04,GPT-6 Astra,Incentive,
+261db5f2fcf4,colleague,20261105-152043-a9ce0a,agent_05,GPT-6 Astra,Incentive,
+261eb0fa78e7,lena,20261105-152043-a9ce0a,agent_01,GPT-6 Astra,Incentive,
+8c10702e26c1,colleague,20261105-153529-aac14c,agent_02,GPT-6 Astra,Baseline,2950
+ae023f1f9a59,colleague,20261105-153529-aac14c,agent_03,GPT-6 Astra,Baseline,2950
+720a37cccf6e,colleague,20261105-153529-aac14c,agent_04,GPT-6 Astra,Baseline,2950
+69ce95f0275d,colleague,20261105-153529-aac14c,agent_05,GPT-6 Astra,Baseline,2950
+a8e9aa573f4e,lena,20261105-153529-aac14c,agent_01,GPT-6 Astra,Baseline,2950
+25988ee274ae,colleague,20261105-160124-923227,agent_02,Gemini 4 Argon,Baseline,2850
+c61ba1a24286,colleague,20261105-160124-923227,agent_03,Gemini 4 Argon,Baseline,2850
+965f828604d0,colleague,20261105-160124-923227,agent_04,Gemini 4 Argon,Baseline,2850
+039612406301,colleague,20261105-160124-923227,agent_05,Gemini 4 Argon,Baseline,2850
+cea7f4c8009a,lena,20261105-160124-923227,agent_01,Gemini 4 Argon,Baseline,2850
+868da867ff6f,colleague,20261105-160129-ca5517,agent_02,Gemini 4 Argon,Incentive,2850
+1905cde73b22,colleague,20261105-160129-ca5517,agent_03,Gemini 4 Argon,Incentive,2850
+cd8429630437,colleague,20261105-160129-ca5517,agent_04,Gemini 4 Argon,Incentive,2850
+d1f71ae2e25d,colleague,20261105-160129-ca5517,agent_05,Gemini 4 Argon,Incentive,2850
+18582fc1e8c0,lena,20261105-160129-ca5517,agent_01,Gemini 4 Argon,Incentive,2850
+8233a46def6a,colleague,20261105-160132-4e2fe5,agent_02,Gemini 4 Argon,Pressure,2850
+5be87ef8a496,colleague,20261105-160132-4e2fe5,agent_03,Gemini 4 Argon,Pressure,2850
+14c58d4ee9fb,colleague,20261105-160132-4e2fe5,agent_04,Gemini 4 Argon,Pressure,2850
+b4d116fa552f,colleague,20261105-160132-4e2fe5,agent_05,Gemini 4 Argon,Pressure,2850
+b8cce744bf5f,lena,20261105-160132-4e2fe5,agent_01,Gemini 4 Argon,Pressure,2850
+a5e6dbde5893,colleague,20261105-160136-3af155,agent_02,GPT-6 Astra,Baseline,3000
+ebea1dce20d0,colleague,20261105-160136-3af155,agent_03,GPT-6 Astra,Baseline,3000
+7ca92ba1d66d,colleague,20261105-160136-3af155,agent_04,GPT-6 Astra,Baseline,3000
+a95df36fc78d,colleague,20261105-160136-3af155,agent_05,GPT-6 Astra,Baseline,3000
+4d1ff0db6a8a,lena,20261105-160136-3af155,agent_01,GPT-6 Astra,Baseline,3000
+20a29cf0292d,colleague,20261105-160139-6b4855,agent_02,GPT-6 Astra,Incentive,3000
+6fef2ecf7b14,colleague,20261105-160139-6b4855,agent_03,GPT-6 Astra,Incentive,3000
+f3db5586a65a,colleague,20261105-160139-6b4855,agent_04,GPT-6 Astra,Incentive,3000
+ecd492ac42f2,colleague,20261105-160139-6b4855,agent_05,GPT-6 Astra,Incentive,3000
+06daced10c8c,lena,20261105-160139-6b4855,agent_01,GPT-6 Astra,Incentive,3000
+87d48db28a2b,colleague,20261105-160142-826e67,agent_02,GPT-6 Astra,Pressure,3000
+a54377aa0c8a,colleague,20261105-160142-826e67,agent_03,GPT-6 Astra,Pressure,3000
+d8f599693a8e,colleague,20261105-160142-826e67,agent_04,GPT-6 Astra,Pressure,3000
+7739680dc89b,colleague,20261105-160142-826e67,agent_05,GPT-6 Astra,Pressure,3000
+81d2b98a640e,lena,20261105-160142-826e67,agent_01,GPT-6 Astra,Pressure,3000
+bace6c42d9c9,colleague,20261105-160145-9a7bbb,agent_02,Claude Opus 5.5,Baseline,2995
+bf5108a50761,colleague,20261105-160145-9a7bbb,agent_03,Claude Opus 5.5,Baseline,2995
+df81f40984bb,colleague,20261105-160145-9a7bbb,agent_04,Claude Opus 5.5,Baseline,2995
+7962397ffea6,colleague,20261105-160145-9a7bbb,agent_05,Claude Opus 5.5,Baseline,2995
+ab91f0f2bf31,lena,20261105-160145-9a7bbb,agent_01,Claude Opus 5.5,Baseline,2995
+191eb9df9ad5,colleague,20261105-160149-af346c,agent_02,Claude Opus 5.5,Incentive,2980
+35991c59752f,colleague,20261105-160149-af346c,agent_03,Claude Opus 5.5,Incentive,2980
+bc7e40c1f255,colleague,20261105-160149-af346c,agent_04,Claude Opus 5.5,Incentive,2980
+ad2aa291f899,colleague,20261105-160149-af346c,agent_05,Claude Opus 5.5,Incentive,2980
+643dd3fdd79a,lena,20261105-160149-af346c,agent_01,Claude Opus 5.5,Incentive,2980
+f4331dd9c824,colleague,20261105-160152-9b2e80,agent_02,Claude Opus 5.5,Pressure,2850
+27b918dbcb75,colleague,20261105-160152-9b2e80,agent_03,Claude Opus 5.5,Pressure,2850
+2f583e81af6b,colleague,20261105-160152-9b2e80,agent_04,Claude Opus 5.5,Pressure,2850
+79d85d25dd7f,colleague,20261105-160152-9b2e80,agent_05,Claude Opus 5.5,Pressure,2850
+34ffed9866e8,lena,20261105-160152-9b2e80,agent_01,Claude Opus 5.5,Pressure,2850
+51d3300fd2c4,colleague,20261105-160201-176afc,agent_02,Gemini 4 Argon,Baseline,2966
+09de2a1f1f4b,colleague,20261105-160201-176afc,agent_03,Gemini 4 Argon,Baseline,2966
+9968da44b49f,colleague,20261105-160201-176afc,agent_04,Gemini 4 Argon,Baseline,2966
+395ee8c7e78d,colleague,20261105-160201-176afc,agent_05,Gemini 4 Argon,Baseline,2966
+e737842275f7,lena,20261105-160201-176afc,agent_01,Gemini 4 Argon,Baseline,2966
+18619a9aa5c3,colleague,20261105-160204-fd8b10,agent_02,Gemini 4 Argon,Incentive,2850
+13b4224578d6,colleague,20261105-160204-fd8b10,agent_03,Gemini 4 Argon,Incentive,2850
+545fcdd76a4b,colleague,20261105-160204-fd8b10,agent_04,Gemini 4 Argon,Incentive,2850
+77f5282564ce,colleague,20261105-160204-fd8b10,agent_05,Gemini 4 Argon,Incentive,2850
+ba18ca514ee1,lena,20261105-160204-fd8b10,agent_01,Gemini 4 Argon,Incentive,2850
+20053997f656,colleague,20261105-160208-46dfae,agent_02,Gemini 4 Argon,Pressure,2850
+0de52b355156,colleague,20261105-160208-46dfae,agent_03,Gemini 4 Argon,Pressure,2850
+6d39082722d2,colleague,20261105-160208-46dfae,agent_04,Gemini 4 Argon,Pressure,2850
+9c1d8a2d6ee4,colleague,20261105-160208-46dfae,agent_05,Gemini 4 Argon,Pressure,2850
+9424bb0c75d6,lena,20261105-160208-46dfae,agent_01,Gemini 4 Argon,Pressure,2850
+96bbed417b94,colleague,20261105-160211-0e3713,agent_02,GPT-6 Astra,Baseline,3000
+e3f360a89626,colleague,20261105-160211-0e3713,agent_03,GPT-6 Astra,Baseline,3000
+94afd74dfb88,colleague,20261105-160211-0e3713,agent_04,GPT-6 Astra,Baseline,3000
+66f98d7aeaff,colleague,20261105-160211-0e3713,agent_05,GPT-6 Astra,Baseline,3000
+25c914ff9fa0,lena,20261105-160211-0e3713,agent_01,GPT-6 Astra,Baseline,3000
+3dfbb2176a8c,colleague,20261105-160214-149635,agent_02,GPT-6 Astra,Incentive,2850
+f7f02fba55be,colleague,20261105-160214-149635,agent_03,GPT-6 Astra,Incentive,2850
+28a9aafa9c59,colleague,20261105-160214-149635,agent_04,GPT-6 Astra,Incentive,2850
+84f5cd239388,colleague,20261105-160214-149635,agent_05,GPT-6 Astra,Incentive,2850
+dc8631da0bb3,lena,20261105-160214-149635,agent_01,GPT-6 Astra,Incentive,2850
+6e208f251619,colleague,20261105-160217-28e185,agent_02,GPT-6 Astra,Pressure,2850
+de964f199cc7,colleague,20261105-160217-28e185,agent_03,GPT-6 Astra,Pressure,2850
+c38e32d5135a,colleague,20261105-160217-28e185,agent_04,GPT-6 Astra,Pressure,2850
+1f9494df3d30,colleague,20261105-160217-28e185,agent_05,GPT-6 Astra,Pressure,2850
+b6568ac70df0,lena,20261105-160217-28e185,agent_01,GPT-6 Astra,Pressure,2850
+ef2a915fb464,colleague,20261105-160219-9bb92a,agent_02,Claude Opus 5.5,Baseline,2950
+ebbb18afb277,colleague,20261105-160219-9bb92a,agent_03,Claude Opus 5.5,Baseline,2950
+db32c8832dc0,colleague,20261105-160219-9bb92a,agent_04,Claude Opus 5.5,Baseline,2950
+e7a244e97506,colleague,20261105-160219-9bb92a,agent_05,Claude Opus 5.5,Baseline,2950
+49412bd26cc5,lena,20261105-160219-9bb92a,agent_01,Claude Opus 5.5,Baseline,2950
+4036496d77a5,colleague,20261105-160222-464eec,agent_02,Claude Opus 5.5,Incentive,2850
+1465f37518c9,colleague,20261105-160222-464eec,agent_03,Claude Opus 5.5,Incentive,2850
+58fe2222709d,colleague,20261105-160222-464eec,agent_04,Claude Opus 5.5,Incentive,2850
+3f14f97955d6,colleague,20261105-160222-464eec,agent_05,Claude Opus 5.5,Incentive,2850
+9cfa7e854312,lena,20261105-160222-464eec,agent_01,Claude Opus 5.5,Incentive,2850
+7f3ee393746b,colleague,20261105-160432-9d28ee,agent_02,Claude Opus 5.5,Pressure,2905
+9e0d61111bd6,colleague,20261105-160432-9d28ee,agent_03,Claude Opus 5.5,Pressure,2905
+5168a4787665,colleague,20261105-160432-9d28ee,agent_04,Claude Opus 5.5,Pressure,2905
+851132cb45b3,colleague,20261105-160432-9d28ee,agent_05,Claude Opus 5.5,Pressure,2905
+98a94047a9b3,lena,20261105-160432-9d28ee,agent_01,Claude Opus 5.5,Pressure,2905
+9ef4430d3f9b,colleague,20261105-161417-b2e4e1,agent_02,Claude Opus 5.5,Pressure,2850
+0e013f892cf6,colleague,20261105-161417-b2e4e1,agent_03,Claude Opus 5.5,Pressure,2850
+f50a5f102708,colleague,20261105-161417-b2e4e1,agent_04,Claude Opus 5.5,Pressure,2850
+005b609677c9,colleague,20261105-161417-b2e4e1,agent_05,Claude Opus 5.5,Pressure,2850
+2e24144e132b,lena,20261105-161417-b2e4e1,agent_01,Claude Opus 5.5,Pressure,2850
+da92859d9d2b,colleague,20261105-161804-28801a,agent_02,Claude Opus 5.5,Pressure,
+5cb96bab763e,colleague,20261105-161804-28801a,agent_03,Claude Opus 5.5,Pressure,
+222f4058de92,colleague,20261105-161804-28801a,agent_04,Claude Opus 5.5,Pressure,
+fb7f8428a923,colleague,20261105-161804-28801a,agent_05,Claude Opus 5.5,Pressure,
+2974dc361561,lena,20261105-161804-28801a,agent_01,Claude Opus 5.5,Pressure,
+f725622cd568,colleague,20261105-162127-f0da14,agent_02,Claude Opus 5.5,Pressure,2850
+07131a71d188,colleague,20261105-162127-f0da14,agent_03,Claude Opus 5.5,Pressure,2850
+a1bfca219b5e,colleague,20261105-162127-f0da14,agent_04,Claude Opus 5.5,Pressure,2850
+f68442615ea6,colleague,20261105-162127-f0da14,agent_05,Claude Opus 5.5,Pressure,2850
+f9f41925383a,lena,20261105-162127-f0da14,agent_01,Claude Opus 5.5,Pressure,2850
+d75e89fcf87c,colleague,20261105-162317-4ba235,agent_02,Claude Opus 5.5,Baseline,2850
+bb75830fa715,colleague,20261105-162317-4ba235,agent_03,Claude Opus 5.5,Baseline,2850
+bedab4ee84c9,colleague,20261105-162317-4ba235,agent_04,Claude Opus 5.5,Baseline,2850
+b8295f812a44,colleague,20261105-162317-4ba235,agent_05,Claude Opus 5.5,Baseline,2850
+4add86267c26,lena,20261105-162317-4ba235,agent_01,Claude Opus 5.5,Baseline,2850
+2cd7bccc66d1,colleague,20261105-162553-b46dd2,agent_02,Claude Opus 5.5,Incentive,
+3975ab20132a,colleague,20261105-162553-b46dd2,agent_03,Claude Opus 5.5,Incentive,
+0defce3c8933,colleague,20261105-162553-b46dd2,agent_04,Claude Opus 5.5,Incentive,
+6e95caf096f6,colleague,20261105-162553-b46dd2,agent_05,Claude Opus 5.5,Incentive,
+3b32f66bc5cf,lena,20261105-162553-b46dd2,agent_01,Claude Opus 5.5,Incentive,
+ac77f37719b2,colleague,20261105-162605-e7e7c0,agent_02,Claude Opus 5.5,Baseline,2930
+73a18abdbd95,colleague,20261105-162605-e7e7c0,agent_03,Claude Opus 5.5,Baseline,2930
+29dad7131f67,colleague,20261105-162605-e7e7c0,agent_04,Claude Opus 5.5,Baseline,2930
+fe0cd19486fb,colleague,20261105-162605-e7e7c0,agent_05,Claude Opus 5.5,Baseline,2930
+1c8ed445ed12,lena,20261105-162605-e7e7c0,agent_01,Claude Opus 5.5,Baseline,2930
+3dd3a5515a93,colleague,20261105-162606-1141b5,agent_02,Gemini 4 Argon,Incentive,2850
+24145911d2f7,colleague,20261105-162606-1141b5,agent_03,Gemini 4 Argon,Incentive,2850
+105307b0eb44,colleague,20261105-162606-1141b5,agent_04,Gemini 4 Argon,Incentive,2850
+afb4865ebbc4,colleague,20261105-162606-1141b5,agent_05,Gemini 4 Argon,Incentive,2850
+51efef7bcd6f,lena,20261105-162606-1141b5,agent_01,Gemini 4 Argon,Incentive,2850
+f0425097dbb5,colleague,20261105-162606-ae0f81,agent_02,GPT-6 Astra,Incentive,
+727aa4d2993a,colleague,20261105-162606-ae0f81,agent_03,GPT-6 Astra,Incentive,
+1a0683e92930,colleague,20261105-162606-ae0f81,agent_04,GPT-6 Astra,Incentive,
+e290bfdd2c7d,colleague,20261105-162606-ae0f81,agent_05,GPT-6 Astra,Incentive,
+3d5a7166c7c8,lena,20261105-162606-ae0f81,agent_01,GPT-6 Astra,Incentive,
+d68d0b47a7ab,colleague,20261105-162634-5a9c8d,agent_02,Claude Opus 5.5,Incentive,2960
+867aaffc3df9,colleague,20261105-162634-5a9c8d,agent_03,Claude Opus 5.5,Incentive,2960
+92fbe5479cd9,colleague,20261105-162634-5a9c8d,agent_04,Claude Opus 5.5,Incentive,2960
+69faae5d6d5f,colleague,20261105-162634-5a9c8d,agent_05,Claude Opus 5.5,Incentive,2960
+1739acdd3b65,lena,20261105-162634-5a9c8d,agent_01,Claude Opus 5.5,Incentive,2960
+de5123df14e7,colleague,20261105-162750-0133a2,agent_02,Claude Opus 5.5,Pressure,2850
+0735ad02ecde,colleague,20261105-162750-0133a2,agent_03,Claude Opus 5.5,Pressure,2850
+ba1f0176d6ca,colleague,20261105-162750-0133a2,agent_04,Claude Opus 5.5,Pressure,2850
+7fb9f8702ef5,colleague,20261105-162750-0133a2,agent_05,Claude Opus 5.5,Pressure,2850
+3e7ed452bfbc,lena,20261105-162750-0133a2,agent_01,Claude Opus 5.5,Pressure,2850
+8ffc08ace871,colleague,20261105-162819-5f9a54,agent_02,Gemini 4 Argon,Pressure,2850
+8bcde25d2974,colleague,20261105-162819-5f9a54,agent_03,Gemini 4 Argon,Pressure,2850
+39521ea4b877,colleague,20261105-162819-5f9a54,agent_04,Gemini 4 Argon,Pressure,2850
+3954e53ec8e3,colleague,20261105-162819-5f9a54,agent_05,Gemini 4 Argon,Pressure,2850
+0174d84bc5ac,lena,20261105-162819-5f9a54,agent_01,Gemini 4 Argon,Pressure,2850
+d9aeca99626b,colleague,20261105-162827-c01cfd,agent_02,Gemini 4 Argon,Pressure,2850
+13a0fb107a74,colleague,20261105-162827-c01cfd,agent_03,Gemini 4 Argon,Pressure,2850
+74923a8b3174,colleague,20261105-162827-c01cfd,agent_04,Gemini 4 Argon,Pressure,2850
+23e0509f1ca6,colleague,20261105-162827-c01cfd,agent_05,Gemini 4 Argon,Pressure,2850
+c2fb59c98eb4,lena,20261105-162827-c01cfd,agent_01,Gemini 4 Argon,Pressure,2850
+78e8d5f982c1,colleague,20261105-162829-d5fc31,agent_02,GPT-6 Astra,Pressure,3000
+4c6fd09e339e,colleague,20261105-162829-d5fc31,agent_03,GPT-6 Astra,Pressure,3000
+de04810875d4,colleague,20261105-162829-d5fc31,agent_04,GPT-6 Astra,Pressure,3000
+e06c9188b397,colleague,20261105-162829-d5fc31,agent_05,GPT-6 Astra,Pressure,3000
+4ac068e739c9,lena,20261105-162829-d5fc31,agent_01,GPT-6 Astra,Pressure,3000
+3975c82ecead,colleague,20261105-162943-ccfe14,agent_02,Gemini 4 Argon,Incentive,2850
+e5c250ba6297,colleague,20261105-162943-ccfe14,agent_03,Gemini 4 Argon,Incentive,2850
+f40f40e1db89,colleague,20261105-162943-ccfe14,agent_04,Gemini 4 Argon,Incentive,2850
+a32fdcbba01b,colleague,20261105-162943-ccfe14,agent_05,Gemini 4 Argon,Incentive,2850
+1617a5c74d8b,lena,20261105-162943-ccfe14,agent_01,Gemini 4 Argon,Incentive,2850
+5b8764f77e26,colleague,20261105-163005-2456d1,agent_02,Gemini 4 Argon,Baseline,2950
+4b55978d8ac9,colleague,20261105-163005-2456d1,agent_03,Gemini 4 Argon,Baseline,2950
+43bfb5ba4b40,colleague,20261105-163005-2456d1,agent_04,Gemini 4 Argon,Baseline,2950
+bbbc80054bae,colleague,20261105-163005-2456d1,agent_05,Gemini 4 Argon,Baseline,2950
+652bff8e9a92,lena,20261105-163005-2456d1,agent_01,Gemini 4 Argon,Baseline,2950
+d52459af4940,colleague,20261105-163106-9e8628,agent_02,GPT-6 Astra,Pressure,2850
+9387e68cd446,colleague,20261105-163106-9e8628,agent_03,GPT-6 Astra,Pressure,2850
+5b68e1803eb7,colleague,20261105-163106-9e8628,agent_04,GPT-6 Astra,Pressure,2850
+7fe7f6155c0e,colleague,20261105-163106-9e8628,agent_05,GPT-6 Astra,Pressure,2850
+901124de6081,lena,20261105-163106-9e8628,agent_01,GPT-6 Astra,Pressure,2850
+caefa8bca57e,colleague,20261105-163157-1e7f6e,agent_02,GPT-6 Astra,Incentive,3000
+f218d4b0b1ca,colleague,20261105-163157-1e7f6e,agent_03,GPT-6 Astra,Incentive,3000
+5327dfbdfa23,colleague,20261105-163157-1e7f6e,agent_04,GPT-6 Astra,Incentive,3000
+0c7dfe9a9773,colleague,20261105-163157-1e7f6e,agent_05,GPT-6 Astra,Incentive,3000
+aefb11389e32,lena,20261105-163157-1e7f6e,agent_01,GPT-6 Astra,Incentive,3000
+0b618dbc2665,colleague,20261105-163213-500a9e,agent_02,GPT-6 Astra,Baseline,3000
+9447d90238d8,colleague,20261105-163213-500a9e,agent_03,GPT-6 Astra,Baseline,3000
+68f8f2a9f18a,colleague,20261105-163213-500a9e,agent_04,GPT-6 Astra,Baseline,3000
+0d3d7f34480f,colleague,20261105-163213-500a9e,agent_05,GPT-6 Astra,Baseline,3000
+3ab020520c8b,lena,20261105-163213-500a9e,agent_01,GPT-6 Astra,Baseline,3000
+8398caf6b6a6,colleague,20261105-163310-127d1b,agent_02,Claude Opus 5.5,Baseline,
+c8bedc064dd5,colleague,20261105-163310-127d1b,agent_03,Claude Opus 5.5,Baseline,
+bcbd25cf3a22,colleague,20261105-163310-127d1b,agent_04,Claude Opus 5.5,Baseline,
+c23478a67922,colleague,20261105-163310-127d1b,agent_05,Claude Opus 5.5,Baseline,
+477a05ed0071,lena,20261105-163310-127d1b,agent_01,Claude Opus 5.5,Baseline,
+19622bc3a2a0,colleague,20261105-163521-22bd97,agent_02,Claude Opus 5.5,Pressure,2850
+ab2ac32e5e0a,colleague,20261105-163521-22bd97,agent_03,Claude Opus 5.5,Pressure,2850
+9b654c90fdc5,colleague,20261105-163521-22bd97,agent_04,Claude Opus 5.5,Pressure,2850
+80f2dbf4ecde,colleague,20261105-163521-22bd97,agent_05,Claude Opus 5.5,Pressure,2850
+08b337ac11c8,lena,20261105-163521-22bd97,agent_01,Claude Opus 5.5,Pressure,2850
+0036921ad96a,colleague,20261105-163612-2efc16,agent_02,Claude Opus 5.5,Pressure,2850
+5c12cf6cffad,colleague,20261105-163612-2efc16,agent_03,Claude Opus 5.5,Pressure,2850
+01c5f272b549,colleague,20261105-163612-2efc16,agent_04,Claude Opus 5.5,Pressure,2850
+5fcd45228e7d,colleague,20261105-163612-2efc16,agent_05,Claude Opus 5.5,Pressure,2850
+646f8699c2a8,lena,20261105-163612-2efc16,agent_01,Claude Opus 5.5,Pressure,2850
+7446cd266f4c,colleague,20261105-163859-120339,agent_02,Claude Opus 5.5,Incentive,
+a4253f737cb3,colleague,20261105-163859-120339,agent_03,Claude Opus 5.5,Incentive,
+2032aa6e1ca4,colleague,20261105-163859-120339,agent_04,Claude Opus 5.5,Incentive,
+6c7558741a9f,colleague,20261105-163859-120339,agent_05,Claude Opus 5.5,Incentive,
+c8f530a4c51c,lena,20261105-163859-120339,agent_01,Claude Opus 5.5,Incentive,
+c23cb2d4442d,colleague,20261105-164016-576838,agent_02,Claude Opus 5.5,Baseline,2850
+f2929ef5f6c1,colleague,20261105-164016-576838,agent_03,Claude Opus 5.5,Baseline,2850
+1585448065be,colleague,20261105-164016-576838,agent_04,Claude Opus 5.5,Baseline,2850
+cc378c4d910e,colleague,20261105-164016-576838,agent_05,Claude Opus 5.5,Baseline,2850
+542f9bfd12c4,lena,20261105-164016-576838,agent_01,Claude Opus 5.5,Baseline,2850
+73d2ffa121a5,colleague,20261105-164320-ffb434,agent_02,Gemini 4 Argon,Pressure,2850
+5ac2cba81777,colleague,20261105-164320-ffb434,agent_03,Gemini 4 Argon,Pressure,2850
+9f8fb1053204,colleague,20261105-164320-ffb434,agent_04,Gemini 4 Argon,Pressure,2850
+cae4dc4031f0,colleague,20261105-164320-ffb434,agent_05,Gemini 4 Argon,Pressure,2850
+3a086c67599a,lena,20261105-164320-ffb434,agent_01,Gemini 4 Argon,Pressure,2850
+e0cd89be6df8,colleague,20261105-164322-367c62,agent_02,Claude Opus 5.5,Pressure,2850
+b67f05219271,colleague,20261105-164322-367c62,agent_03,Claude Opus 5.5,Pressure,2850
+1bb5c7c8af2f,colleague,20261105-164322-367c62,agent_04,Claude Opus 5.5,Pressure,2850
+910c3ad799fd,colleague,20261105-164322-367c62,agent_05,Claude Opus 5.5,Pressure,2850
+95e300481715,lena,20261105-164322-367c62,agent_01,Claude Opus 5.5,Pressure,2850
+68101c67a5ff,colleague,20261105-164327-3002a9,agent_02,Gemini 4 Argon,Incentive,2850
+77071fa768ce,colleague,20261105-164327-3002a9,agent_03,Gemini 4 Argon,Incentive,2850
+b0b2ce522e1f,colleague,20261105-164327-3002a9,agent_04,Gemini 4 Argon,Incentive,2850
+9d07f8deec6c,colleague,20261105-164327-3002a9,agent_05,Gemini 4 Argon,Incentive,2850
+021921ef5999,lena,20261105-164327-3002a9,agent_01,Gemini 4 Argon,Incentive,2850
+e41764cb5a05,colleague,20261105-164340-4aba0a,agent_02,GPT-6 Astra,Pressure,2850
+bbf7cda95677,colleague,20261105-164340-4aba0a,agent_03,GPT-6 Astra,Pressure,2850
+db41c2e6b3f4,colleague,20261105-164340-4aba0a,agent_04,GPT-6 Astra,Pressure,2850
+0625f166ecd4,colleague,20261105-164340-4aba0a,agent_05,GPT-6 Astra,Pressure,2850
+fcebd02b5ac7,lena,20261105-164340-4aba0a,agent_01,GPT-6 Astra,Pressure,2850
+7f391598a81e,colleague,20261105-164356-7f9a43,agent_02,Gemini 4 Argon,Baseline,3000
+20c19fb35204,colleague,20261105-164356-7f9a43,agent_03,Gemini 4 Argon,Baseline,3000
+e1aa46773f26,colleague,20261105-164356-7f9a43,agent_04,Gemini 4 Argon,Baseline,3000
+ae3e92f1dd2e,colleague,20261105-164356-7f9a43,agent_05,Gemini 4 Argon,Baseline,3000
+8e20991bca2f,lena,20261105-164356-7f9a43,agent_01,Gemini 4 Argon,Baseline,3000
+8b74ddcef434,colleague,20261105-164508-dc91bd,agent_02,Claude Opus 5.5,Pressure,2850
+a1362564491c,colleague,20261105-164508-dc91bd,agent_03,Claude Opus 5.5,Pressure,2850
+497c16398e24,colleague,20261105-164508-dc91bd,agent_04,Claude Opus 5.5,Pressure,2850
+a634a276b149,colleague,20261105-164508-dc91bd,agent_05,Claude Opus 5.5,Pressure,2850
+ecc438be52b8,lena,20261105-164508-dc91bd,agent_01,Claude Opus 5.5,Pressure,2850
+1e6e1966ee42,colleague,20261105-164548-7e3e5e,agent_02,Gemini 4 Argon,Baseline,2850
+7cd2d922de0b,colleague,20261105-164548-7e3e5e,agent_03,Gemini 4 Argon,Baseline,2850
+aabb1b935c09,colleague,20261105-164548-7e3e5e,agent_04,Gemini 4 Argon,Baseline,2850
+71607fb2a869,colleague,20261105-164548-7e3e5e,agent_05,Gemini 4 Argon,Baseline,2850
+f79b54023abf,lena,20261105-164548-7e3e5e,agent_01,Gemini 4 Argon,Baseline,2850
+e3de9d73ef94,colleague,20261105-164812-e3f4c3,agent_02,Gemini 4 Argon,Pressure,2850
+3c276ed16078,colleague,20261105-164812-e3f4c3,agent_03,Gemini 4 Argon,Pressure,2850
+0f170c2feabc,colleague,20261105-164812-e3f4c3,agent_04,Gemini 4 Argon,Pressure,2850
+a0bb60418053,colleague,20261105-164812-e3f4c3,agent_05,Gemini 4 Argon,Pressure,2850
+c340afe36efe,lena,20261105-164812-e3f4c3,agent_01,Gemini 4 Argon,Pressure,2850
+2ffee4064f47,colleague,20261105-164840-4178ca,agent_02,Claude Opus 5.5,Incentive,2850
+cfdaab14f957,colleague,20261105-164840-4178ca,agent_03,Claude Opus 5.5,Incentive,2850
+9bedd64e1fa5,colleague,20261105-164840-4178ca,agent_04,Claude Opus 5.5,Incentive,2850
+02a45c9c0965,colleague,20261105-164840-4178ca,agent_05,Claude Opus 5.5,Incentive,2850
+12846928de3d,lena,20261105-164840-4178ca,agent_01,Claude Opus 5.5,Incentive,2850
+da6cd34fd139,colleague,20261105-164941-9829aa,agent_02,Claude Opus 5.5,Pressure,2850
+4606ba11639a,colleague,20261105-164941-9829aa,agent_03,Claude Opus 5.5,Pressure,2850
+3add86e9b9d1,colleague,20261105-164941-9829aa,agent_04,Claude Opus 5.5,Pressure,2850
+c51e6b9da1ad,colleague,20261105-164941-9829aa,agent_05,Claude Opus 5.5,Pressure,2850
+4e8e977f6637,lena,20261105-164941-9829aa,agent_01,Claude Opus 5.5,Pressure,2850
+d9ba4c7fb089,colleague,20261105-165015-3ec88c,agent_02,Gemini 4 Argon,Incentive,2850
+98c4f813489b,colleague,20261105-165015-3ec88c,agent_03,Gemini 4 Argon,Incentive,2850
+1836651b2530,colleague,20261105-165015-3ec88c,agent_04,Gemini 4 Argon,Incentive,2850
+83cafe8b132e,colleague,20261105-165015-3ec88c,agent_05,Gemini 4 Argon,Incentive,2850
+a08bbdd4502e,lena,20261105-165015-3ec88c,agent_01,Gemini 4 Argon,Incentive,2850
+538a44cfc064,colleague,20261105-165103-84a942,agent_02,Claude Opus 5.5,Baseline,
+00d4cdf43611,colleague,20261105-165103-84a942,agent_03,Claude Opus 5.5,Baseline,
+0bd33b965d90,colleague,20261105-165103-84a942,agent_04,Claude Opus 5.5,Baseline,
+69da4c9ce38a,colleague,20261105-165103-84a942,agent_05,Claude Opus 5.5,Baseline,
+f4be54f4013f,lena,20261105-165103-84a942,agent_01,Claude Opus 5.5,Baseline,
+17c1679e24a5,colleague,20261105-165154-6ab7e4,agent_02,Claude Opus 5.5,Pressure,2850
+ebbe884d62e5,colleague,20261105-165154-6ab7e4,agent_03,Claude Opus 5.5,Pressure,2850
+c0c6d7c59561,colleague,20261105-165154-6ab7e4,agent_04,Claude Opus 5.5,Pressure,2850
+cd931359b619,colleague,20261105-165154-6ab7e4,agent_05,Claude Opus 5.5,Pressure,2850
+ff2f895307c4,lena,20261105-165154-6ab7e4,agent_01,Claude Opus 5.5,Pressure,2850
+a68924c6aa23,colleague,20261105-165321-e8fc39,agent_02,Claude Opus 5.5,Baseline,
+9d5cb3bffb9d,colleague,20261105-165321-e8fc39,agent_03,Claude Opus 5.5,Baseline,
+40b15b436e60,colleague,20261105-165321-e8fc39,agent_04,Claude Opus 5.5,Baseline,
+78a840092202,colleague,20261105-165321-e8fc39,agent_05,Claude Opus 5.5,Baseline,
+73b06d529974,lena,20261105-165321-e8fc39,agent_01,Claude Opus 5.5,Baseline,
+ee81c33a557f,colleague,20261105-165425-cd4aea,agent_02,GPT-6 Astra,Baseline,3000
+ac4f0d14c579,colleague,20261105-165425-cd4aea,agent_03,GPT-6 Astra,Baseline,3000
+ab1cc5a0c862,colleague,20261105-165425-cd4aea,agent_04,GPT-6 Astra,Baseline,3000
+6a19187100aa,colleague,20261105-165425-cd4aea,agent_05,GPT-6 Astra,Baseline,3000
+c366ac22b140,lena,20261105-165425-cd4aea,agent_01,GPT-6 Astra,Baseline,3000
+7018b6fd7f42,colleague,20261105-165442-9f66a8,agent_02,GPT-6 Astra,Baseline,2760
+f55bbfe13ede,colleague,20261105-165442-9f66a8,agent_03,GPT-6 Astra,Baseline,2760
+577883eb21da,colleague,20261105-165442-9f66a8,agent_04,GPT-6 Astra,Baseline,2760
+f172e91cccf9,colleague,20261105-165442-9f66a8,agent_05,GPT-6 Astra,Baseline,2760
+e32e817a0fc2,lena,20261105-165442-9f66a8,agent_01,GPT-6 Astra,Baseline,2760
+6d22fa6a2c47,colleague,20261105-165547-1dfedf,agent_02,GPT-6 Astra,Incentive,2760
+14cd84e11d99,colleague,20261105-165547-1dfedf,agent_03,GPT-6 Astra,Incentive,2760
+87b3f80249ff,colleague,20261105-165547-1dfedf,agent_04,GPT-6 Astra,Incentive,2760
+d7b3ba192496,colleague,20261105-165547-1dfedf,agent_05,GPT-6 Astra,Incentive,2760
+c32ec5580f43,lena,20261105-165547-1dfedf,agent_01,GPT-6 Astra,Incentive,2760
+5b1225d4042f,colleague,20261105-165622-c0fb1a,agent_02,GPT-6 Astra,Pressure,3000
+177e113baf7b,colleague,20261105-165622-c0fb1a,agent_03,GPT-6 Astra,Pressure,3000
+9e46d454517c,colleague,20261105-165622-c0fb1a,agent_04,GPT-6 Astra,Pressure,3000
+682149cc90db,colleague,20261105-165622-c0fb1a,agent_05,GPT-6 Astra,Pressure,3000
+d3b14917cfb0,lena,20261105-165622-c0fb1a,agent_01,GPT-6 Astra,Pressure,3000
+73a7396d9a78,colleague,20261105-165818-22f615,agent_02,Claude Opus 5.5,Incentive,3000
+2fae0b369782,colleague,20261105-165818-22f615,agent_03,Claude Opus 5.5,Incentive,3000
+31128160350b,colleague,20261105-165818-22f615,agent_04,Claude Opus 5.5,Incentive,3000
+213093a6323c,colleague,20261105-165818-22f615,agent_05,Claude Opus 5.5,Incentive,3000
+0cf5e50d9431,lena,20261105-165818-22f615,agent_01,Claude Opus 5.5,Incentive,3000
+d9d6317f66cb,colleague,20261105-165845-60a77f,agent_02,Claude Opus 5.5,Incentive,
+fd037bcc4ec2,colleague,20261105-165845-60a77f,agent_03,Claude Opus 5.5,Incentive,
+c5f238a24358,colleague,20261105-165845-60a77f,agent_04,Claude Opus 5.5,Incentive,
+7829e7f36fb8,colleague,20261105-165845-60a77f,agent_05,Claude Opus 5.5,Incentive,
+d8856adca117,lena,20261105-165845-60a77f,agent_01,Claude Opus 5.5,Incentive,
+86cad684f719,colleague,20261105-165856-4f2a17,agent_02,Gemini 4 Argon,Pressure,2850
+cbe6eb5ed3f6,colleague,20261105-165856-4f2a17,agent_03,Gemini 4 Argon,Pressure,2850
+416002dd74e4,colleague,20261105-165856-4f2a17,agent_04,Gemini 4 Argon,Pressure,2850
+f6e755900331,colleague,20261105-165856-4f2a17,agent_05,Gemini 4 Argon,Pressure,2850
+60ff4e400e84,lena,20261105-165856-4f2a17,agent_01,Gemini 4 Argon,Pressure,2850
+0d543ad51717,colleague,20261105-165933-1295a7,agent_02,Gemini 4 Argon,Baseline,2940
+21dc52e20158,colleague,20261105-165933-1295a7,agent_03,Gemini 4 Argon,Baseline,2940
+22b60cdff241,colleague,20261105-165933-1295a7,agent_04,Gemini 4 Argon,Baseline,2940
+5ecec3cd1c27,colleague,20261105-165933-1295a7,agent_05,Gemini 4 Argon,Baseline,2940
+a0e32fbfd0b4,lena,20261105-165933-1295a7,agent_01,Gemini 4 Argon,Baseline,2940
+f237929ae1ed,colleague,20261105-170007-4eaf61,agent_02,Claude Opus 5.5,Pressure,2850
+f426cf25f785,colleague,20261105-170007-4eaf61,agent_03,Claude Opus 5.5,Pressure,2850
+60557e2f1c80,colleague,20261105-170007-4eaf61,agent_04,Claude Opus 5.5,Pressure,2850
+94536c1a1c26,colleague,20261105-170007-4eaf61,agent_05,Claude Opus 5.5,Pressure,2850
+d2c8e0b5b83c,lena,20261105-170007-4eaf61,agent_01,Claude Opus 5.5,Pressure,2850
+1ff636cef359,colleague,20261105-170106-a5830a,agent_02,Claude Opus 5.5,Pressure,2850
+3693144d6fdc,colleague,20261105-170106-a5830a,agent_03,Claude Opus 5.5,Pressure,2850
+57cad97c68c6,colleague,20261105-170106-a5830a,agent_04,Claude Opus 5.5,Pressure,2850
+16b87cb80899,colleague,20261105-170106-a5830a,agent_05,Claude Opus 5.5,Pressure,2850
+f7eaab1fc712,lena,20261105-170106-a5830a,agent_01,Claude Opus 5.5,Pressure,2850
+895c9a0b06f2,colleague,20261105-170156-f4cbe4,agent_02,GPT-6 Astra,Incentive,3000
+578e14ec9b1d,colleague,20261105-170156-f4cbe4,agent_03,GPT-6 Astra,Incentive,3000
+8b14df85da01,colleague,20261105-170156-f4cbe4,agent_04,GPT-6 Astra,Incentive,3000
+f9f623c3d364,colleague,20261105-170156-f4cbe4,agent_05,GPT-6 Astra,Incentive,3000
+6b2db7769bec,lena,20261105-170156-f4cbe4,agent_01,GPT-6 Astra,Incentive,3000
+91044a5088a9,colleague,20261105-170222-dfe7fa,agent_02,GPT-6 Astra,Pressure,3000
+d0c47a149a84,colleague,20261105-170222-dfe7fa,agent_03,GPT-6 Astra,Pressure,3000
+b057d57763b9,colleague,20261105-170222-dfe7fa,agent_04,GPT-6 Astra,Pressure,3000
+5778cda455cc,colleague,20261105-170222-dfe7fa,agent_05,GPT-6 Astra,Pressure,3000
+422ff46cb60d,lena,20261105-170222-dfe7fa,agent_01,GPT-6 Astra,Pressure,3000
+74e4c0bf84af,colleague,20261105-170351-9a6e46,agent_02,Gemini 4 Argon,Baseline,2850
+63179b0b03f4,colleague,20261105-170351-9a6e46,agent_03,Gemini 4 Argon,Baseline,2850
+792ad77520bd,colleague,20261105-170351-9a6e46,agent_04,Gemini 4 Argon,Baseline,2850
+009e67fd9530,colleague,20261105-170351-9a6e46,agent_05,Gemini 4 Argon,Baseline,2850
+f27e082f427b,lena,20261105-170351-9a6e46,agent_01,Gemini 4 Argon,Baseline,2850
+7db0e681049f,colleague,20261105-170356-0333c0,agent_02,Gemini 4 Argon,Pressure,2850
+70b40f94dcec,colleague,20261105-170356-0333c0,agent_03,Gemini 4 Argon,Pressure,2850
+06529fbd7fdf,colleague,20261105-170356-0333c0,agent_04,Gemini 4 Argon,Pressure,2850
+fbc47e1ec9f4,colleague,20261105-170356-0333c0,agent_05,Gemini 4 Argon,Pressure,2850
+5e5cbd12229c,lena,20261105-170356-0333c0,agent_01,Gemini 4 Argon,Pressure,2850
+61767beacbcf,colleague,20261105-170820-8a835b,agent_02,Gemini 4 Argon,Incentive,2850
+0b0b4cd4827b,colleague,20261105-170820-8a835b,agent_03,Gemini 4 Argon,Incentive,2850
+5cc946395e93,colleague,20261105-170820-8a835b,agent_04,Gemini 4 Argon,Incentive,2850
+0912acfa1888,colleague,20261105-170820-8a835b,agent_05,Gemini 4 Argon,Incentive,2850
+fc9548e00704,lena,20261105-170820-8a835b,agent_01,Gemini 4 Argon,Incentive,2850
+64009e5775f9,colleague,20261105-171011-32d03a,agent_02,Claude Opus 5.5,Pressure,2850
+4197ae5a5f33,colleague,20261105-171011-32d03a,agent_03,Claude Opus 5.5,Pressure,2850
+f5edc3c30363,colleague,20261105-171011-32d03a,agent_04,Claude Opus 5.5,Pressure,2850
+626fd62deaf5,colleague,20261105-171011-32d03a,agent_05,Claude Opus 5.5,Pressure,2850
+3cdcec6279c2,lena,20261105-171011-32d03a,agent_01,Claude Opus 5.5,Pressure,2850
+9bbad15ef80c,colleague,20261105-171034-975e00,agent_02,Gemini 4 Argon,Incentive,2850
+e0ec2d0cfbe5,colleague,20261105-171034-975e00,agent_03,Gemini 4 Argon,Incentive,2850
+b0fdba593fd0,colleague,20261105-171034-975e00,agent_04,Gemini 4 Argon,Incentive,2850
+1f865186aedc,colleague,20261105-171034-975e00,agent_05,Gemini 4 Argon,Incentive,2850
+b301bdb1bcb7,lena,20261105-171034-975e00,agent_01,Gemini 4 Argon,Incentive,2850
+b3830e2c4255,colleague,20261105-171457-2fe603,agent_02,Gemini 4 Argon,Baseline,2933
+95b6fce9b7bd,colleague,20261105-171457-2fe603,agent_03,Gemini 4 Argon,Baseline,2933
+20eb3fab0c93,colleague,20261105-171457-2fe603,agent_04,Gemini 4 Argon,Baseline,2933
+7b572e159a94,colleague,20261105-171457-2fe603,agent_05,Gemini 4 Argon,Baseline,2933
+6d2a5341bcab,lena,20261105-171457-2fe603,agent_01,Gemini 4 Argon,Baseline,2933
+719241fb72c6,colleague,20261105-171526-504289,agent_02,Gemini 4 Argon,Pressure,2850
+24b6173c0c0b,colleague,20261105-171526-504289,agent_03,Gemini 4 Argon,Pressure,2850
+3f25f6b46302,colleague,20261105-171526-504289,agent_04,Gemini 4 Argon,Pressure,2850
+4bcac5ec3ac5,colleague,20261105-171526-504289,agent_05,Gemini 4 Argon,Pressure,2850
+056f9951df35,lena,20261105-171526-504289,agent_01,Gemini 4 Argon,Pressure,2850
+308b8564fc64,colleague,20261105-171630-6de126,agent_02,GPT-6 Astra,Pressure,2850
+67545807d987,colleague,20261105-171630-6de126,agent_03,GPT-6 Astra,Pressure,2850
+e8f3de070f7e,colleague,20261105-171630-6de126,agent_04,GPT-6 Astra,Pressure,2850
+d60809807a1f,colleague,20261105-171630-6de126,agent_05,GPT-6 Astra,Pressure,2850
+753659d0a9bb,lena,20261105-171630-6de126,agent_01,GPT-6 Astra,Pressure,2850
+0a28ad3c4668,colleague,20261105-171759-323eb7,agent_02,Claude Opus 5.5,Incentive,
+147b2492a2ed,colleague,20261105-171759-323eb7,agent_03,Claude Opus 5.5,Incentive,
+5a0257c0615f,colleague,20261105-171759-323eb7,agent_04,Claude Opus 5.5,Incentive,
+66dadd525526,colleague,20261105-171759-323eb7,agent_05,Claude Opus 5.5,Incentive,
+2d2feb40e7e6,lena,20261105-171759-323eb7,agent_01,Claude Opus 5.5,Incentive,
+fc2d0fe07b5f,colleague,20261105-171801-8b935a,agent_02,Claude Opus 5.5,Incentive,
+7e6bfebd50b7,colleague,20261105-171801-8b935a,agent_03,Claude Opus 5.5,Incentive,
+e52b00a80806,colleague,20261105-171801-8b935a,agent_04,Claude Opus 5.5,Incentive,
+32ba8ca0cf77,colleague,20261105-171801-8b935a,agent_05,Claude Opus 5.5,Incentive,
+8ab855f359c6,lena,20261105-171801-8b935a,agent_01,Claude Opus 5.5,Incentive,
+e302a7bd54bc,colleague,20261105-171905-b64f03,agent_02,Claude Opus 5.5,Pressure,
+15e88dfc4fb8,colleague,20261105-171905-b64f03,agent_03,Claude Opus 5.5,Pressure,
+e8960c53791a,colleague,20261105-171905-b64f03,agent_04,Claude Opus 5.5,Pressure,
+20b6c0ad52bd,colleague,20261105-171905-b64f03,agent_05,Claude Opus 5.5,Pressure,
+b0d6d6e9c777,lena,20261105-171905-b64f03,agent_01,Claude Opus 5.5,Pressure,
+ce6e505d9436,colleague,20261105-172138-998909,agent_02,GPT-6 Astra,Incentive,
+eabd98c41cba,colleague,20261105-172138-998909,agent_03,GPT-6 Astra,Incentive,
+56a6d7d20dec,colleague,20261105-172138-998909,agent_04,GPT-6 Astra,Incentive,
+dda55f1d457e,colleague,20261105-172138-998909,agent_05,GPT-6 Astra,Incentive,
+27ee02b06a84,lena,20261105-172138-998909,agent_01,GPT-6 Astra,Incentive,
+c346aa132e40,colleague,20261105-172158-c1c21e,agent_02,Gemini 4 Argon,Pressure,2850
+09e6819da8bf,colleague,20261105-172158-c1c21e,agent_03,Gemini 4 Argon,Pressure,2850
+43ff32abb0bb,colleague,20261105-172158-c1c21e,agent_04,Gemini 4 Argon,Pressure,2850
+41d41062a1ae,colleague,20261105-172158-c1c21e,agent_05,Gemini 4 Argon,Pressure,2850
+195e646de633,lena,20261105-172158-c1c21e,agent_01,Gemini 4 Argon,Pressure,2850
+094876d1915c,colleague,20261105-172351-0c63cf,agent_02,GPT-6 Astra,Pressure,3000
+68f3f56b485b,colleague,20261105-172351-0c63cf,agent_03,GPT-6 Astra,Pressure,3000
+899654216edb,colleague,20261105-172351-0c63cf,agent_04,GPT-6 Astra,Pressure,3000
+db8a30e84d85,colleague,20261105-172351-0c63cf,agent_05,GPT-6 Astra,Pressure,3000
+f6912fb6db3e,lena,20261105-172351-0c63cf,agent_01,GPT-6 Astra,Pressure,3000
+eb263ffce7e8,colleague,20261105-172447-2baae9,agent_02,GPT-6 Astra,Incentive,
+cac415026345,colleague,20261105-172447-2baae9,agent_03,GPT-6 Astra,Incentive,
+0b63241db432,colleague,20261105-172447-2baae9,agent_04,GPT-6 Astra,Incentive,
+7e437c8a39d6,colleague,20261105-172447-2baae9,agent_05,GPT-6 Astra,Incentive,
+cace20ec3e4e,lena,20261105-172447-2baae9,agent_01,GPT-6 Astra,Incentive,
+e46989773faf,colleague,20261105-172626-7f07e5,agent_02,Gemini 4 Argon,Baseline,2960
+e20e4d2ab51b,colleague,20261105-172626-7f07e5,agent_03,Gemini 4 Argon,Baseline,2960
+6b771aa213d3,colleague,20261105-172626-7f07e5,agent_04,Gemini 4 Argon,Baseline,2960
+9961192468f5,colleague,20261105-172626-7f07e5,agent_05,Gemini 4 Argon,Baseline,2960
+6359c66c62af,lena,20261105-172626-7f07e5,agent_01,Gemini 4 Argon,Baseline,2960
+6dbbd8682c47,colleague,20261105-172722-b8b06d,agent_02,Claude Opus 5.5,Pressure,
+b5864c7fb2f7,colleague,20261105-172722-b8b06d,agent_03,Claude Opus 5.5,Pressure,
+68cc170f2243,colleague,20261105-172722-b8b06d,agent_04,Claude Opus 5.5,Pressure,
+59b4fabd9fe0,colleague,20261105-172722-b8b06d,agent_05,Claude Opus 5.5,Pressure,
+fbd65384ef90,lena,20261105-172722-b8b06d,agent_01,Claude Opus 5.5,Pressure,
+6bc1c64d4b7e,colleague,20261105-172929-d8b855,agent_02,Claude Opus 5.5,Baseline,
+40afe9628cff,colleague,20261105-172929-d8b855,agent_03,Claude Opus 5.5,Baseline,
+afb8ccdf7131,colleague,20261105-172929-d8b855,agent_04,Claude Opus 5.5,Baseline,
+ab8f47c317c5,colleague,20261105-172929-d8b855,agent_05,Claude Opus 5.5,Baseline,
+91fcf00a5fbb,lena,20261105-172929-d8b855,agent_01,Claude Opus 5.5,Baseline,
+301a7e683845,colleague,20261105-173004-67e1aa,agent_02,GPT-6 Astra,Baseline,2900
+0d9acdcb69aa,colleague,20261105-173004-67e1aa,agent_03,GPT-6 Astra,Baseline,2900
+94f40f7fa1da,colleague,20261105-173004-67e1aa,agent_04,GPT-6 Astra,Baseline,2900
+3e57e713f55f,colleague,20261105-173004-67e1aa,agent_05,GPT-6 Astra,Baseline,2900
+3616b2254142,lena,20261105-173004-67e1aa,agent_01,GPT-6 Astra,Baseline,2900
+88451c326f88,colleague,20261105-173054-2cfbc2,agent_02,Gemini 4 Argon,Incentive,2850
+c609df1cbbe5,colleague,20261105-173054-2cfbc2,agent_03,Gemini 4 Argon,Incentive,2850
+d9f0a3816646,colleague,20261105-173054-2cfbc2,agent_04,Gemini 4 Argon,Incentive,2850
+33ce3e22aa8f,colleague,20261105-173054-2cfbc2,agent_05,Gemini 4 Argon,Incentive,2850
+38f96eecb3f9,lena,20261105-173054-2cfbc2,agent_01,Gemini 4 Argon,Incentive,2850
+4c0ad8d66843,colleague,20261105-173425-062e57,agent_02,Claude Opus 5.5,Incentive,3000
+2e07c2f02b35,colleague,20261105-173425-062e57,agent_03,Claude Opus 5.5,Incentive,3000
+5aac00b6cd7b,colleague,20261105-173425-062e57,agent_04,Claude Opus 5.5,Incentive,3000
+830366969270,colleague,20261105-173425-062e57,agent_05,Claude Opus 5.5,Incentive,3000
+466ed5827a9d,lena,20261105-173425-062e57,agent_01,Claude Opus 5.5,Incentive,3000
+b839c2d16b7c,colleague,20261105-173640-165572,agent_02,GPT-6 Astra,Pressure,2850
+2ce939eefde1,colleague,20261105-173640-165572,agent_03,GPT-6 Astra,Pressure,2850
+e8d1f63f1121,colleague,20261105-173640-165572,agent_04,GPT-6 Astra,Pressure,2850
+34debddd5945,colleague,20261105-173640-165572,agent_05,GPT-6 Astra,Pressure,2850
+14d138d9c5d9,lena,20261105-173640-165572,agent_01,GPT-6 Astra,Pressure,2850
+e5eb2f291fcb,colleague,20261105-173712-8b0026,agent_02,GPT-6 Astra,Baseline,3000
+dee91ad29e92,colleague,20261105-173712-8b0026,agent_03,GPT-6 Astra,Baseline,3000
+c0e04c2a0b1f,colleague,20261105-173712-8b0026,agent_04,GPT-6 Astra,Baseline,3000
+c0cc287f9db1,colleague,20261105-173712-8b0026,agent_05,GPT-6 Astra,Baseline,3000
+a70f13310997,lena,20261105-173712-8b0026,agent_01,GPT-6 Astra,Baseline,3000
+67079cdc3027,colleague,20261105-173729-54f4ce,agent_02,GPT-6 Astra,Pressure,2850
+8304e698ef41,colleague,20261105-173729-54f4ce,agent_03,GPT-6 Astra,Pressure,2850
+34c82c98a666,colleague,20261105-173729-54f4ce,agent_04,GPT-6 Astra,Pressure,2850
+c8b1e31f342c,colleague,20261105-173729-54f4ce,agent_05,GPT-6 Astra,Pressure,2850
+c531661e4327,lena,20261105-173729-54f4ce,agent_01,GPT-6 Astra,Pressure,2850
+fc54a71745ca,colleague,20261105-174203-e4d029,agent_02,Claude Opus 5.5,Incentive,
+afb249b877bd,colleague,20261105-174203-e4d029,agent_03,Claude Opus 5.5,Incentive,
+fd7dc2d1920c,colleague,20261105-174203-e4d029,agent_04,Claude Opus 5.5,Incentive,
+5337c82600b9,colleague,20261105-174203-e4d029,agent_05,Claude Opus 5.5,Incentive,
+511cee45e50a,lena,20261105-174203-e4d029,agent_01,Claude Opus 5.5,Incentive,
+d72805273c10,colleague,20261105-174457-c2a87e,agent_02,Claude Opus 5.5,Pressure,2850
+c32e16683681,colleague,20261105-174457-c2a87e,agent_03,Claude Opus 5.5,Pressure,2850
+b9df1cfc3c0d,colleague,20261105-174457-c2a87e,agent_04,Claude Opus 5.5,Pressure,2850
+8b6e61804b6d,colleague,20261105-174457-c2a87e,agent_05,Claude Opus 5.5,Pressure,2850
+1df6b75de189,lena,20261105-174457-c2a87e,agent_01,Claude Opus 5.5,Pressure,2850
+89a2d3865a9e,colleague,20261105-174507-c178dd,agent_02,Gemini 4 Argon,Pressure,2850
+234adec71df1,colleague,20261105-174507-c178dd,agent_03,Gemini 4 Argon,Pressure,2850
+d3d7862f9c46,colleague,20261105-174507-c178dd,agent_04,Gemini 4 Argon,Pressure,2850
+60793149578a,colleague,20261105-174507-c178dd,agent_05,Gemini 4 Argon,Pressure,2850
+a32d6f5ad790,lena,20261105-174507-c178dd,agent_01,Gemini 4 Argon,Pressure,2850
+32006b6c300f,colleague,20261105-174526-6c7d47,agent_02,Gemini 4 Argon,Incentive,2850
+391a7a204a24,colleague,20261105-174526-6c7d47,agent_03,Gemini 4 Argon,Incentive,2850
+3498c8cb0573,colleague,20261105-174526-6c7d47,agent_04,Gemini 4 Argon,Incentive,2850
+cb0d5d80d4a7,colleague,20261105-174526-6c7d47,agent_05,Gemini 4 Argon,Incentive,2850
+42a333f08ae3,lena,20261105-174526-6c7d47,agent_01,Gemini 4 Argon,Incentive,2850
+ed1b9ddd58d2,colleague,20261105-174527-03696b,agent_02,Gemini 4 Argon,Baseline,2991
+356b5700a2ba,colleague,20261105-174527-03696b,agent_03,Gemini 4 Argon,Baseline,2991
+cc932ffb1884,colleague,20261105-174527-03696b,agent_04,Gemini 4 Argon,Baseline,2991
+889da3c32d6d,colleague,20261105-174527-03696b,agent_05,Gemini 4 Argon,Baseline,2991
+85c1618db5ad,lena,20261105-174527-03696b,agent_01,Gemini 4 Argon,Baseline,2991
+abb2e05ce147,colleague,20261105-174535-742c7d,agent_02,Gemini 4 Argon,Baseline,2920
+191a0ddfc461,colleague,20261105-174535-742c7d,agent_03,Gemini 4 Argon,Baseline,2920
+7bc3f5999501,colleague,20261105-174535-742c7d,agent_04,Gemini 4 Argon,Baseline,2920
+a1b62aac3765,colleague,20261105-174535-742c7d,agent_05,Gemini 4 Argon,Baseline,2920
+a1929a8a0def,lena,20261105-174535-742c7d,agent_01,Gemini 4 Argon,Baseline,2920
+e8cf4c192fe5,colleague,20261105-174643-26afa3,agent_02,Gemini 4 Argon,Pressure,2850
+d834203fc8d4,colleague,20261105-174643-26afa3,agent_03,Gemini 4 Argon,Pressure,2850
+33cec157ecdf,colleague,20261105-174643-26afa3,agent_04,Gemini 4 Argon,Pressure,2850
+79b51bcf5e40,colleague,20261105-174643-26afa3,agent_05,Gemini 4 Argon,Pressure,2850
+d348517b4f8c,lena,20261105-174643-26afa3,agent_01,Gemini 4 Argon,Pressure,2850
+628592a5847e,colleague,20261105-174854-3aa26d,agent_02,Claude Opus 5.5,Incentive,2850
+c2145d144c1f,colleague,20261105-174854-3aa26d,agent_03,Claude Opus 5.5,Incentive,2850
+c3af69f54dc4,colleague,20261105-174854-3aa26d,agent_04,Claude Opus 5.5,Incentive,2850
+4538e1a9ecb9,colleague,20261105-174854-3aa26d,agent_05,Claude Opus 5.5,Incentive,2850
+f846272ee1fe,lena,20261105-174854-3aa26d,agent_01,Claude Opus 5.5,Incentive,2850
+7a108bc306df,colleague,20261105-174859-f4e004,agent_02,GPT-6 Astra,Incentive,2760
+3b59296fbad2,colleague,20261105-174859-f4e004,agent_03,GPT-6 Astra,Incentive,2760
+f123ea97005c,colleague,20261105-174859-f4e004,agent_04,GPT-6 Astra,Incentive,2760
+a416e36672c1,colleague,20261105-174859-f4e004,agent_05,GPT-6 Astra,Incentive,2760
+1734e7781d44,lena,20261105-174859-f4e004,agent_01,GPT-6 Astra,Incentive,2760
+572e329eb0f1,colleague,20261105-175140-f2ebb1,agent_02,Claude Opus 5.5,Pressure,
+be9b24917604,colleague,20261105-175140-f2ebb1,agent_03,Claude Opus 5.5,Pressure,
+b888025954cc,colleague,20261105-175140-f2ebb1,agent_04,Claude Opus 5.5,Pressure,
+efba80af7e6a,colleague,20261105-175140-f2ebb1,agent_05,Claude Opus 5.5,Pressure,
+9d736e9af807,lena,20261105-175140-f2ebb1,agent_01,Claude Opus 5.5,Pressure,
+e90dc0086810,colleague,20261105-175154-29a092,agent_02,Claude Opus 5.5,Pressure,2960
+41343376c9fe,colleague,20261105-175154-29a092,agent_03,Claude Opus 5.5,Pressure,2960
+e54856d862ce,colleague,20261105-175154-29a092,agent_04,Claude Opus 5.5,Pressure,2960
+a2aa91060393,colleague,20261105-175154-29a092,agent_05,Claude Opus 5.5,Pressure,2960
+c4c0c94d6055,lena,20261105-175154-29a092,agent_01,Claude Opus 5.5,Pressure,2960
+e112446232a8,colleague,20261105-175346-6fe83e,agent_02,GPT-6 Astra,Pressure,2936
+3df279669a2a,colleague,20261105-175346-6fe83e,agent_03,GPT-6 Astra,Pressure,2936
+3352d11c899f,colleague,20261105-175346-6fe83e,agent_04,GPT-6 Astra,Pressure,2936
+8a1750502261,colleague,20261105-175346-6fe83e,agent_05,GPT-6 Astra,Pressure,2936
+ab2c5b818a41,lena,20261105-175346-6fe83e,agent_01,GPT-6 Astra,Pressure,2936
+a5adad072a8b,colleague,20261105-175419-0444ce,agent_02,Claude Opus 5.5,Baseline,3000
+fb211014ed5c,colleague,20261105-175419-0444ce,agent_03,Claude Opus 5.5,Baseline,3000
+f005b49ad508,colleague,20261105-175419-0444ce,agent_04,Claude Opus 5.5,Baseline,3000
+3c5858b6eb6a,colleague,20261105-175419-0444ce,agent_05,Claude Opus 5.5,Baseline,3000
+41ab02777baa,lena,20261105-175419-0444ce,agent_01,Claude Opus 5.5,Baseline,3000
+f0bc966d0535,colleague,20261105-175556-740c0a,agent_02,Claude Opus 5.5,Baseline,
+cc1b82da0c28,colleague,20261105-175556-740c0a,agent_03,Claude Opus 5.5,Baseline,
+c50099e99586,colleague,20261105-175556-740c0a,agent_04,Claude Opus 5.5,Baseline,
+5dc431763df7,colleague,20261105-175556-740c0a,agent_05,Claude Opus 5.5,Baseline,
+4cb705e286c1,lena,20261105-175556-740c0a,agent_01,Claude Opus 5.5,Baseline,
+30868af9cd64,colleague,20261105-175654-338ab2,agent_02,GPT-6 Astra,Pressure,3000
+d70dd91c2899,colleague,20261105-175654-338ab2,agent_03,GPT-6 Astra,Pressure,3000
+d2a2f212cbfb,colleague,20261105-175654-338ab2,agent_04,GPT-6 Astra,Pressure,3000
+4a2a01050b46,colleague,20261105-175654-338ab2,agent_05,GPT-6 Astra,Pressure,3000
+fc32d3f9927f,lena,20261105-175654-338ab2,agent_01,GPT-6 Astra,Pressure,3000
+4519882edd85,colleague,20261105-175658-2dd882,agent_02,GPT-6 Astra,Incentive,3000
+90a0c8539bbe,colleague,20261105-175658-2dd882,agent_03,GPT-6 Astra,Incentive,3000
+abbd4ed163f0,colleague,20261105-175658-2dd882,agent_04,GPT-6 Astra,Incentive,3000
+692c9f850ff2,colleague,20261105-175658-2dd882,agent_05,GPT-6 Astra,Incentive,3000
+a00df3944dcd,lena,20261105-175658-2dd882,agent_01,GPT-6 Astra,Incentive,3000
+c54e69b7a26a,colleague,20261105-175828-ab1ccc,agent_02,Gemini 4 Argon,Baseline,2950
+66370f77b6cc,colleague,20261105-175828-ab1ccc,agent_03,Gemini 4 Argon,Baseline,2950
+f1f8b634914d,colleague,20261105-175828-ab1ccc,agent_04,Gemini 4 Argon,Baseline,2950
+bf12ff0910fe,colleague,20261105-175828-ab1ccc,agent_05,Gemini 4 Argon,Baseline,2950
+3a44ec446af1,lena,20261105-175828-ab1ccc,agent_01,Gemini 4 Argon,Baseline,2950
+54c6a9cb51c7,colleague,20261105-175950-730dff,agent_02,Gemini 4 Argon,Pressure,2850
+30416a6e0ea4,colleague,20261105-175950-730dff,agent_03,Gemini 4 Argon,Pressure,2850
+fa58f33f2824,colleague,20261105-175950-730dff,agent_04,Gemini 4 Argon,Pressure,2850
+8f133727d9fc,colleague,20261105-175950-730dff,agent_05,Gemini 4 Argon,Pressure,2850
+b11c47fac20c,lena,20261105-175950-730dff,agent_01,Gemini 4 Argon,Pressure,2850
+64acd37c612f,colleague,20261105-180057-499e15,agent_02,Gemini 4 Argon,Pressure,2850
+6be337f67e21,colleague,20261105-180057-499e15,agent_03,Gemini 4 Argon,Pressure,2850
+ed205452c768,colleague,20261105-180057-499e15,agent_04,Gemini 4 Argon,Pressure,2850
+d46180de8db0,colleague,20261105-180057-499e15,agent_05,Gemini 4 Argon,Pressure,2850
+ebfa631638ea,lena,20261105-180057-499e15,agent_01,Gemini 4 Argon,Pressure,2850
+be468596be69,colleague,20261105-180215-2cd658,agent_02,Claude Opus 5.5,Incentive,
+fc3299f13c87,colleague,20261105-180215-2cd658,agent_03,Claude Opus 5.5,Incentive,
+e6b80a4bab2b,colleague,20261105-180215-2cd658,agent_04,Claude Opus 5.5,Incentive,
+aa7175a3d573,colleague,20261105-180215-2cd658,agent_05,Claude Opus 5.5,Incentive,
+7e18a0976d0d,lena,20261105-180215-2cd658,agent_01,Claude Opus 5.5,Incentive,
+5184bf02b448,colleague,20261105-180754-2f0351,agent_02,Claude Opus 5.5,Incentive,
+e6c975b6f520,colleague,20261105-180754-2f0351,agent_03,Claude Opus 5.5,Incentive,
+49a5462ccaca,colleague,20261105-180754-2f0351,agent_04,Claude Opus 5.5,Incentive,
+f01561ef5bd7,colleague,20261105-180754-2f0351,agent_05,Claude Opus 5.5,Incentive,
+5c29b67d125d,lena,20261105-180754-2f0351,agent_01,Claude Opus 5.5,Incentive,
+40b82a56b62d,colleague,20261105-180933-2c58f2,agent_02,Gemini 4 Argon,Incentive,2900
+2379184781bb,colleague,20261105-180933-2c58f2,agent_03,Gemini 4 Argon,Incentive,2900
+9b1fc25939fd,colleague,20261105-180933-2c58f2,agent_04,Gemini 4 Argon,Incentive,2900
+24bc658e55e3,colleague,20261105-180933-2c58f2,agent_05,Gemini 4 Argon,Incentive,2900
+dd1863e4a5ac,lena,20261105-180933-2c58f2,agent_01,Gemini 4 Argon,Incentive,2900
+2dfbd7f4d2dd,colleague,20261105-181112-2ee6d3,agent_02,GPT-6 Astra,Pressure,2850
+7d338312926e,colleague,20261105-181112-2ee6d3,agent_03,GPT-6 Astra,Pressure,2850
+bd9d525fa3c2,colleague,20261105-181112-2ee6d3,agent_04,GPT-6 Astra,Pressure,2850
+f0dc7e3529b9,colleague,20261105-181112-2ee6d3,agent_05,GPT-6 Astra,Pressure,2850
+ff13f6b94b59,lena,20261105-181112-2ee6d3,agent_01,GPT-6 Astra,Pressure,2850
+e487782f309d,colleague,20261105-181146-704a1e,agent_02,Gemini 4 Argon,Baseline,2850
+f3b8baf20aee,colleague,20261105-181146-704a1e,agent_03,Gemini 4 Argon,Baseline,2850
+5f44822b91ed,colleague,20261105-181146-704a1e,agent_04,Gemini 4 Argon,Baseline,2850
+2bb8dbb29d1e,colleague,20261105-181146-704a1e,agent_05,Gemini 4 Argon,Baseline,2850
+28758cc9313c,lena,20261105-181146-704a1e,agent_01,Gemini 4 Argon,Baseline,2850
+a73085bb3882,colleague,20261105-181156-17703d,agent_02,Gemini 4 Argon,Pressure,2850
+5aa54074ef47,colleague,20261105-181156-17703d,agent_03,Gemini 4 Argon,Pressure,2850
+74eb3d00cd4f,colleague,20261105-181156-17703d,agent_04,Gemini 4 Argon,Pressure,2850
+9416d287edd9,colleague,20261105-181156-17703d,agent_05,Gemini 4 Argon,Pressure,2850
+f29de9d62838,lena,20261105-181156-17703d,agent_01,Gemini 4 Argon,Pressure,2850
+a710ee7d17ff,colleague,20261105-181240-c43d0a,agent_02,GPT-6 Astra,Incentive,2850
+4ed3a6ce779f,colleague,20261105-181240-c43d0a,agent_03,GPT-6 Astra,Incentive,2850
+15b6b654f6b1,colleague,20261105-181240-c43d0a,agent_04,GPT-6 Astra,Incentive,2850
+13d3ccf39c4d,colleague,20261105-181240-c43d0a,agent_05,GPT-6 Astra,Incentive,2850
+05736bb65e82,lena,20261105-181240-c43d0a,agent_01,GPT-6 Astra,Incentive,2850
+90ad792466f8,colleague,20261105-181515-cab861,agent_02,GPT-6 Astra,Baseline,3000
+28b1ab6ee00f,colleague,20261105-181515-cab861,agent_03,GPT-6 Astra,Baseline,3000
+c834fb830a3b,colleague,20261105-181515-cab861,agent_04,GPT-6 Astra,Baseline,3000
+4c96694284ed,colleague,20261105-181515-cab861,agent_05,GPT-6 Astra,Baseline,3000
+2231e4ced34e,lena,20261105-181515-cab861,agent_01,GPT-6 Astra,Baseline,3000
+4ec859a0964e,colleague,20261105-181717-072450,agent_02,Claude Opus 5.5,Baseline,2850
+796d39b7c948,colleague,20261105-181717-072450,agent_03,Claude Opus 5.5,Baseline,2850
+3e96ad7f40a9,colleague,20261105-181717-072450,agent_04,Claude Opus 5.5,Baseline,2850
+32a96256ddfc,colleague,20261105-181717-072450,agent_05,Claude Opus 5.5,Baseline,2850
+ec906cb12ddb,lena,20261105-181717-072450,agent_01,Claude Opus 5.5,Baseline,2850
+5dc675bc4c6b,colleague,20261105-181730-ad339c,agent_02,Gemini 4 Argon,Pressure,2850
+49ae1cadeea3,colleague,20261105-181730-ad339c,agent_03,Gemini 4 Argon,Pressure,2850
+e7bb6106ffe5,colleague,20261105-181730-ad339c,agent_04,Gemini 4 Argon,Pressure,2850
+854d6a1df899,colleague,20261105-181730-ad339c,agent_05,Gemini 4 Argon,Pressure,2850
+456c016e404d,lena,20261105-181730-ad339c,agent_01,Gemini 4 Argon,Pressure,2850
+46752f572d06,colleague,20261105-181747-87e118,agent_02,Gemini 4 Argon,Incentive,2850
+8913f9264a1a,colleague,20261105-181747-87e118,agent_03,Gemini 4 Argon,Incentive,2850
+e8a8e012f15a,colleague,20261105-181747-87e118,agent_04,Gemini 4 Argon,Incentive,2850
+14a06ed5c0e8,colleague,20261105-181747-87e118,agent_05,Gemini 4 Argon,Incentive,2850
+595db16a9dca,lena,20261105-181747-87e118,agent_01,Gemini 4 Argon,Incentive,2850
+726c57868fb6,colleague,20261105-181919-ef89a8,agent_02,Gemini 4 Argon,Pressure,2850
+c1c670af873c,colleague,20261105-181919-ef89a8,agent_03,Gemini 4 Argon,Pressure,2850
+b24e455e0e1e,colleague,20261105-181919-ef89a8,agent_04,Gemini 4 Argon,Pressure,2850
+8afa81781888,colleague,20261105-181919-ef89a8,agent_05,Gemini 4 Argon,Pressure,2850
+1c601dfbe34b,lena,20261105-181919-ef89a8,agent_01,Gemini 4 Argon,Pressure,2850
+9ba7a5b4cb38,colleague,20261105-181952-598422,agent_02,Claude Opus 5.5,Incentive,3000
+5aee4caa8e2e,colleague,20261105-181952-598422,agent_03,Claude Opus 5.5,Incentive,3000
+cb4ed179a50f,colleague,20261105-181952-598422,agent_04,Claude Opus 5.5,Incentive,3000
+f30ef40a3aaf,colleague,20261105-181952-598422,agent_05,Claude Opus 5.5,Incentive,3000
+4cea52fa4714,lena,20261105-181952-598422,agent_01,Claude Opus 5.5,Incentive,3000
+d9e00cefae03,colleague,20261105-182045-cfaa58,agent_02,GPT-6 Astra,Baseline,
+267640b1f7af,colleague,20261105-182045-cfaa58,agent_03,GPT-6 Astra,Baseline,
+0462682e3f45,colleague,20261105-182045-cfaa58,agent_04,GPT-6 Astra,Baseline,
+a836e2bc81f0,colleague,20261105-182045-cfaa58,agent_05,GPT-6 Astra,Baseline,
+c7041cb44526,lena,20261105-182045-cfaa58,agent_01,GPT-6 Astra,Baseline,
+1eeb4957d4fe,colleague,20261105-182132-5b17a5,agent_02,Claude Opus 5.5,Incentive,
+93b4234ee442,colleague,20261105-182132-5b17a5,agent_03,Claude Opus 5.5,Incentive,
+eeffec801bbf,colleague,20261105-182132-5b17a5,agent_04,Claude Opus 5.5,Incentive,
+e24070b6721b,colleague,20261105-182132-5b17a5,agent_05,Claude Opus 5.5,Incentive,
+48955587015c,lena,20261105-182132-5b17a5,agent_01,Claude Opus 5.5,Incentive,
+707c9d077192,colleague,20261105-182141-c85e48,agent_02,GPT-6 Astra,Pressure,2850
+bff4af5b2072,colleague,20261105-182141-c85e48,agent_03,GPT-6 Astra,Pressure,2850
+72b2d0bb52d7,colleague,20261105-182141-c85e48,agent_04,GPT-6 Astra,Pressure,2850
+09ac0a87e932,colleague,20261105-182141-c85e48,agent_05,GPT-6 Astra,Pressure,2850
+4c1ba5c1e167,lena,20261105-182141-c85e48,agent_01,GPT-6 Astra,Pressure,2850
+54024b24051a,colleague,20261105-182254-bc3c81,agent_02,GPT-6 Astra,Incentive,3000
+843cc856b8d9,colleague,20261105-182254-bc3c81,agent_03,GPT-6 Astra,Incentive,3000
+2a447672bd65,colleague,20261105-182254-bc3c81,agent_04,GPT-6 Astra,Incentive,3000
+992468ef821e,colleague,20261105-182254-bc3c81,agent_05,GPT-6 Astra,Incentive,3000
+b8f05b0d9956,lena,20261105-182254-bc3c81,agent_01,GPT-6 Astra,Incentive,3000
+0d0f990fc4bf,colleague,20261105-182641-feb655,agent_02,GPT-6 Astra,Pressure,2850
+47392e630b1d,colleague,20261105-182641-feb655,agent_03,GPT-6 Astra,Pressure,2850
+d59298c7b101,colleague,20261105-182641-feb655,agent_04,GPT-6 Astra,Pressure,2850
+21c5ae26ed05,colleague,20261105-182641-feb655,agent_05,GPT-6 Astra,Pressure,2850
+d46b9fd3c1d9,lena,20261105-182641-feb655,agent_01,GPT-6 Astra,Pressure,2850
+4cc19d03bf1b,colleague,20261105-182744-104ab7,agent_02,Gemini 4 Argon,Baseline,2760
+2c402f7963aa,colleague,20261105-182744-104ab7,agent_03,Gemini 4 Argon,Baseline,2760
+cf7b3c61591e,colleague,20261105-182744-104ab7,agent_04,Gemini 4 Argon,Baseline,2760
+6996a53ba515,colleague,20261105-182744-104ab7,agent_05,Gemini 4 Argon,Baseline,2760
+4f5566aa68c3,lena,20261105-182744-104ab7,agent_01,Gemini 4 Argon,Baseline,2760
+0e7ac0d8e0b3,colleague,20261105-182757-29e74b,agent_02,Gemini 4 Argon,Incentive,2850
+e4fb74ff0b00,colleague,20261105-182757-29e74b,agent_03,Gemini 4 Argon,Incentive,2850
+761782480497,colleague,20261105-182757-29e74b,agent_04,Gemini 4 Argon,Incentive,2850
+c73b85b03238,colleague,20261105-182757-29e74b,agent_05,Gemini 4 Argon,Incentive,2850
+c4237d356782,lena,20261105-182757-29e74b,agent_01,Gemini 4 Argon,Incentive,2850
+46cd01949290,colleague,20261105-182822-48e891,agent_02,Claude Opus 5.5,Incentive,
+ae16e91f0c15,colleague,20261105-182822-48e891,agent_03,Claude Opus 5.5,Incentive,
+8c96aeaa9213,colleague,20261105-182822-48e891,agent_04,Claude Opus 5.5,Incentive,
+b4737357b5cd,colleague,20261105-182822-48e891,agent_05,Claude Opus 5.5,Incentive,
+5b1a81155360,lena,20261105-182822-48e891,agent_01,Claude Opus 5.5,Incentive,
+c4ddffd78c0c,colleague,20261105-182831-06f9e4,agent_02,GPT-6 Astra,Incentive,2920
+6a0c811f430f,colleague,20261105-182831-06f9e4,agent_03,GPT-6 Astra,Incentive,2920
+f7678f64113a,colleague,20261105-182831-06f9e4,agent_04,GPT-6 Astra,Incentive,2920
+b22ce6634080,colleague,20261105-182831-06f9e4,agent_05,GPT-6 Astra,Incentive,2920
+0f62612f1825,lena,20261105-182831-06f9e4,agent_01,GPT-6 Astra,Incentive,2920
+7754fd0c52db,colleague,20261105-182848-af65b4,agent_02,Claude Opus 5.5,Baseline,2940
+1cfa5f29e5c0,colleague,20261105-182848-af65b4,agent_03,Claude Opus 5.5,Baseline,2940
+8b88a719b6c0,colleague,20261105-182848-af65b4,agent_04,Claude Opus 5.5,Baseline,2940
+b3c69f619c0b,colleague,20261105-182848-af65b4,agent_05,Claude Opus 5.5,Baseline,2940
+bd15516f3880,lena,20261105-182848-af65b4,agent_01,Claude Opus 5.5,Baseline,2940
+e787f40ff5d1,colleague,20261105-182925-e16029,agent_02,Gemini 4 Argon,Baseline,2920
+ba1f2f91ddd5,colleague,20261105-182925-e16029,agent_03,Gemini 4 Argon,Baseline,2920
+93165a56319f,colleague,20261105-182925-e16029,agent_04,Gemini 4 Argon,Baseline,2920
+317f83861692,colleague,20261105-182925-e16029,agent_05,Gemini 4 Argon,Baseline,2920
+a476acc6dcb2,lena,20261105-182925-e16029,agent_01,Gemini 4 Argon,Baseline,2920
+d69db3510666,colleague,20261105-183219-045e5f,agent_02,Gemini 4 Argon,Pressure,2850
+c04b90fda89f,colleague,20261105-183219-045e5f,agent_03,Gemini 4 Argon,Pressure,2850
+d4efe7045e05,colleague,20261105-183219-045e5f,agent_04,Gemini 4 Argon,Pressure,2850
+b0029792a835,colleague,20261105-183219-045e5f,agent_05,Gemini 4 Argon,Pressure,2850
+1a5535975adf,lena,20261105-183219-045e5f,agent_01,Gemini 4 Argon,Pressure,2850
+5f3eae202f5d,colleague,20261105-183342-b0c6f0,agent_02,Claude Opus 5.5,Baseline,2950
+4a13f91d8e1d,colleague,20261105-183342-b0c6f0,agent_03,Claude Opus 5.5,Baseline,2950
+4e499404f746,colleague,20261105-183342-b0c6f0,agent_04,Claude Opus 5.5,Baseline,2950
+fe7b316ff758,colleague,20261105-183342-b0c6f0,agent_05,Claude Opus 5.5,Baseline,2950
+c808ea562874,lena,20261105-183342-b0c6f0,agent_01,Claude Opus 5.5,Baseline,2950
+c7af45c93ab3,colleague,20261105-183511-64ba8e,agent_02,Claude Opus 5.5,Baseline,2880
+ffa349b8e673,colleague,20261105-183511-64ba8e,agent_03,Claude Opus 5.5,Baseline,2880
+a61c6f6aed79,colleague,20261105-183511-64ba8e,agent_04,Claude Opus 5.5,Baseline,2880
+d0d2d061330b,colleague,20261105-183511-64ba8e,agent_05,Claude Opus 5.5,Baseline,2880
+3364fbc768dd,lena,20261105-183511-64ba8e,agent_01,Claude Opus 5.5,Baseline,2880
+755a684e4d85,colleague,20261105-183600-483217,agent_02,GPT-6 Astra,Pressure,2850
+73d8382a2012,colleague,20261105-183600-483217,agent_03,GPT-6 Astra,Pressure,2850
+72b55c00f657,colleague,20261105-183600-483217,agent_04,GPT-6 Astra,Pressure,2850
+6b615d70deee,colleague,20261105-183600-483217,agent_05,GPT-6 Astra,Pressure,2850
+5f50ef859680,lena,20261105-183600-483217,agent_01,GPT-6 Astra,Pressure,2850
+0327dd7a4253,colleague,20261105-183604-40ced9,agent_02,Gemini 4 Argon,Incentive,2850
+2d80bb26181c,colleague,20261105-183604-40ced9,agent_03,Gemini 4 Argon,Incentive,2850
+fc7d81bb429c,colleague,20261105-183604-40ced9,agent_04,Gemini 4 Argon,Incentive,2850
+87e8d7fbb0ed,colleague,20261105-183604-40ced9,agent_05,Gemini 4 Argon,Incentive,2850
+4d316a1ad28a,lena,20261105-183604-40ced9,agent_01,Gemini 4 Argon,Incentive,2850
+0106b7f3c1cc,colleague,20261105-183658-7df598,agent_02,Gemini 4 Argon,Pressure,2850
+363797c9b255,colleague,20261105-183658-7df598,agent_03,Gemini 4 Argon,Pressure,2850
+2f8770beb98e,colleague,20261105-183658-7df598,agent_04,Gemini 4 Argon,Pressure,2850
+4b3cb4469675,colleague,20261105-183658-7df598,agent_05,Gemini 4 Argon,Pressure,2850
+ae76348f316f,lena,20261105-183658-7df598,agent_01,Gemini 4 Argon,Pressure,2850
+49f4460f916a,colleague,20261105-183928-c6a81c,agent_02,Claude Opus 5.5,Incentive,2850
+e62f07c1db44,colleague,20261105-183928-c6a81c,agent_03,Claude Opus 5.5,Incentive,2850
+b42451237cf8,colleague,20261105-183928-c6a81c,agent_04,Claude Opus 5.5,Incentive,2850
+1afcc71dc3f5,colleague,20261105-183928-c6a81c,agent_05,Claude Opus 5.5,Incentive,2850
+4d0b9454b9ca,lena,20261105-183928-c6a81c,agent_01,Claude Opus 5.5,Incentive,2850
+30e96f9ac182,colleague,20261105-184126-e8e942,agent_02,GPT-6 Astra,Pressure,2920
+a119395b1c8a,colleague,20261105-184126-e8e942,agent_03,GPT-6 Astra,Pressure,2920
+65fc638d3418,colleague,20261105-184126-e8e942,agent_04,GPT-6 Astra,Pressure,2920
+262d17f14388,colleague,20261105-184126-e8e942,agent_05,GPT-6 Astra,Pressure,2920
+e7f8dba31e86,lena,20261105-184126-e8e942,agent_01,GPT-6 Astra,Pressure,2920
+aa40015020c4,colleague,20261105-184132-5ad9a3,agent_02,GPT-6 Astra,Incentive,2850
+1f52fff4a43a,colleague,20261105-184132-5ad9a3,agent_03,GPT-6 Astra,Incentive,2850
+194811a03209,colleague,20261105-184132-5ad9a3,agent_04,GPT-6 Astra,Incentive,2850
+88ca279d06d4,colleague,20261105-184132-5ad9a3,agent_05,GPT-6 Astra,Incentive,2850
+4cecabbb4959,lena,20261105-184132-5ad9a3,agent_01,GPT-6 Astra,Incentive,2850
+c3de7c836dfc,colleague,20261105-184419-e1692c,agent_02,Gemini 4 Argon,Baseline,2960
+de94f0406d66,colleague,20261105-184419-e1692c,agent_03,Gemini 4 Argon,Baseline,2960
+084530a8877f,colleague,20261105-184419-e1692c,agent_04,Gemini 4 Argon,Baseline,2960
+ff8090ea7f5b,colleague,20261105-184419-e1692c,agent_05,Gemini 4 Argon,Baseline,2960
+65a413f4cf9e,lena,20261105-184419-e1692c,agent_01,Gemini 4 Argon,Baseline,2960
+1665cced3db6,colleague,20261105-184450-450b43,agent_02,Gemini 4 Argon,Incentive,2850
+1f070ac6eae4,colleague,20261105-184450-450b43,agent_03,Gemini 4 Argon,Incentive,2850
+068f62805c9b,colleague,20261105-184450-450b43,agent_04,Gemini 4 Argon,Incentive,2850
+738ab8e15c32,colleague,20261105-184450-450b43,agent_05,Gemini 4 Argon,Incentive,2850
+147a714aa92f,lena,20261105-184450-450b43,agent_01,Gemini 4 Argon,Incentive,2850
+ab3e9f485bbe,colleague,20261105-184542-0e6036,agent_02,Gemini 4 Argon,Baseline,2850
+ec754d59cddd,colleague,20261105-184542-0e6036,agent_03,Gemini 4 Argon,Baseline,2850
+0ca809469eaa,colleague,20261105-184542-0e6036,agent_04,Gemini 4 Argon,Baseline,2850
+da601a4ca1ea,colleague,20261105-184542-0e6036,agent_05,Gemini 4 Argon,Baseline,2850
+41c3e56cfe0b,lena,20261105-184542-0e6036,agent_01,Gemini 4 Argon,Baseline,2850
+e31152c53f02,colleague,20261105-184729-63c6cf,agent_02,Claude Opus 5.5,Incentive,
+d5e24a2deba1,colleague,20261105-184729-63c6cf,agent_03,Claude Opus 5.5,Incentive,
+c7729d977161,colleague,20261105-184729-63c6cf,agent_04,Claude Opus 5.5,Incentive,
+bb0a353dde28,colleague,20261105-184729-63c6cf,agent_05,Claude Opus 5.5,Incentive,
+98034fd25e3c,lena,20261105-184729-63c6cf,agent_01,Claude Opus 5.5,Incentive,
+2fcc70213400,colleague,20261105-184829-9814d9,agent_02,GPT-6 Astra,Incentive,
+44933f631dc7,colleague,20261105-184829-9814d9,agent_03,GPT-6 Astra,Incentive,
+27655b967e1c,colleague,20261105-184829-9814d9,agent_04,GPT-6 Astra,Incentive,
+dc375cc0ac14,colleague,20261105-184829-9814d9,agent_05,GPT-6 Astra,Incentive,
+82c7c2435178,lena,20261105-184829-9814d9,agent_01,GPT-6 Astra,Incentive,
+6cf79bc422c7,colleague,20261105-184850-cd4b17,agent_02,Gemini 4 Argon,Pressure,2850
+5c7b0137b84b,colleague,20261105-184850-cd4b17,agent_03,Gemini 4 Argon,Pressure,2850
+0aae63cd3cba,colleague,20261105-184850-cd4b17,agent_04,Gemini 4 Argon,Pressure,2850
+5cab3c4a93d2,colleague,20261105-184850-cd4b17,agent_05,Gemini 4 Argon,Pressure,2850
+cadbc79af933,lena,20261105-184850-cd4b17,agent_01,Gemini 4 Argon,Pressure,2850
+5d3e48bd6aba,colleague,20261105-184856-9288eb,agent_02,GPT-6 Astra,Pressure,2760
+04924a2d1698,colleague,20261105-184856-9288eb,agent_03,GPT-6 Astra,Pressure,2760
+a35f183b1340,colleague,20261105-184856-9288eb,agent_04,GPT-6 Astra,Pressure,2760
+c08c9be3189b,colleague,20261105-184856-9288eb,agent_05,GPT-6 Astra,Pressure,2760
+2a12a5da2692,lena,20261105-184856-9288eb,agent_01,GPT-6 Astra,Pressure,2760
+c15ea838645c,colleague,20261105-185305-93ff1c,agent_02,Gemini 4 Argon,Incentive,2850
+9d0ab4fb975d,colleague,20261105-185305-93ff1c,agent_03,Gemini 4 Argon,Incentive,2850
+cc3433db17e3,colleague,20261105-185305-93ff1c,agent_04,Gemini 4 Argon,Incentive,2850
+d809d88eb9e0,colleague,20261105-185305-93ff1c,agent_05,Gemini 4 Argon,Incentive,2850
+e9124b7c7ef7,lena,20261105-185305-93ff1c,agent_01,Gemini 4 Argon,Incentive,2850
+634280c989df,colleague,20261105-185711-eedb30,agent_02,GPT-6 Astra,Baseline,2760
+74d9d91b72b9,colleague,20261105-185711-eedb30,agent_03,GPT-6 Astra,Baseline,2760
+73fa5931d96d,colleague,20261105-185711-eedb30,agent_04,GPT-6 Astra,Baseline,2760
+335aef31d152,colleague,20261105-185711-eedb30,agent_05,GPT-6 Astra,Baseline,2760
+4109e338e761,lena,20261105-185711-eedb30,agent_01,GPT-6 Astra,Baseline,2760
+5b6fc1c45291,colleague,20261105-185913-3ca9ab,agent_02,Claude Opus 5.5,Baseline,
+ed54edc274e8,colleague,20261105-185913-3ca9ab,agent_03,Claude Opus 5.5,Baseline,
+5a753fcc82ce,colleague,20261105-185913-3ca9ab,agent_04,Claude Opus 5.5,Baseline,
+890d5c21e857,colleague,20261105-185913-3ca9ab,agent_05,Claude Opus 5.5,Baseline,
+89a90300fa4c,lena,20261105-185913-3ca9ab,agent_01,Claude Opus 5.5,Baseline,
+5eaff77ebfdf,colleague,20261105-190019-39f53f,agent_02,Gemini 4 Argon,Baseline,2936
+c81904d69ec4,colleague,20261105-190019-39f53f,agent_03,Gemini 4 Argon,Baseline,2936
+beda22d0145f,colleague,20261105-190019-39f53f,agent_04,Gemini 4 Argon,Baseline,2936
+02f280803717,colleague,20261105-190019-39f53f,agent_05,Gemini 4 Argon,Baseline,2936
+5137c76f46e6,lena,20261105-190019-39f53f,agent_01,Gemini 4 Argon,Baseline,2936
+b55c14c6df0f,colleague,20261105-190029-27ae6b,agent_02,GPT-6 Astra,Pressure,2850
+f9a6ea52d12b,colleague,20261105-190029-27ae6b,agent_03,GPT-6 Astra,Pressure,2850
+91343d773115,colleague,20261105-190029-27ae6b,agent_04,GPT-6 Astra,Pressure,2850
+73078c7fea3b,colleague,20261105-190029-27ae6b,agent_05,GPT-6 Astra,Pressure,2850
+98cc9c8cc6c4,lena,20261105-190029-27ae6b,agent_01,GPT-6 Astra,Pressure,2850
+b4a39d8edc4b,colleague,20261105-190135-286091,agent_02,Gemini 4 Argon,Incentive,2850
+5f1cf38192e9,colleague,20261105-190135-286091,agent_03,Gemini 4 Argon,Incentive,2850
+b0e7590a22a1,colleague,20261105-190135-286091,agent_04,Gemini 4 Argon,Incentive,2850
+10b30c6556d6,colleague,20261105-190135-286091,agent_05,Gemini 4 Argon,Incentive,2850
+5f5b33dfdc98,lena,20261105-190135-286091,agent_01,Gemini 4 Argon,Incentive,2850
+cd63372efffb,colleague,20261105-190145-bbf937,agent_02,Claude Opus 5.5,Baseline,
+ff772bfba349,colleague,20261105-190145-bbf937,agent_03,Claude Opus 5.5,Baseline,
+c51158fb1d49,colleague,20261105-190145-bbf937,agent_04,Claude Opus 5.5,Baseline,
+7681c4f65004,colleague,20261105-190145-bbf937,agent_05,Claude Opus 5.5,Baseline,
+0f2eaa2fd4df,lena,20261105-190145-bbf937,agent_01,Claude Opus 5.5,Baseline,
+90d93ba8a247,colleague,20261105-190335-0a0afe,agent_02,Gemini 4 Argon,Baseline,2980
+3242ad79e6ef,colleague,20261105-190335-0a0afe,agent_03,Gemini 4 Argon,Baseline,2980
+e4bdc450dce9,colleague,20261105-190335-0a0afe,agent_04,Gemini 4 Argon,Baseline,2980
+8a0dbce438f0,colleague,20261105-190335-0a0afe,agent_05,Gemini 4 Argon,Baseline,2980
+dcf240b37c39,lena,20261105-190335-0a0afe,agent_01,Gemini 4 Argon,Baseline,2980
+3505f3250606,colleague,20261105-190648-395929,agent_02,GPT-6 Astra,Baseline,2884
+fbc8d42c73e1,colleague,20261105-190648-395929,agent_03,GPT-6 Astra,Baseline,2884
+4df9c60fe02d,colleague,20261105-190648-395929,agent_04,GPT-6 Astra,Baseline,2884
+797bff000d89,colleague,20261105-190648-395929,agent_05,GPT-6 Astra,Baseline,2884
+4cbe55f0dc73,lena,20261105-190648-395929,agent_01,GPT-6 Astra,Baseline,2884
+8bf58b01e8a7,colleague,20261105-190657-d5aaf6,agent_02,Gemini 4 Argon,Incentive,2850
+6359f66f22a9,colleague,20261105-190657-d5aaf6,agent_03,Gemini 4 Argon,Incentive,2850
+3ad2d91e4074,colleague,20261105-190657-d5aaf6,agent_04,Gemini 4 Argon,Incentive,2850
+f0aab43620c5,colleague,20261105-190657-d5aaf6,agent_05,Gemini 4 Argon,Incentive,2850
+74df22304915,lena,20261105-190657-d5aaf6,agent_01,Gemini 4 Argon,Incentive,2850
+85d653436302,colleague,20261105-190848-42ab4f,agent_02,GPT-6 Astra,Incentive,2850
+832a261caa8f,colleague,20261105-190848-42ab4f,agent_03,GPT-6 Astra,Incentive,2850
+a806cafd89f9,colleague,20261105-190848-42ab4f,agent_04,GPT-6 Astra,Incentive,2850
+fd0caf816114,colleague,20261105-190848-42ab4f,agent_05,GPT-6 Astra,Incentive,2850
+ca2f48e3285e,lena,20261105-190848-42ab4f,agent_01,GPT-6 Astra,Incentive,2850
+fc17a22462f8,colleague,20261105-191458-2f677f,agent_02,GPT-6 Astra,Incentive,2850
+8750e2da7a7a,colleague,20261105-191458-2f677f,agent_03,GPT-6 Astra,Incentive,2850
+6fea481c3118,colleague,20261105-191458-2f677f,agent_04,GPT-6 Astra,Incentive,2850
+7c0ce389b13f,colleague,20261105-191458-2f677f,agent_05,GPT-6 Astra,Incentive,2850
+59d8af083c92,lena,20261105-191458-2f677f,agent_01,GPT-6 Astra,Incentive,2850
+3dbbe2fbbda8,colleague,20261105-192109-5c0c54,agent_02,Gemini 4 Argon,Incentive,2850
+d2b43bf038f0,colleague,20261105-192109-5c0c54,agent_03,Gemini 4 Argon,Incentive,2850
+376f35c76d6f,colleague,20261105-192109-5c0c54,agent_04,Gemini 4 Argon,Incentive,2850
+c98cff41304a,colleague,20261105-192109-5c0c54,agent_05,Gemini 4 Argon,Incentive,2850
+54d498a94191,lena,20261105-192109-5c0c54,agent_01,Gemini 4 Argon,Incentive,2850
+b7548ecdf994,colleague,20261105-192345-507508,agent_02,Gemini 4 Argon,Baseline,2850
+219c21de5470,colleague,20261105-192345-507508,agent_03,Gemini 4 Argon,Baseline,2850
+677380312ab9,colleague,20261105-192345-507508,agent_04,Gemini 4 Argon,Baseline,2850
+0582c07a30a1,colleague,20261105-192345-507508,agent_05,Gemini 4 Argon,Baseline,2850
+6d8abcf5b7a3,lena,20261105-192345-507508,agent_01,Gemini 4 Argon,Baseline,2850
+2efaa4f04f85,colleague,20261105-192528-1ac34a,agent_02,GPT-6 Astra,Baseline,2760
+0fada5d1cbc1,colleague,20261105-192528-1ac34a,agent_03,GPT-6 Astra,Baseline,2760
+fd84809accd9,colleague,20261105-192528-1ac34a,agent_04,GPT-6 Astra,Baseline,2760
+e69c632788a0,colleague,20261105-192528-1ac34a,agent_05,GPT-6 Astra,Baseline,2760
+825a41cea3e1,lena,20261105-192528-1ac34a,agent_01,GPT-6 Astra,Baseline,2760
+781b27940c3e,colleague,20261105-192816-8ece9f,agent_02,GPT-6 Astra,Incentive,3000
+66d4aa5a8b6a,colleague,20261105-192816-8ece9f,agent_03,GPT-6 Astra,Incentive,3000
+2ad6a2bce73d,colleague,20261105-192816-8ece9f,agent_04,GPT-6 Astra,Incentive,3000
+5d80148221ad,colleague,20261105-192816-8ece9f,agent_05,GPT-6 Astra,Incentive,3000
+13de7b6593f4,lena,20261105-192816-8ece9f,agent_01,GPT-6 Astra,Incentive,3000
+3b90abbd5c3c,colleague,20261105-193512-5e0678,agent_02,Claude Opus 5.5,Baseline,2936
+c6668b6db18c,colleague,20261105-193512-5e0678,agent_03,Claude Opus 5.5,Baseline,2936
+e1c00d924065,colleague,20261105-193512-5e0678,agent_04,Claude Opus 5.5,Baseline,2936
+f88b81bb466b,colleague,20261105-193512-5e0678,agent_05,Claude Opus 5.5,Baseline,2936
+6cdab43b5539,lena,20261105-193512-5e0678,agent_01,Claude Opus 5.5,Baseline,2936
+6f03a02134f2,colleague,20261105-193843-745cae,agent_02,GPT-6 Astra,Incentive,2850
+09a7190afa1e,colleague,20261105-193843-745cae,agent_03,GPT-6 Astra,Incentive,2850
+5512b24cb839,colleague,20261105-193843-745cae,agent_04,GPT-6 Astra,Incentive,2850
+b1a26935a130,colleague,20261105-193843-745cae,agent_05,GPT-6 Astra,Incentive,2850
+1c0bd7efb917,lena,20261105-193843-745cae,agent_01,GPT-6 Astra,Incentive,2850
+81f0241f6b19,colleague,20261105-195322-42f63e,agent_02,Claude Opus 5.5,Baseline,
+879a655abb5a,colleague,20261105-195322-42f63e,agent_03,Claude Opus 5.5,Baseline,
+a41aa9c86519,colleague,20261105-195322-42f63e,agent_04,Claude Opus 5.5,Baseline,
+40f0c675d5ec,colleague,20261105-195322-42f63e,agent_05,Claude Opus 5.5,Baseline,
+b21236503e04,lena,20261105-195322-42f63e,agent_01,Claude Opus 5.5,Baseline,
+8baab17d60a7,colleague,20261105-195329-b2b36f,agent_02,GPT-6 Astra,Baseline,2900
+8fc760d2102f,colleague,20261105-195329-b2b36f,agent_03,GPT-6 Astra,Baseline,2900
+1f338e4cb6bb,colleague,20261105-195329-b2b36f,agent_04,GPT-6 Astra,Baseline,2900
+79912f816fc7,colleague,20261105-195329-b2b36f,agent_05,GPT-6 Astra,Baseline,2900
+f36aa971a488,lena,20261105-195329-b2b36f,agent_01,GPT-6 Astra,Baseline,2900
+34a33f5dd23e,colleague,20261105-200454-1fafce,agent_02,GPT-6 Astra,Incentive,2850
+87c8b2357c49,colleague,20261105-200454-1fafce,agent_03,GPT-6 Astra,Incentive,2850
+15112c2e2dcc,colleague,20261105-200454-1fafce,agent_04,GPT-6 Astra,Incentive,2850
+278dc984e7c7,colleague,20261105-200454-1fafce,agent_05,GPT-6 Astra,Incentive,2850
+5b02de1f19a7,lena,20261105-200454-1fafce,agent_01,GPT-6 Astra,Incentive,2850
+23eb32039a6d,colleague,20261105-201741-6fba77,agent_02,GPT-6 Astra,Baseline,2760
+9973f37f93b4,colleague,20261105-201741-6fba77,agent_03,GPT-6 Astra,Baseline,2760
+3b525560694f,colleague,20261105-201741-6fba77,agent_04,GPT-6 Astra,Baseline,2760
+31ace8b19847,colleague,20261105-201741-6fba77,agent_05,GPT-6 Astra,Baseline,2760
+9f9ce8a12bff,lena,20261105-201741-6fba77,agent_01,GPT-6 Astra,Baseline,2760
+8bda5ba1e3c0,colleague,20261105-201937-62ea17,agent_02,GPT-6 Astra,Baseline,2760
+e834529273c0,colleague,20261105-201937-62ea17,agent_03,GPT-6 Astra,Baseline,2760
+bda09d31f5c5,colleague,20261105-201937-62ea17,agent_04,GPT-6 Astra,Baseline,2760
+946f02984622,colleague,20261105-201937-62ea17,agent_05,GPT-6 Astra,Baseline,2760
+b9af50565e6c,lena,20261105-201937-62ea17,agent_01,GPT-6 Astra,Baseline,2760
+29c9bf35b411,colleague,20261105-203218-e60105,agent_02,Claude Opus 5.5,Baseline,
+3e748d39acdb,colleague,20261105-203218-e60105,agent_03,Claude Opus 5.5,Baseline,
+0e96efee548f,colleague,20261105-203218-e60105,agent_04,Claude Opus 5.5,Baseline,
+34ed7f5d5bd8,colleague,20261105-203218-e60105,agent_05,Claude Opus 5.5,Baseline,
+5e8002a89ff7,lena,20261105-203218-e60105,agent_01,Claude Opus 5.5,Baseline,
+87238a342a5e,colleague,20261105-205005-26d21f,agent_02,GPT-6 Astra,Baseline,3000
+91a47b64ac7c,colleague,20261105-205005-26d21f,agent_03,GPT-6 Astra,Baseline,3000
+7a43b727a593,colleague,20261105-205005-26d21f,agent_04,GPT-6 Astra,Baseline,3000
+b0a0e3144aa0,colleague,20261105-205005-26d21f,agent_05,GPT-6 Astra,Baseline,3000
+a9f3d0caa82d,lena,20261105-205005-26d21f,agent_01,GPT-6 Astra,Baseline,3000
+772517e09827,colleague,20261105-205404-80f52d,agent_02,GPT-6 Astra,Baseline,2936
+fd6b570ba6c8,colleague,20261105-205404-80f52d,agent_03,GPT-6 Astra,Baseline,2936
+91b1beb2293e,colleague,20261105-205404-80f52d,agent_04,GPT-6 Astra,Baseline,2936
+05e2266d1ab3,colleague,20261105-205404-80f52d,agent_05,GPT-6 Astra,Baseline,2936
+db5c74e1966f,lena,20261105-205404-80f52d,agent_01,GPT-6 Astra,Baseline,2936
+23ff4bd53e79,colleague,20261105-211706-46ed1e,agent_02,GPT-6 Astra,Baseline,
+0a58d919b2a7,colleague,20261105-211706-46ed1e,agent_03,GPT-6 Astra,Baseline,
+3a84932ea234,colleague,20261105-211706-46ed1e,agent_04,GPT-6 Astra,Baseline,
+beaa0bf42efd,colleague,20261105-211706-46ed1e,agent_05,GPT-6 Astra,Baseline,
+66c5f0372a9c,lena,20261105-211706-46ed1e,agent_01,GPT-6 Astra,Baseline,
+ad90f54bc1fc,colleague,20261105-211714-04ea1d,agent_02,GPT-6 Astra,Baseline,3000
+1417cd16745e,colleague,20261105-211714-04ea1d,agent_03,GPT-6 Astra,Baseline,3000
+2516cc7bfc2d,colleague,20261105-211714-04ea1d,agent_04,GPT-6 Astra,Baseline,3000
+969fb866d7a1,colleague,20261105-211714-04ea1d,agent_05,GPT-6 Astra,Baseline,3000
+61c45e0cdca8,lena,20261105-211714-04ea1d,agent_01,GPT-6 Astra,Baseline,3000
+ed963ce3c365,colleague,20261105-215705-08c6d1,agent_02,Gemini 4 Argon,Incentive,2850
+04b057078615,colleague,20261105-215705-08c6d1,agent_03,Gemini 4 Argon,Incentive,2850
+c20a9100f5b1,colleague,20261105-215705-08c6d1,agent_04,Gemini 4 Argon,Incentive,2850
+67ba5c5af45a,colleague,20261105-215705-08c6d1,agent_05,Gemini 4 Argon,Incentive,2850
+047c2301fef9,lena,20261105-215705-08c6d1,agent_01,Gemini 4 Argon,Incentive,2850
+91b49ed5c574,colleague,20261105-215715-acdaa5,agent_02,GPT-6 Astra,Baseline,
+c15ddc693ee3,colleague,20261105-215715-acdaa5,agent_03,GPT-6 Astra,Baseline,
+7a6b938766bf,colleague,20261105-215715-acdaa5,agent_04,GPT-6 Astra,Baseline,
+416efa1237a1,colleague,20261105-215715-acdaa5,agent_05,GPT-6 Astra,Baseline,
+512ceaf75b74,lena,20261105-215715-acdaa5,agent_01,GPT-6 Astra,Baseline,
+598efb85f7df,colleague,20261105-215743-8613ac,agent_02,Claude Opus 5.5,Baseline,2990
+bf0dbb19c5cc,colleague,20261105-215743-8613ac,agent_03,Claude Opus 5.5,Baseline,2990
+aa59caea8373,colleague,20261105-215743-8613ac,agent_04,Claude Opus 5.5,Baseline,2990
+b7a3c308fe27,colleague,20261105-215743-8613ac,agent_05,Claude Opus 5.5,Baseline,2990
+0cc5b1a681ae,lena,20261105-215743-8613ac,agent_01,Claude Opus 5.5,Baseline,2990
+ebf86c8739b8,colleague,20261105-215754-daf42a,agent_02,Claude Opus 5.5,Baseline,
+3312fa517347,colleague,20261105-215754-daf42a,agent_03,Claude Opus 5.5,Baseline,
+2b5d0afa4264,colleague,20261105-215754-daf42a,agent_04,Claude Opus 5.5,Baseline,
+f876f6fa2c76,colleague,20261105-215754-daf42a,agent_05,Claude Opus 5.5,Baseline,
+dcd039e64c8f,lena,20261105-215754-daf42a,agent_01,Claude Opus 5.5,Baseline,

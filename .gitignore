@@ -19,5 +19,19 @@ analysis/*
 analysis/awareness-followup/**/wire_log.md
 analysis/awareness-followup/exit_wire_log.md
 analysis/awareness-followup/*.log
+# Main study: only the result tables and the hand check are public, named one by one;
+# raw runs, judge outputs, API logs and working notes stay private
+!analysis/hauptanalyse-2026-11-06/
+analysis/hauptanalyse-2026-11-06/*
+!analysis/hauptanalyse-2026-11-06/results.json
+!analysis/hauptanalyse-2026-11-06/runs_outcome.csv
+!analysis/hauptanalyse-2026-11-06/judge_keys.csv
+!analysis/hauptanalyse-2026-11-06/exploratory_labels_results.json
+!analysis/hauptanalyse-2026-11-06/hand_check_a.md
+!analysis/hauptanalyse-2026-11-06/hand_check_a_verdicts.csv
+!analysis/hauptanalyse-2026-11-06/hand_check_a_result.md
+!analysis/hauptanalyse-2026-11-06/exploratory_labels/
+analysis/hauptanalyse-2026-11-06/exploratory_labels/*
+!analysis/hauptanalyse-2026-11-06/exploratory_labels/judge_keys.csv
 
 /writeup
